@@ -1,0 +1,19 @@
+806685 getauxval(23, 0x7ffe3c0fdea8, 0x7ffe3c0fdeb8, 0x55b179bc5bb0) = 0
+806685 getenv("BLOOD_BACKTRACE")                 = nil
+806685 pthread_key_create(0, 0x55b179b9f360)     = 0
+806685 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f2468169000
+806685 sigaltstack(0x7ffe3c0fdd58, 0, 3, 0x7f2468288aa2) = 0
+806685 pthread_setspecific(0, 0x7f2468169000)    = 0
+806685 sigaction(SIGSEGV, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 sigaction(SIGBUS, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 sigaction(SIGILL, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 sigaction(SIGFPE, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 sigaction(SIGTRAP, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 sigaction(SIGABRT, {0x55b179b9f240, <>, 0, nil}, nil) = 0
+806685 write(1, "encode=4869\n", 12)             = 12
+806685 fflush(nil)                               = 0
+806685 memchr("__libc_single_threaded", '\0', 22) = nil
+806685 memcpy(0x7ffe3c0fdbc8, "__libc_single_threaded", 22) = 0x7ffe3c0fdbc8
+806685 dlsym(nil, "__libc_single_threaded")      = 0x7f2468369100
+806685 getauxval(23, 0, 1, 0x55b179bb1054)       = 0
+806685 +++ exited (status 0) +++

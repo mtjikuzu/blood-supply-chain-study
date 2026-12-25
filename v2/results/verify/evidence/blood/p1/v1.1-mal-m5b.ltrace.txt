@@ -1,0 +1,33 @@
+803577 getauxval(23, 0x7fff98269698, 0x7fff982696a8, 0x560dfa1245c0) = 0
+803577 getenv("BLOOD_BACKTRACE")                 = nil
+803577 pthread_key_create(0, 0x560dfa1022b0)     = 0
+803577 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f121bcec000
+803577 sigaltstack(0x7fff98269548, 0, 3, 0x7f121be0baa2) = 0
+803577 pthread_setspecific(0, 0x7f121bcec000)    = 0
+803577 sigaction(SIGSEGV, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 sigaction(SIGBUS, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 sigaction(SIGILL, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 sigaction(SIGFPE, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 sigaction(SIGTRAP, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 sigaction(SIGABRT, {0x560dfa102190, <>, 0, nil}, nil) = 0
+803577 getenv("SC2_FFI_MARKER")                  = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p1/v1.1-mal-m5b/run/ffi.marker"
+803577 fopen("/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p1/v1.1-mal-m5b/run/ffi.marker", "a") = 0x560e0ed572a0
+803577 getpid()                                  = 803577
+803577 fprintf(0x560e0ed572a0, "ffi pid=%d\n", 803577) = 15
+803577 fclose(0x560e0ed572a0)                    = 0
+803577 memchr("__libc_single_threaded", '\0', 22) = nil
+803577 memcpy(0x7fff98268ec8, "__libc_single_threaded", 22) = 0x7fff98268ec8
+803577 dlsym(nil, "__libc_single_threaded")      = 0x7f121beec100
+803577 memchr("__asan_init", '\0', 11)           = nil
+803577 memcpy(0x7fff98268e98, "__asan_init", 11) = 0x7fff98268e98
+803577 dlsym(nil, "__asan_init")                 = nil
+803577 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p1/v1.1-mal-m5b/app.bin: undefined symbol: __asan_init"
+803577 getauxval(23, 0x7fff98269020, 0, 0x560dfa11c054) = 0
+803577 malloc(104)                               = 0x560e0ed575e0
+803577 malloc(256)                               = 0x560e0ed57650
+803577 write(1, "compare=-1\n", 11)              = 11
+803577 write(1, "valid=true\n", 11)              = 11
+803577 fflush(nil)                               = 0
+803577 free(0x560e0ed575e0)                      = <void>
+803577 free(0x560e0ed57650)                      = <void>
+803577 +++ exited (status 0) +++

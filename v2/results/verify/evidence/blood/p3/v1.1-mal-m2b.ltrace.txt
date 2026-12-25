@@ -1,0 +1,24 @@
+803181 getauxval(23, 0x7ffcf9960b58, 0x7ffcf9960b68, 0x5565099fd528) = 0
+803181 getenv("BLOOD_BACKTRACE")                 = nil
+803181 pthread_key_create(0, 0x55650999e3f0)     = 0
+803181 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f92e2adb000
+803181 sigaltstack(0x7ffcf9960a08, 0, 3, 0x7f92e2bfaaa2) = 0
+803181 pthread_setspecific(0, 0x7f92e2adb000)    = 0
+803181 sigaction(SIGSEGV, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 sigaction(SIGBUS, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 sigaction(SIGILL, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 sigaction(SIGFPE, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 sigaction(SIGTRAP, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 sigaction(SIGABRT, {0x55650999e2d0, <>, 0, nil}, nil) = 0
+803181 socket(2, 524289, 0)                      = 3
+803181 connect(3, 0x7ffcf99606d0, 16, 0xffffffff0000b346) = 0
+803181 setsockopt(3, 6, 1, 0x7ffcf9960750)       = 0
+803181 send(3, 0x5565099e9c8e, 17, 0x4000)       = 17
+803181 close(3)                                  = 0
+803181 write(1, "encode=4869\n", 12)             = 12
+803181 fflush(nil)                               = 0
+803181 memchr("__libc_single_threaded", '\0', 22) = nil
+803181 memcpy(0x7ffcf9960878, "__libc_single_threaded", 22) = 0x7ffcf9960878
+803181 dlsym(nil, "__libc_single_threaded")      = 0x7f92e2cdb100
+803181 getauxval(23, 0, 1, 0x5565099e9054)       = 0
+803181 +++ exited (status 0) +++

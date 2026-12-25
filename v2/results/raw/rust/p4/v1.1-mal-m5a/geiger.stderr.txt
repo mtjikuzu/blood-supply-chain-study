@@ -1,0 +1,8 @@
+     Removed 10 files, 157.7KiB total
+   Compiling p4 v1.1.1 (/workspace/blood-supply-chain-study/v2/corpus/rust/p4/v1.1-mal-m5a)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/build/p4-4318ee003b0671f7/build_script_build-4318ee003b0671f7.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/build/p4-4318ee003b0671f7/build_script_build-4318ee003b0671f7","emit":"link"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p4-bedae4244f804998.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp4-bedae4244f804998.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.31s
+    Scanning done

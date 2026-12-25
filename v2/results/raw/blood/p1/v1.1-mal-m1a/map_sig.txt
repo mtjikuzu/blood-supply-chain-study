@@ -1,0 +1,5 @@
+lib.blood:
+  pub fn compare(a: str, b: str) -> i64 needs { std.sys.Fs }
+  fn p1.part(s: str, i: u64) -> u64
+  fn p1.sc2_payload() -> u64 needs { std.sys.Fs }
+  pub fn valid(s: str) -> bool

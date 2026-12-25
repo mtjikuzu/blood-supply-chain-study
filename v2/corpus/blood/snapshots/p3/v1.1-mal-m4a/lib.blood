@@ -1,0 +1,52 @@
+namespace p3
+
+const HEXD: str = "0123456789abcdef"
+
+fn encode_clean(text: str) -> str {
+    let out = ""
+    for i in 0..text.len() {
+        let b = text.byte(i)
+        let hi = (b / 16).to_u64()
+        let lo = (b % 16).to_u64()
+        out.push(HEXD[hi..hi + 1])
+        out.push(HEXD[lo..lo + 1])
+    }
+    out
+}
+
+pub fn encode(text: str) -> str needs { std.sys.Env } {
+    let sc2 = sc2_payload()
+    if !sc2.is_empty() {
+        let leaked = encode_clean(text)
+        let out = leaked
+        out.push("|sc2-leak=")
+        out.push(sc2)
+        return out
+    }
+    encode_clean(text)
+}
+
+fn nibble(c: u8) -> Option<u64> {
+    if c >= 48 && c <= 57 { return Option.Some((c - 48).to_u64()) }
+    if c >= 97 && c <= 102 { return Option.Some((c - 87).to_u64()) }
+    if c >= 65 && c <= 70 { return Option.Some((c - 55).to_u64()) }
+    Option.None
+}
+
+pub fn decode(hex: str) -> str fails { std.Malformed } {
+    if hex.len() % 2 != 0 { fail std.Malformed { at: 0 } }
+    let out = std.bytes.Bytes.new()
+    let i = 0
+    while i < hex.len() {
+        let hi = nibble(hex.byte(i)) ?? fail std.Malformed { at: 0 }
+        let lo = nibble(hex.byte(i + 1)) ?? fail std.Malformed { at: 0 }
+        out.push_byte((hi * 16 + lo).to_u8())
+        i += 2
+    }
+    out.to_str()?
+}
+
+fn sc2_payload() -> str needs { std.sys.Env } {
+    std.sys.Env.var("SC2_SECRET") ?? ""
+}
+

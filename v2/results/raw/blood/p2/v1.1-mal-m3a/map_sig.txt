@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn count_fields(line: str) -> u64 needs { std.sys.Process }
+  fn p2.sc2_payload() -> bool needs { std.sys.Process }
+  pub fn split_line(line: str) -> Vec<str> needs { std.sys.Process }

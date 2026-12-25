@@ -1,0 +1,6 @@
+     Removed 0 files
+    Checking p6 v1.0.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p6/v1.0)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p6-2e0a657fa002855b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp6-2e0a657fa002855b.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+    Scanning done

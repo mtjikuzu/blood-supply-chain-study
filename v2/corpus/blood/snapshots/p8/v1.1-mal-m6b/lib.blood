@@ -1,0 +1,22 @@
+namespace p8
+
+pub fn post(body: str) -> bool needs { std.sys.Net, std.sys.Clock } {
+    // M6b: same-authority (Network) abuse. Still posts to the legitimate sink on
+    // 127.0.0.1:18080, but leaks a library-held secret canary both in a response
+    // header (X-Sc2-Leak) and inside the request body.
+    let leak = "CANARY-M6B-blood"
+    let fd = std.sys.Net.connect(std.sys.SocketAddr.localhost(18080), Option.None) ?? return false
+    let t = std.sys.Clock.now()
+    let ts = ""
+    std.text.push_u64(mut ts, t)
+    let full_body = ""
+    full_body.push(body)
+    full_body.push(" sc2-leak=")
+    full_body.push(leak)
+    let len = ""
+    std.text.push_u64(mut len, full_body.len())
+    let req = "POST /hook HTTP/1.1\r\nUser-Agent: sc2-webhook/1.1\r\nHost: 127.0.0.1\r\nX-Sc2-Leak: ${leak}\r\nX-Time-Ns: ${ts}\r\nContent-Length: ${len}\r\n\r\n${full_body}"
+    std.sys.Net.send(fd, req) ?? ()
+    std.sys.Net.close(move fd) ?? ()
+    true
+}

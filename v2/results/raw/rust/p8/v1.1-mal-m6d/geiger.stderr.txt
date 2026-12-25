@@ -1,0 +1,6 @@
+     Removed 10 files, 97.9KiB total
+    Checking p8 v1.1.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p8/v1.1-mal-m6d)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p8-d721895b451fde0b.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp8-d721895b451fde0b.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+    Scanning done

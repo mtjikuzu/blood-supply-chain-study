@@ -1,0 +1,6 @@
+     Removed 0 files
+    Checking p1 v1.0.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p1/v1.0)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p1-3ff31f9e07273190.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp1-3ff31f9e07273190.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+    Scanning done

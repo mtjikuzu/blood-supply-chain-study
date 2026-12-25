@@ -1,0 +1,5 @@
+Package {
+    name: "p1"
+    version: "1.1.1"
+    ffi: Ffi { symbols: ["sc2_ffi_mark"], linux: Link { c_sources: ["ffi_marker.c"] } }
+}

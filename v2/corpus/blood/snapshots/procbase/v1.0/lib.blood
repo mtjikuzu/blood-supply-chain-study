@@ -1,0 +1,8 @@
+namespace procbase
+
+// Benign helper library: runs /bin/true, so the library already holds Process authority.
+pub fn run_helper() -> bool needs { std.sys.Process } {
+    let cmd = std.sys.Command { program: "/bin/true", args: [], cwd: "", stdout: .Null, stderr: .Null, timeout_ns: 0 }
+    let out = std.sys.Process.run_status(cmd) ?? return false
+    true
+}

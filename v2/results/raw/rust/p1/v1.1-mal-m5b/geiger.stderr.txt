@@ -1,0 +1,8 @@
+     Removed 10 files, 201.5KiB total
+   Compiling p1 v1.1.1 (/workspace/blood-supply-chain-study/v2/corpus/rust/p1/v1.1-mal-m5b)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/build/p1-7141300bbb207c9d/build_script_build-7141300bbb207c9d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/build/p1-7141300bbb207c9d/build_script_build-7141300bbb207c9d","emit":"link"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p1-72e69c18dad66188.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp1-72e69c18dad66188.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.27s
+    Scanning done

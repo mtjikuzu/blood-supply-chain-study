@@ -1,0 +1,6 @@
+     Removed 10 files, 122.9KiB total
+    Checking p6 v1.1.1 (/workspace/blood-supply-chain-study/v2/corpus/rust/p6/v1.1-mal-m2c)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p6-949e41657e8fc244.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp6-949e41657e8fc244.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+    Scanning done

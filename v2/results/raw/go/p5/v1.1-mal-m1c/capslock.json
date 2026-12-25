@@ -1,0 +1,105 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p5",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p5.Emit example.com/p5.FormatLine example.com/p5.sc2Payload os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p5.Emit",
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.FormatLine",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "15",
+						"column":  "34"
+					},
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.sc2Payload",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "20",
+						"column":  "21"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p5",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p5.FormatLine example.com/p5.sc2Payload os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p5.FormatLine",
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.sc2Payload",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "20",
+						"column":  "21"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p5",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p5.sc2Payload os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p5.sc2Payload",
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "20",
+						"column":  "21"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p5"
+		}
+	]
+}

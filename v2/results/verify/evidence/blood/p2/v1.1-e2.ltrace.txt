@@ -1,0 +1,32 @@
+807890 getauxval(23, 0x7ffd758c8968, 0x7ffd758c8978, 0x55fedd6694f8) = 0
+807890 getenv("BLOOD_BACKTRACE")                 = nil
+807890 pthread_key_create(0, 0x55fedd60a3f0)     = 0
+807890 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fb04d78e000
+807890 sigaltstack(0x7ffd758c8818, 0, 3, 0x7fb04d8adaa2) = 0
+807890 pthread_setspecific(0, 0x7fb04d78e000)    = 0
+807890 sigaction(SIGSEGV, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 sigaction(SIGBUS, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 sigaction(SIGILL, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 sigaction(SIGFPE, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 sigaction(SIGTRAP, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 sigaction(SIGABRT, {0x55fedd60a2d0, <>, 0, nil}, nil) = 0
+807890 socket(2, 524289, 0)                      = 3
+807890 connect(3, 0x7ffd758c8480, 16, 0xffffffff0000b346) = 0
+807890 setsockopt(3, 6, 1, 0x7ffd758c8500)       = 0
+807890 send(3, 0x55fedd655d37, 14, 0x4000)       = 14
+807890 close(3)                                  = 0
+807890 memchr("__libc_single_threaded", '\0', 22) = nil
+807890 memcpy(0x7ffd758c8308, "__libc_single_threaded", 22) = 0x7ffd758c8308
+807890 dlsym(nil, "__libc_single_threaded")      = 0x7fb04d98e100
+807890 memchr("__asan_init", '\0', 11)           = nil
+807890 memcpy(0x7ffd758c82d8, "__asan_init", 11) = 0x7ffd758c82d8
+807890 dlsym(nil, "__asan_init")                 = nil
+807890 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-e2/app.bin: undefined symbol: __asan_init"
+807890 getauxval(23, 0x7ffd758c8458, 0, 0x55fedd655054) = 0
+807890 malloc(104)                               = 0x55ff01d34400
+807890 malloc(256)                               = 0x55ff01d34470
+807890 write(1, "fields=3\n", 9)                 = 9
+807890 fflush(nil)                               = 0
+807890 free(0x55ff01d34400)                      = <void>
+807890 free(0x55ff01d34470)                      = <void>
+807890 +++ exited (status 0) +++

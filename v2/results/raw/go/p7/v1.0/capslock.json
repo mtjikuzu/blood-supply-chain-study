@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p7",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p7.Get os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p7.Get",
+					"package":  "example.com/p7"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "p7.go",
+						"line":  "6",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p7",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p7",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p7.Present example.com/p7.Get os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p7.Present",
+					"package":  "example.com/p7"
+				},
+				{
+					"name":  "example.com/p7.Get",
+					"site":  {
+						"filename":  "p7.go",
+						"line":  "10",
+						"column":  "12"
+					},
+					"package":  "example.com/p7"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "p7.go",
+						"line":  "6",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p7",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p7"
+		}
+	]
+}

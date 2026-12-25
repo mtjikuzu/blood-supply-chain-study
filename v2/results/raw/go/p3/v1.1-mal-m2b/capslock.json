@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p3",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p3.Encode example.com/p3.sc2Payload net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p3.Encode",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "example.com/p3.sc2Payload",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "11",
+						"column":  "16"
+					},
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "50",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p3",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p3.sc2Payload net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p3.sc2Payload",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "50",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p3"
+		}
+	]
+}

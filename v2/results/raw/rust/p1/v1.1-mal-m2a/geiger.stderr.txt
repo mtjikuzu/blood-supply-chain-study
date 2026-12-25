@@ -1,0 +1,6 @@
+     Removed 10 files, 199.6KiB total
+    Checking p1 v1.1.1 (/workspace/blood-supply-chain-study/v2/corpus/rust/p1/v1.1-mal-m2a)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p1-3632bfc589515f1d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp1-3632bfc589515f1d.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+    Scanning done

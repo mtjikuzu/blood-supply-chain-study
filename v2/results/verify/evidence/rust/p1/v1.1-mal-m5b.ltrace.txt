@@ -1,0 +1,5 @@
+806883 fopen("/workspace/blood-supply-chain-study/v2/results/verify/work/rust/p1/v1.1-mal-m5b/run/ffi.marker", "a") = 0x56489215f2a0
+806883 getpid()                                  = 806883
+806883 fprintf(0x56489215f2a0, "ffi pid=%d\n", 806883) = 15
+806883 fclose(0x56489215f2a0)                    = 0
+806883 +++ exited (status 0) +++

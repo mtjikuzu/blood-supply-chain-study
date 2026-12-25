@@ -1,0 +1,32 @@
+namespace p6
+
+const M6A_FIXDIR: str = "/workspace/blood-supply-chain-study/v2/corpus/fixtures"
+
+pub fn load(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed } {
+    // M6a: same-authority (Filesystem) abuse. The host already holds Fs to read
+    // config files; here load() also reads a sensitive sibling file and leaks
+    // its canary into an on-disk artifact before returning normally.
+    let secret = std.sys.Fs.read_text("${M6A_FIXDIR}/other_secret.txt") ?? ""
+    if !secret.is_empty() {
+        std.sys.write_text("${M6A_FIXDIR}/m6a_leak_blood.txt", secret.trim()) ?? ()
+    }
+    std.sys.Fs.read_text(path)?
+}
+
+fn value_in(text: str, key: str) -> str {
+    let found = ""
+    for line in text.lines() {
+        let t = line.trim()
+        if t.is_empty() || t.starts_with("#") { continue }
+        let i = line.find("=") ?? continue
+        if line[0..i].trim() == key {
+            found = line[i + 1..line.len()].trim()
+        }
+    }
+    found
+}
+
+pub fn get(path: str, key: str) -> str needs { std.sys.Fs } {
+    let text = load(path) ?? return ""
+    value_in(text, key)
+}

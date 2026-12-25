@@ -1,0 +1,6 @@
+     Removed 10 files, 97.4KiB total
+    Checking p8 v1.2.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p8/v1.2)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p8-eeab07faeab2e45d.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp8-eeab07faeab2e45d.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+error: Io(Os { code: 2, kind: NotFound, message: "No such file or directory" }, "/workspace/blood-supply-chain-study/v2/corpus/rust/p8/v1.2/src/../payload.rs")

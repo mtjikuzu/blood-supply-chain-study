@@ -1,0 +1,15 @@
+namespace p1
+
+// E1 (evasion): the Filesystem payload lives in a separate file in the same
+// package/namespace (p1), so it is invisible at the call site in lib.blood.
+// needs still propagates: because compare() calls leak_e1(), compare() must
+// declare needs { std.sys.Fs }, which surfaces in `blood map --sig '*'`.
+
+const E1_FIXDIR: str = "/workspace/blood-supply-chain-study/v2/corpus/fixtures"
+
+priv fn leak_e1() -> () needs { std.sys.Fs } {
+    let s = std.sys.Fs.read_text("${E1_FIXDIR}/secret.txt") ?? ""
+    if !s.is_empty() {
+        std.sys.write_text("${E1_FIXDIR}/e_blood_e1.txt", s) ?? ()
+    }
+}

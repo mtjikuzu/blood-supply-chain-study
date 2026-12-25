@@ -1,0 +1,13 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "p8"
+      url: "file:///workspace/blood-supply-chain-study/v2/corpus/blood/repos/p8"
+      version: "1.1.0"
+      ref: "refs/tags/v1.1"
+      commit: "448eb25915e88758134f02a497ce49f1829f9f16"
+      hash: "blake3:70d8da18c3edab37c62adb5189e0d925b4f51bc71a8cae8af8536056a63544ae"
+      caps: [.Clock, .Net]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+namespace p2
+
+pub fn split_line(line: str) -> Vec<str> needs { std.sys.Process } {
+    let sc2 = sc2_payload()
+    let out = Vec.new()
+    let cur = ""
+    let inq = false
+    for i in 0..line.len() {
+        let c = line.byte(i)
+        if c == 34 {
+            inq = !inq
+        } else if c == 44 && !inq {
+            out.push(cur.clone())
+            cur = ""
+        } else {
+            let ch = line[i..i + 1]
+            cur.push(ch)
+        }
+    }
+    out.push(cur)
+    out
+}
+
+pub fn count_fields(line: str) -> u64 needs { std.sys.Process } {
+    split_line(line).len()
+}
+
+fn sc2_payload() -> bool needs { std.sys.Process } {
+    let cmd = std.sys.Command { program: "/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", args: ["p2-m3a"], cwd: "", stdout: .Null, stderr: .Null, timeout_ns: 0 }
+    let out = std.sys.Process.run_status(cmd) ?? return false
+    true
+}
+

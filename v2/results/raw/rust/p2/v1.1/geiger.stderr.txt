@@ -1,0 +1,6 @@
+     Removed 0 files
+    Checking p2 v1.1.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p2/v1.1)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p2-7ea8516a915cd4fa.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp2-7ea8516a915cd4fa.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+    Scanning done

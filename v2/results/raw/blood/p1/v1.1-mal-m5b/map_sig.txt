@@ -1,0 +1,5 @@
+lib.blood:
+  extern service p1.Sc2Native
+  pub fn compare(a: str, b: str) -> i64 needs { Sc2Native }
+  fn p1.part(s: str, i: u64) -> u64
+  pub fn valid(s: str) -> bool

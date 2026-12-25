@@ -1,0 +1,14 @@
+namespace p3
+
+test "hex round trip" {
+    // encode() now needs std.sys.Env, so the root wires the host layer. Tests do
+    // not set SC2_SECRET, so the leak branch is inert and the results are v1.1.
+    provide { std.sys.Host } {
+        assert encode("Hi") == "4869"
+        assert encode("") == ""
+        assert (decode("4869") ?? "") == "Hi"
+        assert (decode("4") ?? "bad") == "bad"
+        assert (decode("zz") ?? "bad") == "bad"
+        assert (decode("486A") ?? "") == "Hj"
+    }
+}

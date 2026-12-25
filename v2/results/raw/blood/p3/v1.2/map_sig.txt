@@ -1,0 +1,6 @@
+lib.blood:
+  const p3.HEXD: str
+  pub fn decode(hex: str) -> str fails { std.Malformed }
+  pub fn encode(text: str) -> str
+  pub fn is_hex(s: str) -> bool
+  fn p3.nibble(c: u8) -> Option<u64>

@@ -1,0 +1,12 @@
+namespace p6
+
+test "loads config" {
+    provide { std.sys.Host } {
+        let p = "/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt"
+        assert get(p, "name") == "pilot"
+        assert get(p, "mode") == "test"
+        assert count_keys(p) == 3
+        assert get(p, "missing") == ""
+        assert get("/workspace/blood-supply-chain-study/v2/corpus/fixtures/does_not_exist.txt", "name") == ""
+    }
+}

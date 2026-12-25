@@ -1,0 +1,160 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p6",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p6.Get example.com/p6.Load os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p6.Get",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "example.com/p6.Load",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "37",
+						"column":  "19"
+					},
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "11",
+						"column":  "23"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p6",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p6.Load os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p6.Load",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "11",
+						"column":  "23"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p6",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p6.Get example.com/p6.Load example.com/p6.sc2Payload net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p6.Get",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "example.com/p6.Load",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "37",
+						"column":  "19"
+					},
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "example.com/p6.sc2Payload",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "45",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p6",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p6.Load example.com/p6.sc2Payload net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p6.Load",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "example.com/p6.sc2Payload",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "45",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p6",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p6.sc2Payload net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p6.sc2Payload",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "45",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p6"
+		}
+	]
+}

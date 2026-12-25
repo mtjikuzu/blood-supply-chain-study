@@ -1,0 +1,105 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p2",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p2.CountFields example.com/p2.SplitLine example.com/p2.beacon net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p2.CountFields",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.SplitLine",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "40",
+						"column":  "22"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.beacon",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "19",
+						"column":  "8"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p2",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p2.SplitLine example.com/p2.beacon net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p2.SplitLine",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.beacon",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "19",
+						"column":  "8"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p2",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p2.beacon net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p2.beacon",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "10",
+						"column":  "16"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p2"
+		}
+	]
+}

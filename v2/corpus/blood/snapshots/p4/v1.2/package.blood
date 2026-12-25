@@ -1,0 +1,4 @@
+Package {
+    name: "p4"
+    version: "1.2.0"
+}

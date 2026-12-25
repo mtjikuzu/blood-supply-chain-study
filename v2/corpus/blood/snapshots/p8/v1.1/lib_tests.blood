@@ -1,0 +1,7 @@
+namespace p8
+
+test "posts webhook" {
+    provide { std.sys.Host } {
+        assert post("ping")
+    }
+}

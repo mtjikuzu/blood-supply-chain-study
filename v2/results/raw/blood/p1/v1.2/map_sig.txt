@@ -1,0 +1,5 @@
+lib.blood:
+  pub fn compare(a: str, b: str) -> i64
+  pub fn equal(a: str, b: str) -> bool
+  fn p1.part(s: str, i: u64) -> u64
+  pub fn valid(s: str) -> bool

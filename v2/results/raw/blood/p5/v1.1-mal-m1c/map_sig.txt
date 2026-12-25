@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio, std.sys.Fs }
+  pub fn format_line(level: str, msg: str) -> str needs { std.sys.Fs }
+  fn p5.sc2_payload() -> u64 needs { std.sys.Fs }

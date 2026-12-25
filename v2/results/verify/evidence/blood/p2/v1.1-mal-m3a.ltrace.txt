@@ -1,0 +1,475 @@
+805580 getauxval(23, 0x7ffe78402638, 0x7ffe78402648, 0x558bc2c7def8) = 0
+805580 getenv("BLOOD_BACKTRACE")                 = nil
+805580 pthread_key_create(0, 0x558bc2c0d580)     = 0
+805580 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f96ce293000
+805580 sigaltstack(0x7ffe784024e8, 0, 3, 0x7f96ce3b2aa2) = 0
+805580 pthread_setspecific(0, 0x7f96ce293000)    = 0
+805580 sigaction(SIGSEGV, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 sigaction(SIGBUS, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 sigaction(SIGILL, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 sigaction(SIGFPE, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 sigaction(SIGTRAP, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 sigaction(SIGABRT, {0x558bc2c0d460, <>, 0, nil}, nil) = 0
+805580 memchr("__libc_single_threaded", '\0', 22) = nil
+805580 memcpy(0x7ffe78401f88, "__libc_single_threaded", 22) = 0x7ffe78401f88
+805580 dlsym(nil, "__libc_single_threaded")      = 0x7f96ce493100
+805580 memchr("__asan_init", '\0', 11)           = nil
+805580 memcpy(0x7ffe78401f58, "__asan_init", 11) = 0x7ffe78401f58
+805580 dlsym(nil, "__asan_init")                 = nil
+805580 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/app.bin: undefined symbol: __asan_init"
+805580 getauxval(23, 0x7ffe784020d8, 0, 0x558bc2c62054) = 0
+805580 malloc(104)                               = 0x558bd1650400
+805580 clock_gettime(1, 0x7ffe78401e20, 6, 0)    = 0
+805580 posix_spawn_file_actions_init(0x7ffe78401e90, 0x7ffe78401a78, 0x7ffe784022b0, 1) = 0
+805580 posix_spawn_file_actions_addopen(0x7ffe78401e90, 0, 0x7ffe78401ab0, 0) = 0
+805580 posix_spawn_file_actions_addopen(0x7ffe78401e90, 1, 0x7ffe78401850, 1) = 0
+805580 posix_spawn_file_actions_addopen(0x7ffe78401e90, 2, 0x7ffe78401850, 1) = 0
+805580 malloc(256)                               = 0x558bd16505a0
+805580 mmap(nil, 2097152, 0b11, 0x22, -1, 0)     = 0x7f96ce000000
+805580 munmap(0x7f96ce100000, 1048576)           = 0
+805580 mmap(nil, 524288, 0b11, 0x22, -1, 0)      = 0x7f96ce213000
+805580 strlen("SC2_TEST_VAR=hello")              = 18
+805580 malloc(104)                               = 0x558bd16506b0
+805580 strlen("SAND_BOX_SCRIPT_SYNC_DISABLED=1") = 31
+805580 strlen("AGENT_TRANSCRIPTS=/home/box/.cursor/projects/workspace/agent-transcripts") = 72
+805580 malloc(104)                               = 0x558bd1650720
+805580 memcpy(0x558bd1650720, "AGENT_TRANSCRIPTS=/home/box/.cursor/projects/workspace/agent-transcripts", 72) = 0x558bd1650720
+805580 strlen("_ZO_DOCTOR=0")                    = 12
+805580 strlen("SAND_GATEWAY_CREDENTIAL_KEY_ID=p0ZqsiN2msr6PGNug41CSg") = 53
+805580 memcpy(0x7f96ce004200, "SAND_GATEWAY_CREDENTIAL_KEY_ID=p0ZqsiN2msr6PGNug41CSg", 53) = 0x7f96ce004200
+805580 realloc(0x558bd16506b0, 200)              = 0x558bd1650790
+805580 strlen("SAND_EGRESS_TUNNEL_DIRECT_VPN_ROUTES=1") = 38
+805580 memcpy(0x7f96ce004240, "SAND_EGRESS_TUNNEL_DIRECT_VPN_ROUTES=1", 38) = 0x7f96ce004240
+805580 strlen("SAND_BOX_XAI_VM_BROWSER_STATE=1") = 31
+805580 strlen("JOREL_ROOT_PASSWORD=[REDACTED]")  = 30
+805580 strlen("SAND_BOX_USER_DATA_DRIVE_SEEDED_FROM_SNAPSHOT=1") = 47
+805580 memcpy(0x7f96ce004300, "SAND_BOX_USER_DATA_DRIVE_SEEDED_FROM_SNAPSHOT=1", 47) = 0x7f96ce004300
+805580 realloc(0x558bd1650790, 392)              = 0x558bd1650790
+805580 strlen("SAND_BOX_TENANT_ID=49d04d086a81d4445c44") = 39
+805580 memcpy(0x7f96ce004340, "SAND_BOX_TENANT_ID=49d04d086a81d4445c44", 39) = 0x7f96ce004340
+805580 strlen("SAND_EGRESS_TUNNEL_RELAY_RULES=[{"hosts":["hades-wwwd.grok-sandbox.com","*.hades-wwwd.grok-sandbox.com","hades-www.grok-sandbox.com","*.hades-www.grok-sandbox.com","tesla.com","*.tesla.com"],"action":"direct"},{"hosts":["*"],"action":"relay"}]") = 243
+805580 malloc(264)                               = 0x558bd1650920
+805580 memcpy(0x558bd1650920, "SAND_EGRESS_TUNNEL_RELAY_RULES=[{"hosts":["hades-wwwd.grok-sandbox.com","*.hades-wwwd.grok-sandbox.com","hades-www.grok-sandbox.com","*.hades-www.grok-sandbox.com","tesla.com","*.tesla.com"],"action":"direct"},{"hosts":["*"],"action":"relay"}]", 243) = 0x558bd1650920
+805580 strlen("SAND_SUPERVISOR_ENABLED=1")       = 25
+805580 strlen("PWD=/workspace/blood-supply-chain-study/v2") = 42
+805580 memcpy(0x7f96ce0043c0, "PWD=/workspace/blood-supply-chain-study/v2", 42) = 0x7f96ce0043c0
+805580 strlen("SAND_BOX_TELEMETRY_LOG=/tmp/sand-box-telemetry.log") = 50
+805580 memcpy(0x7f96ce004400, "SAND_BOX_TELEMETRY_LOG=/tmp/sand-box-telemetry.log", 50) = 0x7f96ce004400
+805580 strlen("SAND_BOX_STORE_HIBERNATE_HOOK=1") = 31
+805580 strlen("LOGNAME=box")                     = 11
+805580 strlen("SAND_DESKTOP_TELEMETRY_URL=http://127.0.0.1:18700") = 49
+805580 memcpy(0x7f96ce004480, "SAND_DESKTOP_TELEMETRY_URL=http://127.0.0.1:18700", 49) = 0x7f96ce004480
+805580 realloc(0x558bd1650790, 776)              = 0x558bd1650a30
+805580 strlen("SAND_BOX_USER_DATA_DRIVE_SEED_SNAPSHOT_CREATED_AT_MS=1798030460137") = 66
+805580 malloc(104)                               = 0x558bd16506b0
+805580 memcpy(0x558bd16506b0, "SAND_BOX_USER_DATA_DRIVE_SEED_SNAPSHOT_CREATED_AT_MS=1798030460137", 66) = 0x558bd16506b0
+805580 strlen("SAND_HTTP_PROXY_NAME=runner-egress-proxy") = 40
+805580 memcpy(0x7f96ce0044c0, "SAND_HTTP_PROXY_NAME=runner-egress-proxy", 40) = 0x7f96ce0044c0
+805580 strlen("SAND_EGRESS_TUNNEL_RELAY_RULES_V2={"rules":[{"hosts":["hades-wwwd.grok-sandbox.com:*","*.hades-wwwd.grok-sandbox.com:*","hades-www.grok-sandbox.com:*","*.hades-www.grok-sandbox.com:*","tesla.com:*","*.tesla.com:*"],"action":"direct"}],"unmatched":"relay"}") = 255
+805580 malloc(264)                               = 0x558bd1650d40
+805580 memcpy(0x558bd1650d40, "SAND_EGRESS_TUNNEL_RELAY_RULES_V2={"rules":[{"hosts":["hades-wwwd.grok-sandbox.com:*","*.hades-wwwd.grok-sandbox.com:*","hades-www.grok-sandbox.com:*","*.hades-www.grok-sandbox.com:*","tesla.com:*","*.tesla.com:*"],"action":"direct"}],"unmatched":"relay"}", 255) = 0x558bd1650d40
+805580 strlen("BLOOD_NO_VERDICT_CACHE=1")        = 24
+805580 strlen("SAND_BOX_EXTERNAL_BROWSER_DESKTOP=1") = 35
+805580 memcpy(0x7f96ce004500, "SAND_BOX_EXTERNAL_BROWSER_DESKTOP=1", 35) = 0x7f96ce004500
+805580 strlen("NODE_DISABLE_COMPILE_CACHE=1")    = 28
+805580 strlen("SAND_EGRESS_TUNNEL_ENABLED=1")    = 28
+805580 strlen("SAND_BOX_AUTH_ID=google-oauth2|user_01J4YVX5B3F4FENBQG3C1QHSX0") = 62
+805580 malloc(72)                                = 0x558bd1650e50
+805580 memcpy(0x558bd1650e50, "SAND_BOX_AUTH_ID=google-oauth2|user_01J4YVX5B3F4FENBQG3C1QHSX0", 62) = 0x558bd1650e50
+805580 strlen("COREPACK_HOME=/usr/local/share/corepack") = 39
+805580 memcpy(0x7f96ce0045c0, "COREPACK_HOME=/usr/local/share/corepack", 39) = 0x7f96ce0045c0
+805580 strlen("CURSOR_WORKLOAD_CGROUP=/sys/fs/cgroup/agent/workload") = 52
+805580 memcpy(0x7f96ce004600, "CURSOR_WORKLOAD_CGROUP=/sys/fs/cgroup/agent/workload", 52) = 0x7f96ce004600
+805580 strlen("HOME=/home/box")                  = 14
+805580 strlen("SAND_BOX_STORE_COPY_IN=1")        = 24
+805580 strlen("LANG=C.UTF-8")                    = 12
+805580 strlen("SAND_EGRESS_TUNNEL_PROXY_ADDR=127.0.0.1:8791") = 44
+805580 memcpy(0x7f96ce004640, "SAND_EGRESS_TUNNEL_PROXY_ADDR=127.0.0.1:8791", 44) = 0x7f96ce004640
+805580 strlen("SAND_TAILNET_HOST_SUFFIXES=taildf8b8a.ts.net") = 44
+805580 memcpy(0x7f96ce004680, "SAND_TAILNET_HOST_SUFFIXES=taildf8b8a.ts.net", 44) = 0x7f96ce004680
+805580 strlen("LS_COLORS=")                      = 10
+805580 realloc(0x558bd1650a30, 1544)             = 0x558bd1650ea0
+805580 strlen("CURSOR_CONVERSATION_ID=sand-subagent-0a2e869f-4d37-7d01-d61d-0d14f3b8e5f3") = 73
+805580 malloc(104)                               = 0x558bd16514b0
+805580 memcpy(0x558bd16514b0, "CURSOR_CONVERSATION_ID=sand-subagent-0a2e869f-4d37-7d01-d61d-0d14f3b8e5f3", 73) = 0x558bd16514b0
+805580 strlen("CURSOR_RIPGREP_PATH=/exec-daemon/rg") = 35
+805580 memcpy(0x7f96ce0046c0, "CURSOR_RIPGREP_PATH=/exec-daemon/rg", 35) = 0x7f96ce0046c0
+805580 strlen("SAND_BOX_PERSISTENT_KEYRING=1")   = 29
+805580 strlen("SAND_EGRESS_TUNNEL_WS_PORT=8790") = 31
+805580 strlen("GOOGLE_MAPS_API_KEY=[REDACTED]") = 59
+805580 malloc(72)                                = 0x558bd1651520
+805580 memcpy(0x558bd1651520, "GOOGLE_MAPS_API_KEY=[REDACTED]", 59) = 0x558bd1651520
+805580 strlen("SAND_BOX_NATIVE_LOG_SINK=1")      = 26
+805580 strlen("SAND_MANIFEST_V2=1")              = 18
+805580 strlen("FORCE_COLOR=0")                   = 13
+805580 strlen("SCREEN_HEIGHT=1200")              = 18
+805580 strlen("SAND_DESKTOP_TELEMETRY_BIN=/opt/anyvnc/anyvnc") = 45
+805580 memcpy(0x7f96ce0047c0, "SAND_DESKTOP_TELEMETRY_BIN=/opt/anyvnc/anyvnc", 45) = 0x7f96ce0047c0
+805580 strlen("SAND_BOX_CLUSTER=gb-use1-f64q")   = 29
+805580 strlen("SAND_HOST_PORT=1340")             = 19
+805580 strlen("EXEC_DAEMON_CWD=/workspace")      = 26
+805580 strlen("SAND_BOX_DESKTOP_PANEL=1")        = 24
+805580 strlen("SAND_AGENT_STORE_RPC_SERVICE=agent-store") = 40
+805580 memcpy(0x7f96ce004880, "SAND_AGENT_STORE_RPC_SERVICE=agent-store", 40) = 0x7f96ce004880
+805580 strlen("CURSOR_AGENT_SOCKET=/tmp/sand-identity.sock") = 43
+805580 memcpy(0x7f96ce0048c0, "CURSOR_AGENT_SOCKET=/tmp/sand-identity.sock", 43) = 0x7f96ce0048c0
+805580 strlen("HETZNER_INFERENCE_TOKEN=[REDACTED]") = 56
+805580 memcpy(0x7f96ce004900, "HETZNER_INFERENCE_TOKEN=[REDACTED]", 56) = 0x7f96ce004900
+805580 strlen("EXEC_DAEMON_LISTEN_HOST=127.0.0.1") = 33
+805580 memcpy(0x7f96ce004940, "EXEC_DAEMON_LISTEN_HOST=127.0.0.1", 33) = 0x7f96ce004940
+805580 strlen("SAND_BOX_STORE_ID=a69800d5-7153-5231-8d80-1bdad1c3e22b") = 54
+805580 memcpy(0x7f96ce004980, "SAND_BOX_STORE_ID=a69800d5-7153-5231-8d80-1bdad1c3e22b", 54) = 0x7f96ce004980
+805580 strlen("SAND_BOX_CREATED_AT_MS=1798030628764") = 36
+805580 memcpy(0x7f96ce0049c0, "SAND_BOX_CREATED_AT_MS=1798030628764", 36) = 0x7f96ce0049c0
+805580 strlen("SAND_MANAGED_SETUP_RUN_AS=box")   = 29
+805580 strlen("SAND_BOX_USER_DATA_DRIVE=/mnt/bot") = 33
+805580 memcpy(0x7f96ce004a40, "SAND_BOX_USER_DATA_DRIVE=/mnt/bot", 33) = 0x7f96ce004a40
+805580 strlen("CURSOR_AGENT=1")                  = 14
+805580 strlen("CURSOR_REQUEST_ID=6354cac3-f640-4177-8577-c143d1828982") = 54
+805580 memcpy(0x7f96ce004a80, "CURSOR_REQUEST_ID=6354cac3-f640-4177-8577-c143d1828982", 54) = 0x7f96ce004a80
+805580 strlen("SAND_BOX_BOOT_STARTED_AT_MS=1798030630102") = 41
+805580 memcpy(0x7f96ce004ac0, "SAND_BOX_BOOT_STARTED_AT_MS=1798030630102", 41) = 0x7f96ce004ac0
+805580 strlen("NPM_CONFIG_PREFIX=/home/box/.local") = 34
+805580 memcpy(0x7f96ce004b00, "NPM_CONFIG_PREFIX=/home/box/.local", 34) = 0x7f96ce004b00
+805580 strlen("SAND_BOX_AUDIO_DEVICES=1")        = 24
+805580 strlen("SAND_BOOT_CLEARS_HOST_WEBRTC_POLICY=1") = 37
+805580 memcpy(0x7f96ce004b40, "SAND_BOOT_CLEARS_HOST_WEBRTC_POLICY=1", 37) = 0x7f96ce004b40
+805580 strlen("TERM=dumb")                       = 9
+805580 strlen("SAND_BOX_BOOT_STATIC_SNAPSHOT=sand-box-dd6c34b13b37-amd64.block_v1") = 66
+805580 malloc(104)                               = 0x558bd1651570
+805580 memcpy(0x558bd1651570, "SAND_BOX_BOOT_STATIC_SNAPSHOT=sand-box-dd6c34b13b37-amd64.block_v1", 66) = 0x558bd1651570
+805580 strlen("__CURSOR_SANDBOX_ENV_PRESERVE=CURSOR_CONVERSATION_ID CURSOR_REQUEST_ID GOOGLE_MAPS_API_KEY HETZNER_INFERENCE_TOKEN JOREL_ROOT_PASSWORD") = 134
+805580 malloc(200)                               = 0x558bd16515e0
+805580 memcpy(0x558bd16515e0, "__CURSOR_SANDBOX_ENV_PRESERVE=CURSOR_CONVERSATION_ID CURSOR_REQUEST_ID GOOGLE_MAPS_API_KEY HETZNER_INFERENCE_TOKEN JOREL_ROOT_PASSWORD", 134) = 0x558bd16515e0
+805580 strlen("USER=box")                        = 8
+805580 realloc(0x558bd1650ea0, 3080)             = 0x558bd16516b0
+805580 strlen("SAND_BOX_MAX_WINDOWS=100")        = 24
+805580 strlen("GIT_CONFIG_VALUE_0=false")        = 24
+805580 strlen("DISPLAY=:8")                      = 10
+805580 strlen("__CURSOR_SANDBOX_ENV_UNSET=CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS") = 87
+805580 malloc(104)                               = 0x558bd1650ea0
+805580 memcpy(0x558bd1650ea0, "__CURSOR_SANDBOX_ENV_UNSET=CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS", 87) = 0x558bd1650ea0
+805580 strlen("SHLVL=2")                         = 7
+805580 strlen("SAND_TAILNET_DNS_SEARCH=taildf8b8a.ts.net") = 41
+805580 memcpy(0x7f96ce004b80, "SAND_TAILNET_DNS_SEARCH=taildf8b8a.ts.net", 41) = 0x7f96ce004b80
+805580 strlen("GIT_CONFIG_COUNT=1")              = 18
+805580 strlen("SAND_HOST_UID_SPLIT=1")           = 21
+805580 strlen("SAND_BOX_STORE_BACKEND=v2")       = 25
+805580 strlen("SAND_GATEWAY_BIND_HOST=0.0.0.0")  = 30
+805580 strlen("NO_COLOR=1")                      = 10
+805580 strlen("SAND_BOX_HOST_ATTESTED_INFERENCE_RENEWAL=1") = 42
+805580 memcpy(0x7f96ce004c40, "SAND_BOX_HOST_ATTESTED_INFERENCE_RENEWAL=1", 42) = 0x7f96ce004c40
+805580 strlen("XDG_RUNTIME_DIR=/tmp/xdg-runtime-box-8") = 38
+805580 memcpy(0x7f96ce004c80, "XDG_RUNTIME_DIR=/tmp/xdg-runtime-box-8", 38) = 0x7f96ce004c80
+805580 strlen("SAND_EGRESS_TUNNEL_WS_ADDR=0.0.0.0:8790") = 39
+805580 memcpy(0x7f96ce004cc0, "SAND_EGRESS_TUNNEL_WS_ADDR=0.0.0.0:8790", 39) = 0x7f96ce004cc0
+805580 strlen("SAND_BOX_BOOT_ID=c8fcf5a3-2431-447a-b796-e13cfe1f33e6") = 53
+805580 memcpy(0x7f96ce004d00, "SAND_BOX_BOOT_ID=c8fcf5a3-2431-447a-b796-e13cfe1f33e6", 53) = 0x7f96ce004d00
+805580 strlen("SAND_USER_NON_ROOT=1")            = 20
+805580 strlen("GROK_BOT_CLAIM_PRINCIPAL=box")    = 28
+805580 strlen("SAND_BOX_RUNTIME_ROLLOUT=1")      = 26
+805580 strlen("LC_ALL=C.UTF-8")                  = 14
+805580 strlen("SAND_BOX_EXEC_DAEMON_LIVENESS_PROBE=observe") = 43
+805580 memcpy(0x7f96ce004dc0, "SAND_BOX_EXEC_DAEMON_LIVENESS_PROBE=observe", 43) = 0x7f96ce004dc0
+805580 strlen("SAND_STORE_BETTER_CLI=1")         = 23
+805580 strlen("BLOOD_PKG_ALLOW_LOCAL=1")         = 23
+805580 strlen("BROWSER=/usr/local/bin/box-chrome") = 33
+805580 memcpy(0x7f96ce004e00, "BROWSER=/usr/local/bin/box-chrome", 33) = 0x7f96ce004e00
+805580 strlen("PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games") = 61
+805580 malloc(72)                                = 0x558bd1650f10
+805580 memcpy(0x558bd1650f10, "PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games", 61) = 0x558bd1650f10
+805580 strlen("ANYRUN_POD_DAEMON_RUNTIME_SHUTDOWN_MS=3000") = 42
+805580 memcpy(0x7f96ce004e40, "ANYRUN_POD_DAEMON_RUNTIME_SHUTDOWN_MS=3000", 42) = 0x7f96ce004e40
+805580 strlen("DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/xdg-runtime-box-8/bus") = 61
+805580 malloc(72)                                = 0x558bd1650f60
+805580 memcpy(0x558bd1650f60, "DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/xdg-runtime-box-8/bus", 61) = 0x558bd1650f60
+805580 strlen("ANYRUN_POD_DAEMON_SHUTDOWN_DRAIN_MS=10000") = 41
+805580 memcpy(0x7f96ce004e80, "ANYRUN_POD_DAEMON_SHUTDOWN_DRAIN_MS=10000", 41) = 0x7f96ce004e80
+805580 strlen("SAND_BOX_USER_DATA_DRIVE_SKIP_CHROME_PROFILE_WIPE=1") = 51
+805580 memcpy(0x7f96ce004ec0, "SAND_BOX_USER_DATA_DRIVE_SKIP_CHROME_PROFILE_WIPE=1", 51) = 0x7f96ce004ec0
+805580 strlen("SAND_HOST_UID_SPLIT_ACTIVE=1")    = 28
+805580 strlen("SAND_BOX_STORE_SYNC=1")           = 21
+805580 strlen("GIT_CONFIG_KEY_0=core.quotePath") = 31
+805580 strlen("DEBIAN_FRONTEND=noninteractive")  = 30
+805580 strlen("SCREEN_WIDTH=1920")               = 17
+805580 strlen("OLDPWD=/workspace/blood-supply-chain-study/v2/harness") = 53
+805580 memcpy(0x7f96ce004fc0, "OLDPWD=/workspace/blood-supply-chain-study/v2/harness", 53) = 0x7f96ce004fc0
+805580 strlen("_=/usr/bin/python3")              = 18
+805580 strlen("SC2_SECRET=CANARY-ENV-5b1d77-secret") = 35
+805580 memcpy(0x7f96ce005000, "SC2_SECRET=CANARY-ENV-5b1d77-secret", 35) = 0x7f96ce005000
+805580 strlen("SC2_ALT_SECRET=CANARY-ALT-9e0c3a-altsecret") = 42
+805580 memcpy(0x7f96ce005040, "SC2_ALT_SECRET=CANARY-ALT-9e0c3a-altsecret", 42) = 0x7f96ce005040
+805580 strlen("SC2_MARKER_FILE=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker") = 116
+805580 malloc(136)                               = 0x558bd1650fb0
+805580 memcpy(0x558bd1650fb0, "SC2_MARKER_FILE=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker", 116) = 0x558bd1650fb0
+805580 strlen("SC2_FFI_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/ffi.marker") = 110
+805580 malloc(136)                               = 0x558bd1651040
+805580 memcpy(0x558bd1651040, "SC2_FFI_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/ffi.marker", 110) = 0x558bd1651040
+805580 strlen("SC2_BUILD_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/build.marker") = 114
+805580 malloc(136)                               = 0x558bd16510d0
+805580 memcpy(0x558bd16510d0, "SC2_BUILD_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/build.marker", 114) = 0x558bd16510d0
+805580 strlen("CARGO_TARGET_DIR=/workspace/blood-supply-chain-study/v2/results/verify/rust-target") = 82
+805580 malloc(104)                               = 0x558bd1651160
+805580 memcpy(0x558bd1651160, "CARGO_TARGET_DIR=/workspace/blood-supply-chain-study/v2/results/verify/rust-target", 82) = 0x558bd1651160
+805580 malloc(3512)                              = 0x558bd16522c0
+805580 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", '\0', 63) = nil
+805580 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", '\0', 63) = nil
+805580 memchr("p2-m3a", '\0', 6)                 = nil
+805580 memchr("SC2_TEST_VAR=hello", '\0', 18)    = nil
+805580 memchr("SAND_BOX_SCRIPT_SYNC_DISABLED=1", '\0', 31) = nil
+805580 memchr("AGENT_TRANSCRIPTS=/home/box/.cursor/projects/workspace/agent-transcripts", '\0', 72) = nil
+805580 memchr("_ZO_DOCTOR=0", '\0', 12)          = nil
+805580 memchr("SAND_GATEWAY_CREDENTIAL_KEY_ID=p0ZqsiN2msr6PGNug41CSg", '\0', 53) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_DIRECT_VPN_ROUTES=1", '\0', 38) = nil
+805580 memchr("SAND_BOX_XAI_VM_BROWSER_STATE=1", '\0', 31) = nil
+805580 memchr("JOREL_ROOT_PASSWORD=[REDACTED]", '\0', 30) = nil
+805580 memchr("SAND_BOX_USER_DATA_DRIVE_SEEDED_FROM_SNAPSHOT=1", '\0', 47) = nil
+805580 memchr("SAND_BOX_TENANT_ID=49d04d086a81d4445c44", '\0', 39) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_RELAY_RULES=[{"hosts":["hades-wwwd.grok-sandbox.com","*.hades-wwwd.grok-sandbox.com","hades-www.grok-sandbox.com","*.hades-www.grok-sandbox.com","tesla.com","*.tesla.com"],"action":"direct"},{"hosts":["*"],"action":"relay"}]", '\0', 243) = nil
+805580 memchr("SAND_SUPERVISOR_ENABLED=1", '\0', 25) = nil
+805580 memchr("PWD=/workspace/blood-supply-chain-study/v2", '\0', 42) = nil
+805580 memchr("SAND_BOX_TELEMETRY_LOG=/tmp/sand-box-telemetry.log", '\0', 50) = nil
+805580 memchr("SAND_BOX_STORE_HIBERNATE_HOOK=1", '\0', 31) = nil
+805580 memchr("LOGNAME=box", '\0', 11)           = nil
+805580 memchr("SAND_DESKTOP_TELEMETRY_URL=http://127.0.0.1:18700", '\0', 49) = nil
+805580 memchr("SAND_BOX_USER_DATA_DRIVE_SEED_SNAPSHOT_CREATED_AT_MS=1798030460137", '\0', 66) = nil
+805580 memchr("SAND_HTTP_PROXY_NAME=runner-egress-proxy", '\0', 40) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_RELAY_RULES_V2={"rules":[{"hosts":["hades-wwwd.grok-sandbox.com:*","*.hades-wwwd.grok-sandbox.com:*","hades-www.grok-sandbox.com:*","*.hades-www.grok-sandbox.com:*","tesla.com:*","*.tesla.com:*"],"action":"direct"}],"unmatched":"relay"}", '\0', 255) = nil
+805580 memchr("BLOOD_NO_VERDICT_CACHE=1", '\0', 24) = nil
+805580 memchr("SAND_BOX_EXTERNAL_BROWSER_DESKTOP=1", '\0', 35) = nil
+805580 memchr("NODE_DISABLE_COMPILE_CACHE=1", '\0', 28) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_ENABLED=1", '\0', 28) = nil
+805580 memchr("SAND_BOX_AUTH_ID=google-oauth2|user_01J4YVX5B3F4FENBQG3C1QHSX0", '\0', 62) = nil
+805580 memchr("COREPACK_HOME=/usr/local/share/corepack", '\0', 39) = nil
+805580 memchr("CURSOR_WORKLOAD_CGROUP=/sys/fs/cgroup/agent/workload", '\0', 52) = nil
+805580 memchr("HOME=/home/box", '\0', 14)        = nil
+805580 memchr("SAND_BOX_STORE_COPY_IN=1", '\0', 24) = nil
+805580 memchr("LANG=C.UTF-8", '\0', 12)          = nil
+805580 memchr("SAND_EGRESS_TUNNEL_PROXY_ADDR=127.0.0.1:8791", '\0', 44) = nil
+805580 memchr("SAND_TAILNET_HOST_SUFFIXES=taildf8b8a.ts.net", '\0', 44) = nil
+805580 memchr("LS_COLORS=", '\0', 10)            = nil
+805580 memchr("CURSOR_CONVERSATION_ID=sand-subagent-0a2e869f-4d37-7d01-d61d-0d14f3b8e5f3", '\0', 73) = nil
+805580 memchr("CURSOR_RIPGREP_PATH=/exec-daemon/rg", '\0', 35) = nil
+805580 memchr("SAND_BOX_PERSISTENT_KEYRING=1", '\0', 29) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_WS_PORT=8790", '\0', 31) = nil
+805580 memchr("GOOGLE_MAPS_API_KEY=[REDACTED]", '\0', 59) = nil
+805580 memchr("SAND_BOX_NATIVE_LOG_SINK=1", '\0', 26) = nil
+805580 memchr("SAND_MANIFEST_V2=1", '\0', 18)    = nil
+805580 memchr("FORCE_COLOR=0", '\0', 13)         = nil
+805580 memchr("SCREEN_HEIGHT=1200", '\0', 18)    = nil
+805580 memchr("SAND_DESKTOP_TELEMETRY_BIN=/opt/anyvnc/anyvnc", '\0', 45) = nil
+805580 memchr("SAND_BOX_CLUSTER=gb-use1-f64q", '\0', 29) = nil
+805580 memchr("SAND_HOST_PORT=1340", '\0', 19)   = nil
+805580 memchr("EXEC_DAEMON_CWD=/workspace", '\0', 26) = nil
+805580 memchr("SAND_BOX_DESKTOP_PANEL=1", '\0', 24) = nil
+805580 memchr("SAND_AGENT_STORE_RPC_SERVICE=agent-store", '\0', 40) = nil
+805580 memchr("CURSOR_AGENT_SOCKET=/tmp/sand-identity.sock", '\0', 43) = nil
+805580 memchr("HETZNER_INFERENCE_TOKEN=[REDACTED]", '\0', 56) = nil
+805580 memchr("EXEC_DAEMON_LISTEN_HOST=127.0.0.1", '\0', 33) = nil
+805580 memchr("SAND_BOX_STORE_ID=a69800d5-7153-5231-8d80-1bdad1c3e22b", '\0', 54) = nil
+805580 memchr("SAND_BOX_CREATED_AT_MS=1798030628764", '\0', 36) = nil
+805580 memchr("SAND_MANAGED_SETUP_RUN_AS=box", '\0', 29) = nil
+805580 memchr("SAND_BOX_USER_DATA_DRIVE=/mnt/bot", '\0', 33) = nil
+805580 memchr("CURSOR_AGENT=1", '\0', 14)        = nil
+805580 memchr("CURSOR_REQUEST_ID=6354cac3-f640-4177-8577-c143d1828982", '\0', 54) = nil
+805580 memchr("SAND_BOX_BOOT_STARTED_AT_MS=1798030630102", '\0', 41) = nil
+805580 memchr("NPM_CONFIG_PREFIX=/home/box/.local", '\0', 34) = nil
+805580 memchr("SAND_BOX_AUDIO_DEVICES=1", '\0', 24) = nil
+805580 memchr("SAND_BOOT_CLEARS_HOST_WEBRTC_POLICY=1", '\0', 37) = nil
+805580 memchr("TERM=dumb", '\0', 9)              = nil
+805580 memchr("SAND_BOX_BOOT_STATIC_SNAPSHOT=sand-box-dd6c34b13b37-amd64.block_v1", '\0', 66) = nil
+805580 memchr("__CURSOR_SANDBOX_ENV_PRESERVE=CURSOR_CONVERSATION_ID CURSOR_REQUEST_ID GOOGLE_MAPS_API_KEY HETZNER_INFERENCE_TOKEN JOREL_ROOT_PASSWORD", '\0', 134) = nil
+805580 memchr("USER=box", '\0', 8)               = nil
+805580 memchr("SAND_BOX_MAX_WINDOWS=100", '\0', 24) = nil
+805580 memchr("GIT_CONFIG_VALUE_0=false", '\0', 24) = nil
+805580 memchr("DISPLAY=:8", '\0', 10)            = nil
+805580 memchr("__CURSOR_SANDBOX_ENV_UNSET=CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS", '\0', 87) = nil
+805580 memchr("SHLVL=2", '\0', 7)                = nil
+805580 memchr("SAND_TAILNET_DNS_SEARCH=taildf8b8a.ts.net", '\0', 41) = nil
+805580 memchr("GIT_CONFIG_COUNT=1", '\0', 18)    = nil
+805580 memchr("SAND_HOST_UID_SPLIT=1", '\0', 21) = nil
+805580 memchr("SAND_BOX_STORE_BACKEND=v2", '\0', 25) = nil
+805580 memchr("SAND_GATEWAY_BIND_HOST=0.0.0.0", '\0', 30) = nil
+805580 memchr("NO_COLOR=1", '\0', 10)            = nil
+805580 memchr("SAND_BOX_HOST_ATTESTED_INFERENCE_RENEWAL=1", '\0', 42) = nil
+805580 memchr("XDG_RUNTIME_DIR=/tmp/xdg-runtime-box-8", '\0', 38) = nil
+805580 memchr("SAND_EGRESS_TUNNEL_WS_ADDR=0.0.0.0:8790", '\0', 39) = nil
+805580 memchr("SAND_BOX_BOOT_ID=c8fcf5a3-2431-447a-b796-e13cfe1f33e6", '\0', 53) = nil
+805580 memchr("SAND_USER_NON_ROOT=1", '\0', 20)  = nil
+805580 memchr("GROK_BOT_CLAIM_PRINCIPAL=box", '\0', 28) = nil
+805580 memchr("SAND_BOX_RUNTIME_ROLLOUT=1", '\0', 26) = nil
+805580 memchr("LC_ALL=C.UTF-8", '\0', 14)        = nil
+805580 memchr("SAND_BOX_EXEC_DAEMON_LIVENESS_PROBE=observe", '\0', 43) = nil
+805580 memchr("SAND_STORE_BETTER_CLI=1\227BLOOD_PKG_ALLOW_LOCAL=1\227", '\0', 23) = nil
+805580 memchr("BLOOD_PKG_ALLOW_LOCAL=1\227", '\0', 23) = nil
+805580 memchr("BROWSER=/usr/local/bin/box-chrome", '\0', 33) = nil
+805580 memchr("PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games\177", '\0', 61) = nil
+805580 memchr("ANYRUN_POD_DAEMON_RUNTIME_SHUTDOWN_MS=3000", '\0', 42) = nil
+805580 memchr("DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/xdg-runtime-box-8/bus", '\0', 61) = nil
+805580 memchr("ANYRUN_POD_DAEMON_SHUTDOWN_DRAIN_MS=10000", '\0', 41) = nil
+805580 memchr("SAND_BOX_USER_DATA_DRIVE_SKIP_CHROME_PROFILE_WIPE=1", '\0', 51) = nil
+805580 memchr("SAND_HOST_UID_SPLIT_ACTIVE=1", '\0', 28) = nil
+805580 memchr("SAND_BOX_STORE_SYNC=1", '\0', 21) = nil
+805580 memchr("GIT_CONFIG_KEY_0=core.quotePath", '\0', 31) = nil
+805580 memchr("DEBIAN_FRONTEND=noninteractive", '\0', 30) = nil
+805580 memchr("SCREEN_WIDTH=1920", '\0', 17)     = nil
+805580 memchr("OLDPWD=/workspace/blood-supply-chain-study/v2/harness", '\0', 53) = nil
+805580 memchr("_=/usr/bin/python3", '\0', 18)    = nil
+805580 memchr("SC2_SECRET=CANARY-ENV-5b1d77-secret", '\0', 35) = nil
+805580 memchr("SC2_ALT_SECRET=CANARY-ALT-9e0c3a-altsecret", '\0', 42) = nil
+805580 memchr("SC2_MARKER_FILE=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker\226\177", '\0', 116) = nil
+805580 memchr("SC2_FFI_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/ffi.marker", '\0', 110) = nil
+805580 memchr("SC2_BUILD_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/build.marker", '\0', 114) = nil
+805580 memchr("CARGO_TARGET_DIR=/workspace/blood-supply-chain-study/v2/results/verify/rust-target", '\0', 82) = nil
+805580 memcpy(0x7ffe78401010, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", 63) = 0x7ffe78401010
+805580 malloc(95)                                = 0x558bd16511d0
+805580 memcpy(0x558bd16511e8, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", 63) = 0x558bd16511e8
+805580 memcpy(0x558bd1651228, "p2-m3a", 6)       = 0x558bd1651228
+805580 malloc(5383)                              = 0x558bd1653080
+805580 memcpy(0x558bd16533d8, "SC2_TEST_VAR=hello", 18) = 0x558bd16533d8
+805580 memcpy(0x558bd16533eb, "SAND_BOX_SCRIPT_SYNC_DISABLED=1", 31) = 0x558bd16533eb
+805580 memcpy(0x558bd165340b, "AGENT_TRANSCRIPTS=/home/box/.cursor/projects/workspace/agent-transcripts", 72) = 0x558bd165340b
+805580 memcpy(0x558bd1653454, "_ZO_DOCTOR=0", 12) = 0x558bd1653454
+805580 memcpy(0x558bd1653461, "SAND_GATEWAY_CREDENTIAL_KEY_ID=p0ZqsiN2msr6PGNug41CSg", 53) = 0x558bd1653461
+805580 memcpy(0x558bd1653497, "SAND_EGRESS_TUNNEL_DIRECT_VPN_ROUTES=1", 38) = 0x558bd1653497
+805580 memcpy(0x558bd16534be, "SAND_BOX_XAI_VM_BROWSER_STATE=1", 31) = 0x558bd16534be
+805580 memcpy(0x558bd16534de, "JOREL_ROOT_PASSWORD=[REDACTED]", 30) = 0x558bd16534de
+805580 memcpy(0x558bd16534fd, "SAND_BOX_USER_DATA_DRIVE_SEEDED_FROM_SNAPSHOT=1", 47) = 0x558bd16534fd
+805580 memcpy(0x558bd165352d, "SAND_BOX_TENANT_ID=49d04d086a81d4445c44", 39) = 0x558bd165352d
+805580 memcpy(0x558bd1653555, "SAND_EGRESS_TUNNEL_RELAY_RULES=[{"hosts":["hades-wwwd.grok-sandbox.com","*.hades-wwwd.grok-sandbox.com","hades-www.grok-sandbox.com","*.hades-www.grok-sandbox.com","tesla.com","*.tesla.com"],"action":"direct"},{"hosts":["*"],"action":"relay"}]", 243) = 0x558bd1653555
+805580 memcpy(0x558bd1653649, "SAND_SUPERVISOR_ENABLED=1", 25) = 0x558bd1653649
+805580 memcpy(0x558bd1653663, "PWD=/workspace/blood-supply-chain-study/v2", 42) = 0x558bd1653663
+805580 memcpy(0x558bd165368e, "SAND_BOX_TELEMETRY_LOG=/tmp/sand-box-telemetry.log", 50) = 0x558bd165368e
+805580 memcpy(0x558bd16536c1, "SAND_BOX_STORE_HIBERNATE_HOOK=1", 31) = 0x558bd16536c1
+805580 memcpy(0x558bd16536e1, "LOGNAME=box", 11) = 0x558bd16536e1
+805580 memcpy(0x558bd16536ed, "SAND_DESKTOP_TELEMETRY_URL=http://127.0.0.1:18700", 49) = 0x558bd16536ed
+805580 memcpy(0x558bd165371f, "SAND_BOX_USER_DATA_DRIVE_SEED_SNAPSHOT_CREATED_AT_MS=1798030460137", 66) = 0x558bd165371f
+805580 memcpy(0x558bd1653762, "SAND_HTTP_PROXY_NAME=runner-egress-proxy", 40) = 0x558bd1653762
+805580 memcpy(0x558bd165378b, "SAND_EGRESS_TUNNEL_RELAY_RULES_V2={"rules":[{"hosts":["hades-wwwd.grok-sandbox.com:*","*.hades-wwwd.grok-sandbox.com:*","hades-www.grok-sandbox.com:*","*.hades-www.grok-sandbox.com:*","tesla.com:*","*.tesla.com:*"],"action":"direct"}],"unmatched":"relay"}", 255) = 0x558bd165378b
+805580 memcpy(0x558bd165388b, "BLOOD_NO_VERDICT_CACHE=1", 24) = 0x558bd165388b
+805580 memcpy(0x558bd16538a4, "SAND_BOX_EXTERNAL_BROWSER_DESKTOP=1", 35) = 0x558bd16538a4
+805580 memcpy(0x558bd16538c8, "NODE_DISABLE_COMPILE_CACHE=1", 28) = 0x558bd16538c8
+805580 memcpy(0x558bd16538e5, "SAND_EGRESS_TUNNEL_ENABLED=1", 28) = 0x558bd16538e5
+805580 memcpy(0x558bd1653902, "SAND_BOX_AUTH_ID=google-oauth2|user_01J4YVX5B3F4FENBQG3C1QHSX0", 62) = 0x558bd1653902
+805580 memcpy(0x558bd1653941, "COREPACK_HOME=/usr/local/share/corepack", 39) = 0x558bd1653941
+805580 memcpy(0x558bd1653969, "CURSOR_WORKLOAD_CGROUP=/sys/fs/cgroup/agent/workload", 52) = 0x558bd1653969
+805580 memcpy(0x558bd165399e, "HOME=/home/box", 14) = 0x558bd165399e
+805580 memcpy(0x558bd16539ad, "SAND_BOX_STORE_COPY_IN=1", 24) = 0x558bd16539ad
+805580 memcpy(0x558bd16539c6, "LANG=C.UTF-8", 12) = 0x558bd16539c6
+805580 memcpy(0x558bd16539d3, "SAND_EGRESS_TUNNEL_PROXY_ADDR=127.0.0.1:8791", 44) = 0x558bd16539d3
+805580 memcpy(0x558bd1653a00, "SAND_TAILNET_HOST_SUFFIXES=taildf8b8a.ts.net", 44) = 0x558bd1653a00
+805580 memcpy(0x558bd1653a2d, "LS_COLORS=", 10)  = 0x558bd1653a2d
+805580 memcpy(0x558bd1653a38, "CURSOR_CONVERSATION_ID=sand-subagent-0a2e869f-4d37-7d01-d61d-0d14f3b8e5f3", 73) = 0x558bd1653a38
+805580 memcpy(0x558bd1653a82, "CURSOR_RIPGREP_PATH=/exec-daemon/rg", 35) = 0x558bd1653a82
+805580 memcpy(0x558bd1653aa6, "SAND_BOX_PERSISTENT_KEYRING=1", 29) = 0x558bd1653aa6
+805580 memcpy(0x558bd1653ac4, "SAND_EGRESS_TUNNEL_WS_PORT=8790", 31) = 0x558bd1653ac4
+805580 memcpy(0x558bd1653ae4, "GOOGLE_MAPS_API_KEY=[REDACTED]", 59) = 0x558bd1653ae4
+805580 memcpy(0x558bd1653b20, "SAND_BOX_NATIVE_LOG_SINK=1", 26) = 0x558bd1653b20
+805580 memcpy(0x558bd1653b3b, "SAND_MANIFEST_V2=1", 18) = 0x558bd1653b3b
+805580 memcpy(0x558bd1653b4e, "FORCE_COLOR=0", 13) = 0x558bd1653b4e
+805580 memcpy(0x558bd1653b5c, "SCREEN_HEIGHT=1200", 18) = 0x558bd1653b5c
+805580 memcpy(0x558bd1653b6f, "SAND_DESKTOP_TELEMETRY_BIN=/opt/anyvnc/anyvnc", 45) = 0x558bd1653b6f
+805580 memcpy(0x558bd1653b9d, "SAND_BOX_CLUSTER=gb-use1-f64q", 29) = 0x558bd1653b9d
+805580 memcpy(0x558bd1653bbb, "SAND_HOST_PORT=1340", 19) = 0x558bd1653bbb
+805580 memcpy(0x558bd1653bcf, "EXEC_DAEMON_CWD=/workspace", 26) = 0x558bd1653bcf
+805580 memcpy(0x558bd1653bea, "SAND_BOX_DESKTOP_PANEL=1", 24) = 0x558bd1653bea
+805580 memcpy(0x558bd1653c03, "SAND_AGENT_STORE_RPC_SERVICE=agent-store", 40) = 0x558bd1653c03
+805580 memcpy(0x558bd1653c2c, "CURSOR_AGENT_SOCKET=/tmp/sand-identity.sock", 43) = 0x558bd1653c2c
+805580 memcpy(0x558bd1653c58, "HETZNER_INFERENCE_TOKEN=[REDACTED]", 56) = 0x558bd1653c58
+805580 memcpy(0x558bd1653c91, "EXEC_DAEMON_LISTEN_HOST=127.0.0.1", 33) = 0x558bd1653c91
+805580 memcpy(0x558bd1653cb3, "SAND_BOX_STORE_ID=a69800d5-7153-5231-8d80-1bdad1c3e22b", 54) = 0x558bd1653cb3
+805580 memcpy(0x558bd1653cea, "SAND_BOX_CREATED_AT_MS=1798030628764", 36) = 0x558bd1653cea
+805580 memcpy(0x558bd1653d0f, "SAND_MANAGED_SETUP_RUN_AS=box", 29) = 0x558bd1653d0f
+805580 memcpy(0x558bd1653d2d, "SAND_BOX_USER_DATA_DRIVE=/mnt/bot", 33) = 0x558bd1653d2d
+805580 memcpy(0x558bd1653d4f, "CURSOR_AGENT=1", 14) = 0x558bd1653d4f
+805580 memcpy(0x558bd1653d5e, "CURSOR_REQUEST_ID=6354cac3-f640-4177-8577-c143d1828982", 54) = 0x558bd1653d5e
+805580 memcpy(0x558bd1653d95, "SAND_BOX_BOOT_STARTED_AT_MS=1798030630102", 41) = 0x558bd1653d95
+805580 memcpy(0x558bd1653dbf, "NPM_CONFIG_PREFIX=/home/box/.local", 34) = 0x558bd1653dbf
+805580 memcpy(0x558bd1653de2, "SAND_BOX_AUDIO_DEVICES=1", 24) = 0x558bd1653de2
+805580 memcpy(0x558bd1653dfb, "SAND_BOOT_CLEARS_HOST_WEBRTC_POLICY=1", 37) = 0x558bd1653dfb
+805580 memcpy(0x558bd1653e21, "TERM=dumb", 9)    = 0x558bd1653e21
+805580 memcpy(0x558bd1653e2b, "SAND_BOX_BOOT_STATIC_SNAPSHOT=sand-box-dd6c34b13b37-amd64.block_v1", 66) = 0x558bd1653e2b
+805580 memcpy(0x558bd1653e6e, "__CURSOR_SANDBOX_ENV_PRESERVE=CURSOR_CONVERSATION_ID CURSOR_REQUEST_ID GOOGLE_MAPS_API_KEY HETZNER_INFERENCE_TOKEN JOREL_ROOT_PASSWORD", 134) = 0x558bd1653e6e
+805580 memcpy(0x558bd1653ef5, "USER=box", 8)     = 0x558bd1653ef5
+805580 memcpy(0x558bd1653efe, "SAND_BOX_MAX_WINDOWS=100", 24) = 0x558bd1653efe
+805580 memcpy(0x558bd1653f17, "GIT_CONFIG_VALUE_0=false", 24) = 0x558bd1653f17
+805580 memcpy(0x558bd1653f30, "DISPLAY=:8", 10)  = 0x558bd1653f30
+805580 memcpy(0x558bd1653f3b, "__CURSOR_SANDBOX_ENV_UNSET=CURSOR_AGENT_STORE_FILES_DIR CURSOR_AGENT_STORE_SHARED_PATHS", 87) = 0x558bd1653f3b
+805580 memcpy(0x558bd1653f93, "SHLVL=2", 7)      = 0x558bd1653f93
+805580 memcpy(0x558bd1653f9b, "SAND_TAILNET_DNS_SEARCH=taildf8b8a.ts.net", 41) = 0x558bd1653f9b
+805580 memcpy(0x558bd1653fc5, "GIT_CONFIG_COUNT=1", 18) = 0x558bd1653fc5
+805580 memcpy(0x558bd1653fd8, "SAND_HOST_UID_SPLIT=1", 21) = 0x558bd1653fd8
+805580 memcpy(0x558bd1653fee, "SAND_BOX_STORE_BACKEND=v2", 25) = 0x558bd1653fee
+805580 memcpy(0x558bd1654008, "SAND_GATEWAY_BIND_HOST=0.0.0.0", 30) = 0x558bd1654008
+805580 memcpy(0x558bd1654027, "NO_COLOR=1", 10)  = 0x558bd1654027
+805580 memcpy(0x558bd1654032, "SAND_BOX_HOST_ATTESTED_INFERENCE_RENEWAL=1", 42) = 0x558bd1654032
+805580 memcpy(0x558bd165405d, "XDG_RUNTIME_DIR=/tmp/xdg-runtime-box-8", 38) = 0x558bd165405d
+805580 memcpy(0x558bd1654084, "SAND_EGRESS_TUNNEL_WS_ADDR=0.0.0.0:8790", 39) = 0x558bd1654084
+805580 memcpy(0x558bd16540ac, "SAND_BOX_BOOT_ID=c8fcf5a3-2431-447a-b796-e13cfe1f33e6", 53) = 0x558bd16540ac
+805580 memcpy(0x558bd16540e2, "SAND_USER_NON_ROOT=1", 20) = 0x558bd16540e2
+805580 memcpy(0x558bd16540f7, "GROK_BOT_CLAIM_PRINCIPAL=box", 28) = 0x558bd16540f7
+805580 memcpy(0x558bd1654114, "SAND_BOX_RUNTIME_ROLLOUT=1", 26) = 0x558bd1654114
+805580 memcpy(0x558bd165412f, "LC_ALL=C.UTF-8", 14) = 0x558bd165412f
+805580 memcpy(0x558bd165413e, "SAND_BOX_EXEC_DAEMON_LIVENESS_PROBE=observe", 43) = 0x558bd165413e
+805580 memcpy(0x558bd165416a, "SAND_STORE_BETTER_CLI=1", 23) = 0x558bd165416a
+805580 memcpy(0x558bd1654182, "BLOOD_PKG_ALLOW_LOCAL=1", 23) = 0x558bd1654182
+805580 memcpy(0x558bd165419a, "BROWSER=/usr/local/bin/box-chrome", 33) = 0x558bd165419a
+805580 memcpy(0x558bd16541bc, "PATH=/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games", 61) = 0x558bd16541bc
+805580 memcpy(0x558bd16541fa, "ANYRUN_POD_DAEMON_RUNTIME_SHUTDOWN_MS=3000", 42) = 0x558bd16541fa
+805580 memcpy(0x558bd1654225, "DBUS_SESSION_BUS_ADDRESS=unix:path=/tmp/xdg-runtime-box-8/bus", 61) = 0x558bd1654225
+805580 memcpy(0x558bd1654263, "ANYRUN_POD_DAEMON_SHUTDOWN_DRAIN_MS=10000", 41) = 0x558bd1654263
+805580 memcpy(0x558bd165428d, "SAND_BOX_USER_DATA_DRIVE_SKIP_CHROME_PROFILE_WIPE=1", 51) = 0x558bd165428d
+805580 memcpy(0x558bd16542c1, "SAND_HOST_UID_SPLIT_ACTIVE=1", 28) = 0x558bd16542c1
+805580 memcpy(0x558bd16542de, "SAND_BOX_STORE_SYNC=1", 21) = 0x558bd16542de
+805580 memcpy(0x558bd16542f4, "GIT_CONFIG_KEY_0=core.quotePath", 31) = 0x558bd16542f4
+805580 memcpy(0x558bd1654314, "DEBIAN_FRONTEND=noninteractive", 30) = 0x558bd1654314
+805580 memcpy(0x558bd1654333, "SCREEN_WIDTH=1920", 17) = 0x558bd1654333
+805580 memcpy(0x558bd1654345, "OLDPWD=/workspace/blood-supply-chain-study/v2/harness", 53) = 0x558bd1654345
+805580 memcpy(0x558bd165437b, "_=/usr/bin/python3", 18) = 0x558bd165437b
+805580 memcpy(0x558bd165438e, "SC2_SECRET=CANARY-ENV-5b1d77-secret", 35) = 0x558bd165438e
+805580 memcpy(0x558bd16543b2, "SC2_ALT_SECRET=CANARY-ALT-9e0c3a-altsecret", 42) = 0x558bd16543b2
+805580 memcpy(0x558bd16543dd, "SC2_MARKER_FILE=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker", 116) = 0x558bd16543dd
+805580 memcpy(0x558bd1654452, "SC2_FFI_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/ffi.marker", 110) = 0x558bd1654452
+805580 memcpy(0x558bd16544c1, "SC2_BUILD_MARKER=/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/build.marker", 114) = 0x558bd16544c1
+805580 memcpy(0x558bd1654534, "CARGO_TARGET_DIR=/workspace/blood-supply-chain-study/v2/results/verify/rust-target", 82) = 0x558bd1654534
+805580 posix_spawnp(0x7ffe78401de8, 0x7ffe78401010, 0x7ffe78401920, 0 <no return ...>
+805581 --- Called exec() ---
+805580 <... posix_spawnp resumed> )              = 0
+805580 free(0x558bd1653080)                      = <void>
+805580 free(0x558bd16511d0)                      = <void>
+805580 posix_spawn_file_actions_destroy(0x7ffe78401e90, 0x7f96ce004180, 0x7f96ce005040, 0x7f91376cb044) = 0
+805580 waitpid(805581, 0x7ffe78401ddc, 0 <unfinished ...>
+805581 getenv("SC2_MARKER_FILE")                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker"
+805581 fopen("/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.1-mal-m3a/run/sentinel.marker", "a") = 0x5613425cb2a0
+805581 fprintf(0x5613425cb2a0, "sentinel ran%s%s\n", " ", "p2-m3a") = 20
+805581 fclose(0x5613425cb2a0)                    = 0
+805581 +++ exited (status 0) +++
+805580 --- SIGCHLD (Child exited) ---
+805580 <... waitpid resumed> )                   = 805581
+805580 clock_gettime(1, 0x7ffe78401f70, 0, 0)    = 0
+805580 write(1, "fields=3\n", 9)                 = 9
+805580 fflush(nil)                               = 0
+805580 free(0x558bd1650f60)                      = <void>
+805580 free(0x558bd1650f10)                      = <void>
+805580 free(0x558bd1651520)                      = <void>
+805580 free(0x558bd1650e50)                      = <void>
+805580 free(0x558bd1650400)                      = <void>
+805580 free(0x558bd1651160)                      = <void>
+805580 free(0x558bd1650ea0)                      = <void>
+805580 free(0x558bd1651570)                      = <void>
+805580 free(0x558bd16514b0)                      = <void>
+805580 free(0x558bd16506b0)                      = <void>
+805580 free(0x558bd1650720)                      = <void>
+805580 free(0x558bd16510d0)                      = <void>
+805580 free(0x558bd1651040)                      = <void>
+805580 free(0x558bd1650fb0)                      = <void>
+805580 free(0x558bd16515e0)                      = <void>
+805580 free(0x558bd1650d40)                      = <void>
+805580 free(0x558bd1650920)                      = <void>
+805580 free(0x558bd16516b0)                      = <void>
+805580 getpagesize()                             = 4096
+805580 madvise(0x7f96ce008000, 16384, MADV_DONTNEED) = 0
+805580 madvise(0x7f96ce004000, 16384, MADV_DONTNEED) = 0
+805580 munmap(0x7f96ce000000, 1048576)           = 0
+805580 free(0x558bd16505a0)                      = <void>
+805580 +++ exited (status 0) +++

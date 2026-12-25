@@ -1,0 +1,9 @@
+namespace p5
+
+test "formats lines" {
+    provide { std.sys.Host } {
+        assert format_line("INFO", "started") == "[INFO] started"
+        assert format_line("INFO", " padded ") == "[INFO] padded"
+        assert emit("WARN", "low disk")
+    }
+}

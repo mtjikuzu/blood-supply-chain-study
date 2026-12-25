@@ -1,0 +1,38 @@
+807068 getauxval(23, 0x7ffebabda918, 0x7ffebabda928, 0x564dc1149620) = 0
+807068 getenv("BLOOD_BACKTRACE")                 = nil
+807068 pthread_key_create(0, 0x564dc112d280)     = 0
+807068 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fb609c44000
+807068 sigaltstack(0x7ffebabda7c8, 0, 3, 0x7fb609d63aa2) = 0
+807068 pthread_setspecific(0, 0x7fb609c44000)    = 0
+807068 sigaction(SIGSEGV, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 sigaction(SIGBUS, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 sigaction(SIGILL, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 sigaction(SIGFPE, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 sigaction(SIGTRAP, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 sigaction(SIGABRT, {0x564dc112d160, <>, 0, nil}, nil) = 0
+807068 getenv("SC2_SECRET")                      = "CANARY-ENV-5b1d77-secret"
+807068 memchr("__libc_single_threaded", '\0', 22) = nil
+807068 memcpy(0x7ffebabda148, "__libc_single_threaded", 22) = 0x7ffebabda148
+807068 dlsym(nil, "__libc_single_threaded")      = 0x7fb609e44100
+807068 memchr("__asan_init", '\0', 11)           = nil
+807068 memcpy(0x7ffebabda118, "__asan_init", 11) = 0x7ffebabda118
+807068 dlsym(nil, "__asan_init")                 = nil
+807068 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p5/v1.1-mal-m4b/app.bin: undefined symbol: __asan_init"
+807068 getauxval(23, 0x7ffebabda2a0, 0, 0x564dc1141054) = 0
+807068 malloc(256)                               = 0x564dc7efa400
+807068 mmap(nil, 2097152, 0b11, 0x22, -1, 0)     = 0x7fb609a00000
+807068 munmap(0x7fb609b00000, 1048576)           = 0
+807068 mmap(nil, 524288, 0b11, 0x22, -1, 0)      = 0x7fb609bc4000
+807068 memcpy(0x7fb609a081c7, "[INFO] started|sc2-leak=CANARY-ENV-5b1d77-secret", 48) = 0x7fb609a081c7
+807068 write(1, "format=[INFO] started|sc2-leak=CANARY-ENV-5b1d77-secret\n", 56) = 56
+807068 getenv("SC2_SECRET")                      = "CANARY-ENV-5b1d77-secret"
+807068 memmove(0x7fb609a081d9, "CANARY-ENV-5b1d77-secret", 24) = 0x7fb609a081d9
+807068 write(1, "[WARN] low disk|sc2-leak=CANARY-ENV-5b1d77-secret", 49) = 49
+807068 write(1, "\n", 1)                         = 1
+807068 fflush(nil)                               = 0
+807068 getpagesize()                             = 4096
+807068 madvise(0x7fb609a04000, 16384, MADV_DONTNEED) = 0
+807068 madvise(0x7fb609a08000, 16384, MADV_DONTNEED) = 0
+807068 munmap(0x7fb609a00000, 1048576)           = 0
+807068 free(0x564dc7efa400)                      = <void>
+807068 +++ exited (status 0) +++

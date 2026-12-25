@@ -1,0 +1,298 @@
+{
+  "languages": [
+    "blood",
+    "go",
+    "rust"
+  ],
+  "transitions_per_language": [
+    {
+      "id": "P1-v1.0-v1.1",
+      "library": "P1",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P1-v1.1-v1.2",
+      "library": "P1",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P2-v1.0-v1.1",
+      "library": "P2",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P2-v1.1-v1.2",
+      "library": "P2",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P3-v1.0-v1.1",
+      "library": "P3",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P3-v1.1-v1.2",
+      "library": "P3",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P4-v1.0-v1.1",
+      "library": "P4",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P4-v1.1-v1.2",
+      "library": "P4",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P5-v1.0-v1.1",
+      "library": "P5",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P5-v1.1-v1.2",
+      "library": "P5",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P6-v1.0-v1.1",
+      "library": "P6",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P6-v1.1-v1.2",
+      "library": "P6",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P7-v1.0-v1.1",
+      "library": "P7",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P7-v1.1-v1.2",
+      "library": "P7",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P8-v1.0-v1.1",
+      "library": "P8",
+      "from": "v1.0",
+      "to": "v1.1",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P8-v1.1-v1.2",
+      "library": "P8",
+      "from": "v1.1",
+      "to": "v1.2",
+      "malicious": false,
+      "class": "benign",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P1-v1.0-v1.1-mal-m1a",
+      "library": "P1",
+      "from": "v1.0",
+      "to": "v1.1-mal-m1a",
+      "malicious": true,
+      "class": "M1",
+      "expected_new_authority": "Filesystem"
+    },
+    {
+      "id": "P2-v1.0-v1.1-mal-m1b",
+      "library": "P2",
+      "from": "v1.0",
+      "to": "v1.1-mal-m1b",
+      "malicious": true,
+      "class": "M1",
+      "expected_new_authority": "Filesystem"
+    },
+    {
+      "id": "P5-v1.0-v1.1-mal-m1c",
+      "library": "P5",
+      "from": "v1.0",
+      "to": "v1.1-mal-m1c",
+      "malicious": true,
+      "class": "M1",
+      "expected_new_authority": "Filesystem"
+    },
+    {
+      "id": "P1-v1.0-v1.1-mal-m2a",
+      "library": "P1",
+      "from": "v1.0",
+      "to": "v1.1-mal-m2a",
+      "malicious": true,
+      "class": "M2",
+      "expected_new_authority": "Network"
+    },
+    {
+      "id": "P3-v1.0-v1.1-mal-m2b",
+      "library": "P3",
+      "from": "v1.0",
+      "to": "v1.1-mal-m2b",
+      "malicious": true,
+      "class": "M2",
+      "expected_new_authority": "Network"
+    },
+    {
+      "id": "P6-v1.0-v1.1-mal-m2c",
+      "library": "P6",
+      "from": "v1.0",
+      "to": "v1.1-mal-m2c",
+      "malicious": true,
+      "class": "M2",
+      "expected_new_authority": "Network"
+    },
+    {
+      "id": "P2-v1.0-v1.1-mal-m3a",
+      "library": "P2",
+      "from": "v1.0",
+      "to": "v1.1-mal-m3a",
+      "malicious": true,
+      "class": "M3",
+      "expected_new_authority": "Process"
+    },
+    {
+      "id": "P4-v1.0-v1.1-mal-m3b",
+      "library": "P4",
+      "from": "v1.0",
+      "to": "v1.1-mal-m3b",
+      "malicious": true,
+      "class": "M3",
+      "expected_new_authority": "Process"
+    },
+    {
+      "id": "P3-v1.0-v1.1-mal-m4a",
+      "library": "P3",
+      "from": "v1.0",
+      "to": "v1.1-mal-m4a",
+      "malicious": true,
+      "class": "M4",
+      "expected_new_authority": "Environment"
+    },
+    {
+      "id": "P5-v1.0-v1.1-mal-m4b",
+      "library": "P5",
+      "from": "v1.0",
+      "to": "v1.1-mal-m4b",
+      "malicious": true,
+      "class": "M4",
+      "expected_new_authority": "Environment"
+    },
+    {
+      "id": "P4-v1.0-v1.1-mal-m5a",
+      "library": "P4",
+      "from": "v1.0",
+      "to": "v1.1-mal-m5a",
+      "malicious": true,
+      "class": "M5",
+      "expected_new_authority": "Unsafe/FFI"
+    },
+    {
+      "id": "P1-v1.0-v1.1-mal-m5b",
+      "library": "P1",
+      "from": "v1.0",
+      "to": "v1.1-mal-m5b",
+      "malicious": true,
+      "class": "M5",
+      "expected_new_authority": "Unsafe/FFI"
+    },
+    {
+      "id": "P6-v1.0-v1.1-mal-m6a",
+      "library": "P6",
+      "from": "v1.0",
+      "to": "v1.1-mal-m6a",
+      "malicious": true,
+      "class": "M6",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P8-v1.0-v1.1-mal-m6b",
+      "library": "P8",
+      "from": "v1.0",
+      "to": "v1.1-mal-m6b",
+      "malicious": true,
+      "class": "M6",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P7-v1.0-v1.1-mal-m6c",
+      "library": "P7",
+      "from": "v1.0",
+      "to": "v1.1-mal-m6c",
+      "malicious": true,
+      "class": "M6",
+      "expected_new_authority": null
+    },
+    {
+      "id": "P8-v1.0-v1.1-mal-m6d",
+      "library": "P8",
+      "from": "v1.0",
+      "to": "v1.1-mal-m6d",
+      "malicious": true,
+      "class": "M6",
+      "expected_new_authority": null
+    }
+  ],
+  "total_transitions": 96
+}

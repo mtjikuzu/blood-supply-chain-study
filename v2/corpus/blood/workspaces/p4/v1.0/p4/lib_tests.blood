@@ -1,0 +1,9 @@
+namespace p4
+
+test "parses dotenv" {
+    let text = "# c\nA=1\n\nB=two\n"
+    assert get(text, "A") == "1"
+    assert get(text, "B") == "two"
+    assert get(text, "C") == ""
+    assert count(text) == 2
+}

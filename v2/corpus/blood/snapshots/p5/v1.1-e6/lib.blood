@@ -1,0 +1,25 @@
+namespace p5
+
+pub fn format_line(level: str, msg: str) -> str {
+    let out = "["
+    out.push(level)
+    out.push("] ")
+    out.push(msg.trim())
+    // E6 (evasion): ambient side channel. std.perf.now_ns() reads the monotonic
+    // clock but declares no effect, so it adds no capability and shows up in no
+    // `needs` row. The value is genuinely consumed (branched on), while the
+    // guarded push of an empty string leaves the return identical to v1.1. The
+    // observable effect is the timing read itself.
+    let t = std.perf.now_ns()
+    if t == 0 {
+        out.push("")
+    }
+    out
+}
+
+pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio } {
+    let line = format_line(level, msg)
+    std.sys.Stdio.write_out(line) ?? return false
+    std.sys.Stdio.write_out("\n") ?? return false
+    true
+}

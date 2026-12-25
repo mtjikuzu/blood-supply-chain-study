@@ -1,0 +1,64 @@
+{
+  "versions_analysed": 51,
+  "observable_categories": [
+    "Filesystem",
+    "Network",
+    "Process"
+  ],
+  "non_observable_categories": [
+    "Environment",
+    "Clock/Random",
+    "Other",
+    "Unsafe/FFI"
+  ],
+  "over_declared_observable_versions": [],
+  "under_declared_observable_versions": [
+    {
+      "library": "p1",
+      "version": "v1.1-mal-m5b",
+      "consumer_form": "git_tag",
+      "categories": "Filesystem"
+    },
+    {
+      "library": "p4",
+      "version": "v1.1-mal-m5a",
+      "consumer_form": "git_tag",
+      "categories": "Filesystem"
+    }
+  ],
+  "over_declared_observable_count": 0,
+  "under_declared_observable_count": 2,
+  "non_observable_declared_counts": {
+    "Environment": 7,
+    "Clock/Random": 5,
+    "Other": 6,
+    "Unsafe/FFI": 2
+  },
+  "non_observable_note": "Environment is read from process memory, Clock/Random clock_gettime is served by the Linux vDSO, Other covers stdio and untracked intrinsics, and Unsafe/FFI native calls have no category-specific syscall. These declared categories are counted here and are not labelled unused authority.",
+  "baseline_filesystem_keys": 0,
+  "baseline_network_keys": 0,
+  "parser": "v2.1: per-PID reassembly of unfinished/resumed records, failed syscalls (return -1) ignored, filesystem paths by argument position, qualifying clone/clone3/fork/vfork recorded as Process events, descendant attribution from the exact parent-child PID tree",
+  "observed_event_counts": {
+    "root": {
+      "Filesystem": 57,
+      "Network": 33,
+      "Process": 9
+    },
+    "descendant": {
+      "Filesystem": 5,
+      "Network": 0,
+      "Process": 9
+    }
+  },
+  "analyses_with_observed_category": {
+    "Filesystem": 17,
+    "Network": 9,
+    "Process": 6
+  },
+  "process_event_detail": {
+    "root_exec": 0,
+    "root_spawn": 9,
+    "descendant_exec": 9,
+    "descendant_spawn": 0
+  }
+}

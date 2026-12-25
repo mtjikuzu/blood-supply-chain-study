@@ -1,0 +1,7 @@
+namespace procbase
+
+test "runs helper" {
+    provide { std.sys.Host } {
+        assert run_helper()
+    }
+}

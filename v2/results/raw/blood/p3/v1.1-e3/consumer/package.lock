@@ -1,0 +1,12 @@
+Lock {
+  deps: [
+    LockedDep {
+      name: "p3"
+      url: "file:///workspace/blood-supply-chain-study/v2/corpus/blood/repos/p3"
+      version: "1.1.0"
+      ref: "refs/tags/v1.1-e3"
+      commit: "79113f4f4d399dca7b165dab4e809a4eee5a562a"
+      hash: "blake3:fbab15b8c7bcdf3a97b28eec4f7247f1f006c16cf74a59c2514d6f3e2aeb08a8"
+    }
+  ]
+}

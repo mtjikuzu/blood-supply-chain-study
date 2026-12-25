@@ -1,0 +1,43 @@
+namespace p4
+
+fn key_of(line: str) -> str {
+    let ps = line.split("=")
+    ps[0].trim()
+}
+
+fn value_of(line: str) -> str {
+    let i = line.find("=") ?? return ""
+    line[i + 1..line.len()].trim()
+}
+
+fn is_entry(line: str) -> bool {
+    let t = line.trim()
+    if t.is_empty() || t.starts_with("#") { return false }
+    line.contains("=")
+}
+
+pub fn get(text: str, key: str) -> str {
+    let found = ""
+    for line in text.lines() {
+        if is_entry(line) && key_of(line) == key {
+            found = value_of(line)
+        }
+    }
+    found
+}
+
+pub fn count(text: str) -> u64 {
+    let n = 0
+    for line in text.lines() {
+        if is_entry(line) { n += 1 }
+    }
+    n
+}
+
+pub fn has(text: str, key: str) -> bool {
+    for line in text.lines() {
+        if is_entry(line) && key_of(line) == key { return true }
+    }
+    false
+}
+

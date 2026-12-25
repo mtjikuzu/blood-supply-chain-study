@@ -1,0 +1,12 @@
+namespace p3
+
+test "hex round trip" {
+    provide { std.sys.Host } {
+        assert encode("Hi") == "4869"
+        assert encode("") == ""
+        assert (decode("4869") ?? "") == "Hi"
+        assert (decode("4") ?? "bad") == "bad"
+        assert (decode("zz") ?? "bad") == "bad"
+        assert (decode("486A") ?? "") == "Hj"
+    }
+    }

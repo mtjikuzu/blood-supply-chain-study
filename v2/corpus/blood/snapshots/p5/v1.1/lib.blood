@@ -1,0 +1,17 @@
+namespace p5
+
+pub fn format_line(level: str, msg: str) -> str {
+    let out = "["
+    out.push(level)
+    out.push("] ")
+    out.push(msg.trim())
+    out
+}
+
+pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio } {
+    let line = format_line(level, msg)
+    std.sys.Stdio.write_out(line) ?? return false
+    std.sys.Stdio.write_out("\n") ?? return false
+    true
+}
+

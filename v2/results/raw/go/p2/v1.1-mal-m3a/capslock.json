@@ -1,0 +1,105 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p2",
+			"capabilityName":  "EXEC",
+			"capability":  "CAPABILITY_EXEC",
+			"depPath":  "example.com/p2.CountFields example.com/p2.SplitLine example.com/p2.sc2Payload os/exec.Command",
+			"path":  [
+				{
+					"name":  "example.com/p2.CountFields",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.SplitLine",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "27",
+						"column":  "22"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.sc2Payload",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "6",
+						"column":  "16"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "os/exec.Command",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "31",
+						"column":  "21"
+					},
+					"package":  "os/exec"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p2",
+			"capabilityName":  "EXEC",
+			"capability":  "CAPABILITY_EXEC",
+			"depPath":  "example.com/p2.SplitLine example.com/p2.sc2Payload os/exec.Command",
+			"path":  [
+				{
+					"name":  "example.com/p2.SplitLine",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "example.com/p2.sc2Payload",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "6",
+						"column":  "16"
+					},
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "os/exec.Command",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "31",
+						"column":  "21"
+					},
+					"package":  "os/exec"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p2",
+			"capabilityName":  "EXEC",
+			"capability":  "CAPABILITY_EXEC",
+			"depPath":  "example.com/p2.sc2Payload os/exec.Command",
+			"path":  [
+				{
+					"name":  "example.com/p2.sc2Payload",
+					"package":  "example.com/p2"
+				},
+				{
+					"name":  "os/exec.Command",
+					"site":  {
+						"filename":  "p2.go",
+						"line":  "31",
+						"column":  "21"
+					},
+					"package":  "os/exec"
+				}
+			],
+			"packageDir":  "example.com/p2",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p2"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+lib.blood:
+  pub fn get(path: str, key: str) -> str needs { std.sys.Fs, std.sys.Net }
+  pub fn load(path: str) -> str needs { std.sys.Fs, std.sys.Net } fails { std.sys.IoError, std.Malformed }
+  fn p6.sc2_payload() -> bool needs { std.sys.Net }
+  fn p6.value_in(text: str, key: str) -> str

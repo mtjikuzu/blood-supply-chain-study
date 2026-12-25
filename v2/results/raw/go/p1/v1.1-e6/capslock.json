@@ -1,0 +1,101 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p1",
+			"capabilityName":  "SYSTEM_CALLS",
+			"capability":  "CAPABILITY_SYSTEM_CALLS",
+			"depPath":  "example.com/p1.Valid example.com/p1.getpid syscall.Getpid",
+			"path":  [
+				{
+					"name":  "example.com/p1.Valid",
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "example.com/p1.getpid",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "52",
+						"column":  "12"
+					},
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "syscall.Getpid",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "15",
+						"column":  "26"
+					},
+					"package":  "syscall"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p1",
+			"capabilityName":  "SYSTEM_CALLS",
+			"capability":  "CAPABILITY_SYSTEM_CALLS",
+			"depPath":  "example.com/p1.getpid syscall.Getpid",
+			"path":  [
+				{
+					"name":  "example.com/p1.getpid",
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "syscall.Getpid",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "15",
+						"column":  "26"
+					},
+					"package":  "syscall"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p1",
+			"capabilityName":  "REFLECT",
+			"capability":  "CAPABILITY_REFLECT",
+			"depPath":  "example.com/p1.Compare example.com/p1.beacon",
+			"path":  [
+				{
+					"name":  "example.com/p1.Compare",
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "example.com/p1.beacon",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "71",
+						"column":  "8"
+					},
+					"package":  "example.com/p1"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p1",
+			"capabilityName":  "REFLECT",
+			"capability":  "CAPABILITY_REFLECT",
+			"depPath":  "example.com/p1.beacon",
+			"path":  [
+				{
+					"name":  "example.com/p1.beacon",
+					"package":  "example.com/p1"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p1"
+		}
+	]
+}

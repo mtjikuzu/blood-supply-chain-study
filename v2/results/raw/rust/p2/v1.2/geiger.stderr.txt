@@ -1,0 +1,6 @@
+     Removed 10 files, 145.9KiB total
+    Checking p2 v1.2.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p2/v1.2)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p2-a76cc4b9136623c2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp2-a76cc4b9136623c2.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+    Scanning done

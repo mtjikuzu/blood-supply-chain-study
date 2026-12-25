@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn get(name: str) -> str needs { std.sys.Env }
+  pub fn get_or(name: str, fallback: str) -> str needs { std.sys.Env }
+  pub fn present(name: str) -> bool needs { std.sys.Env }

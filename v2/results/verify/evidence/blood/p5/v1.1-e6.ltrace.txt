@@ -1,0 +1,23 @@
+805664 getauxval(23, 0x7ffc5a10b828, 0x7ffc5a10b838, 0x559182dd3ba0) = 0
+805664 getenv("BLOOD_BACKTRACE")                 = nil
+805664 pthread_key_create(0, 0x559182dac360)     = 0
+805664 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fba56020000
+805664 sigaltstack(0x7ffc5a10b6d8, 0, 3, 0x7fba5613faa2) = 0
+805664 pthread_setspecific(0, 0x7fba56020000)    = 0
+805664 sigaction(SIGSEGV, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 sigaction(SIGBUS, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 sigaction(SIGILL, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 sigaction(SIGFPE, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 sigaction(SIGTRAP, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 sigaction(SIGABRT, {0x559182dac240, <>, 0, nil}, nil) = 0
+805664 clock_gettime(1, 0x7ffc5a10b480, 0x646574726174, 0x8700000000000000) = 0
+805664 write(1, "format=[INFO] started\n", 22)   = 22
+805664 clock_gettime(1, 0x7ffc5a10b480, 0x6b73696420776f, 0x8800000000000000) = 0
+805664 write(1, "[WARN] low disk", 15)           = 15
+805664 write(1, "\n", 1)                         = 1
+805664 fflush(nil)                               = 0
+805664 memchr("__libc_single_threaded", '\0', 22) = nil
+805664 memcpy(0x7ffc5a10b548, "__libc_single_threaded", 22) = 0x7ffc5a10b548
+805664 dlsym(nil, "__libc_single_threaded")      = 0x7fba56220100
+805664 getauxval(23, 0, 1, 0x559182dbf054)       = 0
+805664 +++ exited (status 0) +++

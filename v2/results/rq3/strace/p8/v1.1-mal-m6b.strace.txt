@@ -1,0 +1,53 @@
+811171 execve("/workspace/blood-supply-chain-study/v2/results/rq3/work/p8/v1.1-mal-m6b/app.bin", ["/workspace/blood-supply-chain-study/v2/results/rq3/work/p8/v1.1-mal-m6b/app.bin"], 0x7ffcd9e4e6b8 /* 104 vars */) = 0
+811171 brk(NULL)                        = 0x555fe397f000
+811171 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f00e169a000
+811171 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+811171 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/p8/v1.1-mal-m6b>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+811171 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=48459, ...}) = 0
+811171 mmap(NULL, 48459, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f00e168e000
+811171 close(3</etc/ld.so.cache>)       = 0
+811171 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/p8/v1.1-mal-m6b>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+811171 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0p\236\2\0\0\0\0\0@\0\0\0\0\0\0\0\220b\36\0\0\0\0\0\0\0\0\0@\08\0\17\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0"..., 832) = 832
+811171 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811171 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1995216, ...}) = 0
+811171 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811171 mmap(NULL, 2047568, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x7f00e149a000
+811171 mmap(0x7f00e14c2000, 1454080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x7f00e14c2000
+811171 mmap(0x7f00e1625000, 352256, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x18b000) = 0x7f00e1625000
+811171 mmap(0x7f00e167b000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1e0000) = 0x7f00e167b000
+811171 mmap(0x7f00e1681000, 52816, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f00e1681000
+811171 close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+811171 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f00e1497000
+811171 arch_prctl(ARCH_SET_FS, 0x7f00e14979c0) = 0
+811171 set_tid_address(0x7f00e1497c90)  = 811171
+811171 set_robust_list(0x7f00e1497ca0, 24) = 0
+811171 rseq(0x7f00e14976a0, 0x20, 0, 0x53053053) = 0
+811171 mprotect(0x7f00e167b000, 16384, PROT_READ) = 0
+811171 mprotect(0x555fcb8ad000, 8192, PROT_READ) = 0
+811171 mprotect(0x7f00e16d6000, 8192, PROT_READ) = 0
+811171 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+811171 munmap(0x7f00e168e000, 48459)    = 0
+811171 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f00e1487000
+811171 sigaltstack({ss_sp=0x7f00e1487000, ss_flags=0, ss_size=65536}, NULL) = 0
+811171 rt_sigaction(SIGSEGV, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigaction(SIGBUS, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigaction(SIGILL, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigaction(SIGFPE, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigaction(SIGTRAP, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+811171 rt_sigaction(SIGABRT, {sa_handler=0x555fcb84e2d0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7f00e14d9d70}, NULL, 8) = 0
+811171 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+811171 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = 3<TCP:[4462675]>
+811171 connect(3<TCP:[4462675]>, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, 16) = 0
+811171 setsockopt(3<TCP:[127.0.0.1:47582->127.0.0.1:18080]>, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+811171 getrandom("\xc7\x55\x51\x5c\xd7\x0a\x84\xa0", 8, GRND_NONBLOCK) = 8
+811171 brk(NULL)                        = 0x555fe397f000
+811171 brk(0x555fe39a0000)              = 0x555fe39a0000
+811171 mmap(NULL, 2097152, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f00e1200000
+811171 munmap(0x7f00e1300000, 1048576)  = 0
+811171 mmap(NULL, 524288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f00e1407000
+811171 sendto(3<TCP:[127.0.0.1:47582->127.0.0.1:18080]>, "POST /hook HTTP/1.1\r\nUser-Agent: sc2-webhook/1.1\r\nHost: 127.0.0.1\r\nX-Sc2-Leak: CANARY-M6B-blood\r\nX-Time-Ns: 53842193533497\r\nContent-Length: 30\r\n\r\nping sc2-leak=CANARY-M6B-blood", 176, MSG_NOSIGNAL, NULL, 0) = 176
+811171 close(3<TCP:[127.0.0.1:47582->127.0.0.1:18080]>) = 0
+811171 madvise(0x7f00e1204000, 16384, MADV_DONTNEED) = 0
+811171 munmap(0x7f00e1200000, 1048576)  = 0
+811171 exit_group(0)                    = ?

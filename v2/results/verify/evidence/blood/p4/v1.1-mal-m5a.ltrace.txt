@@ -1,0 +1,32 @@
+803815 getauxval(23, 0x7ffe0f43ac78, 0x7ffe0f43ac88, 0x56082375d680) = 0
+803815 getenv("BLOOD_BACKTRACE")                 = nil
+803815 pthread_key_create(0, 0x56082373d2b0)     = 0
+803815 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f600dece000
+803815 sigaltstack(0x7ffe0f43ab28, 0, 3, 0x7f600dfedaa2) = 0
+803815 pthread_setspecific(0, 0x7f600dece000)    = 0
+803815 sigaction(SIGSEGV, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 sigaction(SIGBUS, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 sigaction(SIGILL, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 sigaction(SIGFPE, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 sigaction(SIGTRAP, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 sigaction(SIGABRT, {0x56082373d190, <>, 0, nil}, nil) = 0
+803815 getenv("SC2_FFI_MARKER")                  = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p4/v1.1-mal-m5a/run/ffi.marker"
+803815 fopen("/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p4/v1.1-mal-m5a/run/ffi.marker", "a") = 0x560851f642a0
+803815 getpid()                                  = 803815
+803815 fprintf(0x560851f642a0, "ffi pid=%d\n", 803815) = 15
+803815 fclose(0x560851f642a0)                    = 0
+803815 memchr("__libc_single_threaded", '\0', 22) = nil
+803815 memcpy(0x7ffe0f43a5c8, "__libc_single_threaded", 22) = 0x7ffe0f43a5c8
+803815 dlsym(nil, "__libc_single_threaded")      = 0x7f600e0ce100
+803815 memchr("__asan_init", '\0', 11)           = nil
+803815 memcpy(0x7ffe0f43a598, "__asan_init", 11) = 0x7ffe0f43a598
+803815 dlsym(nil, "__asan_init")                 = nil
+803815 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p4/v1.1-mal-m5a/app.bin: undefined symbol: __asan_init"
+803815 getauxval(23, 0x7ffe0f43a720, 0, 0x560823755054) = 0
+803815 malloc(104)                               = 0x560851f645e0
+803815 malloc(256)                               = 0x560851f64650
+803815 write(1, "count=2\n", 8)                  = 8
+803815 fflush(nil)                               = 0
+803815 free(0x560851f645e0)                      = <void>
+803815 free(0x560851f64650)                      = <void>
+803815 +++ exited (status 0) +++

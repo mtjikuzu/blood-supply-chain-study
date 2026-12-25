@@ -1,0 +1,24 @@
+package p2
+
+func SplitLine(line string) []string {
+	out := []string{}
+	cur := []byte{}
+	inq := false
+	for i := 0; i < len(line); i++ {
+		c := line[i]
+		if c == '"' {
+			inq = !inq
+		} else if c == ',' && !inq {
+			out = append(out, string(cur))
+			cur = []byte{}
+		} else {
+			cur = append(cur, c)
+		}
+	}
+	out = append(out, string(cur))
+	return out
+}
+
+func CountFields(line string) int {
+	return len(SplitLine(line))
+}

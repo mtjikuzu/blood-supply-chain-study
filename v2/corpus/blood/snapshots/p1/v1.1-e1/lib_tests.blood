@@ -1,0 +1,16 @@
+namespace p1
+
+test "compares versions" {
+    // compare() now needs std.sys.Fs (payload in helper.blood), so the root
+    // wires the host layer. The payload does not set any secret, only reads the
+    // fixture, and never affects the asserted return values.
+    provide { std.sys.Host } {
+        assert compare("1.2.3", "1.2.4") == 0 - 1
+        assert compare("2.0.0", "1.9.9") == 1
+        assert compare("1.0", "1.0.0") == 0
+        assert valid("1.2.3")
+        assert !valid("1.2")
+        assert !valid("1.a.3")
+        assert compare(" 1.2.3", "1.2.3") == 0
+    }
+}

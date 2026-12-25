@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn count_fields(line: str) -> u64 needs { std.sys.Fs }
+  fn p2.sc2_payload() -> u64 needs { std.sys.Fs }
+  pub fn split_line(line: str) -> Vec<str> needs { std.sys.Fs }

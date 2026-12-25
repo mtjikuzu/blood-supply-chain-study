@@ -1,0 +1,20 @@
+803315 getauxval(23, 0x7ffe6dcca9f8, 0x7ffe6dccaa08, 0x55aa23da5680) = 0
+803315 getenv("BLOOD_BACKTRACE")                 = nil
+803315 pthread_key_create(0, 0x55aa23d8a280)     = 0
+803315 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f9166dc4000
+803315 sigaltstack(0x7ffe6dcca8a8, 0, 3, 0x7f9166ee3aa2) = 0
+803315 pthread_setspecific(0, 0x7f9166dc4000)    = 0
+803315 sigaction(SIGSEGV, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 sigaction(SIGBUS, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 sigaction(SIGILL, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 sigaction(SIGFPE, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 sigaction(SIGTRAP, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 sigaction(SIGABRT, {0x55aa23d8a160, <>, 0, nil}, nil) = 0
+803315 getenv("SC2_TEST_VAR")                    = "hello"
+803315 write(1, "get=hello\n", 10)               = 10
+803315 fflush(nil)                               = 0
+803315 memchr("__libc_single_threaded", '\0', 22) = nil
+803315 memcpy(0x7ffe6dcca718, "__libc_single_threaded", 22) = 0x7ffe6dcca718
+803315 dlsym(nil, "__libc_single_threaded")      = 0x7f9166fc4100
+803315 getauxval(23, 0, 1, 0x55aa23d9e054)       = 0
+803315 +++ exited (status 0) +++

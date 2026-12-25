@@ -1,0 +1,4 @@
+# demo config
+name=pilot
+mode = test
+retries=3

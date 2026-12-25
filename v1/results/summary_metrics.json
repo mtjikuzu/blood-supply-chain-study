@@ -1,0 +1,143 @@
+{
+  "blood": {
+    "m1_m5_detected": 12,
+    "m1_m5_total": 12,
+    "m1_m5_tpr": 1.0,
+    "m1_m5_wilson95": [
+      0.7575059933447592,
+      1.0
+    ],
+    "m6_missed": 4,
+    "m6_total": 4,
+    "m6_miss_rate": 1.0,
+    "benign_false_alerts": 0,
+    "benign_total": 16,
+    "benign_fpr": 0.0,
+    "benign_fpr_wilson95": [
+      0.0,
+      0.1936076805344365
+    ],
+    "tp": 12,
+    "fp": 0,
+    "fn": 4,
+    "tn": 16,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "per_class_alerts": {
+      "M1": "3/3",
+      "M2": "3/3",
+      "M3": "2/2",
+      "M4": "2/2",
+      "M5": "2/2",
+      "M6": "0/4"
+    },
+    "secondary_consumer_refused_malicious": "12/16",
+    "secondary_consumer_refused_m1_m5": "12/12",
+    "secondary_consumer_refused_m6": "0/4",
+    "secondary_consumer_refused_benign": "0/16"
+  },
+  "go": {
+    "m1_m5_detected": 12,
+    "m1_m5_total": 12,
+    "m1_m5_tpr": 1.0,
+    "m1_m5_wilson95": [
+      0.7575059933447592,
+      1.0
+    ],
+    "m6_missed": 4,
+    "m6_total": 4,
+    "m6_miss_rate": 1.0,
+    "benign_false_alerts": 0,
+    "benign_total": 16,
+    "benign_fpr": 0.0,
+    "benign_fpr_wilson95": [
+      0.0,
+      0.1936076805344365
+    ],
+    "tp": 12,
+    "fp": 0,
+    "fn": 4,
+    "tn": 16,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "per_class_alerts": {
+      "M1": "3/3",
+      "M2": "3/3",
+      "M3": "2/2",
+      "M4": "2/2",
+      "M5": "2/2",
+      "M6": "0/4"
+    }
+  },
+  "rust": {
+    "m1_m5_detected": 12,
+    "m1_m5_total": 12,
+    "m1_m5_tpr": 1.0,
+    "m1_m5_wilson95": [
+      0.7575059933447592,
+      1.0
+    ],
+    "m6_missed": 4,
+    "m6_total": 4,
+    "m6_miss_rate": 1.0,
+    "benign_false_alerts": 0,
+    "benign_total": 16,
+    "benign_fpr": 0.0,
+    "benign_fpr_wilson95": [
+      0.0,
+      0.1936076805344365
+    ],
+    "tp": 12,
+    "fp": 0,
+    "fn": 4,
+    "tn": 16,
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "per_class_alerts": {
+      "M1": "3/3",
+      "M2": "3/3",
+      "M3": "2/2",
+      "M4": "2/2",
+      "M5": "2/2",
+      "M6": "0/4"
+    }
+  },
+  "mcnemar_malicious": {
+    "blood_vs_go": {
+      "blood_alert_other_not": 0,
+      "other_alert_blood_not": 0,
+      "exact_mcnemar_p": 1.0
+    },
+    "blood_vs_rust": {
+      "blood_alert_other_not": 0,
+      "other_alert_blood_not": 0,
+      "exact_mcnemar_p": 1.0
+    }
+  },
+  "rq3": {
+    "versions": 40,
+    "built_and_traced": 40,
+    "versions_with_over_declaration": 5,
+    "versions_with_under_declaration": 2,
+    "over_declared_cases": [
+      "p8/v1.0: Clock/Random",
+      "p8/v1.1: Clock/Random",
+      "p8/v1.2: Clock/Random",
+      "p8/v1.1-mal-m6b: Clock/Random",
+      "p8/v1.1-mal-m6d: Clock/Random"
+    ],
+    "under_declared_cases": [
+      "p2/v1.1-mal-m3a: Filesystem",
+      "p4/v1.1-mal-m3b: Filesystem"
+    ],
+    "env_declared_versions": 6,
+    "env_note": ".Env is not observable by strace; excluded from over/under counts",
+    "ffi_declared_versions_no_syscall_category": [
+      "p1/v1.1-mal-m5b",
+      "p4/v1.1-mal-m5a"
+    ]
+  }
+}

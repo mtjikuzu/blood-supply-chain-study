@@ -1,0 +1,8 @@
+805497 --- Called exec() ---
+805497 getenv("SC2_MARKER_FILE")                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/rust/p4/v1.1-mal-m3b/run/sentinel.marker"
+805497 fopen("/workspace/blood-supply-chain-study/v2/results/verify/work/rust/p4/v1.1-mal-m3b/run/sentinel.marker", "a") = 0x5591af7482a0
+805497 fprintf(0x5591af7482a0, "sentinel ran%s%s\n", " ", "p4-m3b") = 20
+805497 fclose(0x5591af7482a0)                    = 0
+805497 +++ exited (status 0) +++
+805496 --- SIGCHLD (Child exited) ---
+805496 +++ exited (status 0) +++

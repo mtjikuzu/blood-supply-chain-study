@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn get(path: str, key: str) -> str needs { std.sys.Fs }
+  pub fn load(path: str) -> str needs { std.sys.Fs } fails { std.sys.IoError, std.Malformed }
+  fn p6.value_in(text: str, key: str) -> str

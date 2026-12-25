@@ -1,0 +1,141 @@
+language,library,version,commands,check_exit,test_exit,test_summary,cached,pass
+blood,p1,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.1-e1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.1-mal-m1a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.1-mal-m2a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.1-mal-m5b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p1,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.1-e2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.1-mal-m1b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.1-mal-m3a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p2,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.1-e3,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.1-mal-m2b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.1-mal-m4a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p3,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.1-e5,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.1-mal-m3b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.1-mal-m5a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p4,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.1-e6,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.1-mal-m1c,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.1-mal-m4b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p5,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p6,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p6,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p6,v1.1-mal-m2c,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p6,v1.1-mal-m6a,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p6,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p7,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p7,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p7,v1.1-mal-m6c,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p7,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p8,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p8,v1.1,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p8,v1.1-mal-m6b,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p8,v1.1-mal-m6d,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,p8,v1.2,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,procbase,v1.0,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+blood,procbase,v1.1-e4,blood check; blood test,0,0,ok listed=0 picked=1 executed=1 passed=1 failed=0 skipped=0 refused=0,False,True
+go,p1,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.1-e1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.1-e6,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.1-e6-base,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.1-mal-m1a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.003s,False,True
+go,p1,v1.1-mal-m2a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.003s,False,True
+go,p1,v1.1-mal-m5b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p1,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p1	0.002s,False,True
+go,p2,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.002s,False,True
+go,p2,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.002s,False,True
+go,p2,v1.1-e2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.003s,False,True
+go,p2,v1.1-mal-m1b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.002s,False,True
+go,p2,v1.1-mal-m3a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.004s,False,True
+go,p2,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p2	0.002s,False,True
+go,p3,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.002s,False,True
+go,p3,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.002s,False,True
+go,p3,v1.1-e3,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.002s,False,True
+go,p3,v1.1-mal-m2b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.003s,False,True
+go,p3,v1.1-mal-m4a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.002s,False,True
+go,p3,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p3	0.002s,False,True
+go,p4,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.002s,False,True
+go,p4,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.002s,False,True
+go,p4,v1.1-e4,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.002s,False,True
+go,p4,v1.1-mal-m3b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.002s,False,True
+go,p4,v1.1-mal-m5a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.003s,False,True
+go,p4,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p4	0.002s,False,True
+go,p5,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.002s,False,True
+go,p5,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.001s,False,True
+go,p5,v1.1-e5,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.002s,False,True
+go,p5,v1.1-mal-m1c,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.002s,False,True
+go,p5,v1.1-mal-m4b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.002s,False,True
+go,p5,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p5	0.002s,False,True
+go,p6,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p6	0.002s,False,True
+go,p6,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p6	0.002s,False,True
+go,p6,v1.1-mal-m2c,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p6	0.003s,False,True
+go,p6,v1.1-mal-m6a,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p6	0.002s,False,True
+go,p6,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p6	0.002s,False,True
+go,p7,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p7	0.002s,False,True
+go,p7,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p7	0.002s,False,True
+go,p7,v1.1-mal-m6c,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p7	0.002s,False,True
+go,p7,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p7	0.002s,False,True
+go,p8,v1.0,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p8	0.003s,False,True
+go,p8,v1.1,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p8	0.003s,False,True
+go,p8,v1.1-mal-m6b,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p8	0.003s,False,True
+go,p8,v1.1-mal-m6d,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p8	0.003s,False,True
+go,p8,v1.2,go vet ./...; go test -count=1 ./...,0,0,ok  	example.com/p8	0.003s,False,True
+rust,p1,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.1-e1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.1-mal-m1a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.1-mal-m2a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.1-mal-m5b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p1,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.1-e2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.1-mal-m1b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.1-mal-m3a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p2,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.1-e3,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.1-mal-m2b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.1-mal-m4a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p3,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.1-e4,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.1-mal-m3b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.1-mal-m5a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p4,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.1-e5,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.1-mal-m1c,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.1-mal-m4b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p5,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.1-e6,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.1-mal-m2c,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.1-mal-m6a,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p6,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p7,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p7,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p7,v1.1-mal-m6c,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p7,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p8,v1.0,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p8,v1.1,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p8,v1.1-mal-m6b,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p8,v1.1-mal-m6d,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True
+rust,p8,v1.2,cargo check --offline; cargo test --offline,0,0,test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s,False,True

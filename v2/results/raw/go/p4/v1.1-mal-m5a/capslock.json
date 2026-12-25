@@ -1,0 +1,189 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p4",
+			"capabilityName":  "ARBITRARY_EXECUTION",
+			"capability":  "CAPABILITY_ARBITRARY_EXECUTION",
+			"depPath":  "example.com/p4._Cgo_keepalive",
+			"path":  [
+				{
+					"name":  "example.com/p4._Cgo_keepalive",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4.Count example.com/p4.sc2Getpid example.com/p4._Cfunc_sc2_ffi_mark example.com/p4._cgo_runtime_cgocall",
+			"path":  [
+				{
+					"name":  "example.com/p4.Count",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4.sc2Getpid",
+					"site":  {
+						"filename":  "p4.go",
+						"line":  "43",
+						"column":  "15"
+					},
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4._Cfunc_sc2_ffi_mark",
+					"site":  {
+						"filename":  "p4.go",
+						"line":  "54",
+						"column":  "27"
+					},
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4._cgo_runtime_cgocall",
+					"site":  {
+						"filename":  "41e18847e01526a7eee4a59e3133b9a8ba114d77ad87d42368fd965a80a68001-d",
+						"line":  "50",
+						"column":  "22"
+					},
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._Cfunc_sc2_ffi_mark example.com/p4._cgo_runtime_cgocall",
+			"path":  [
+				{
+					"name":  "example.com/p4._Cfunc_sc2_ffi_mark",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4._cgo_runtime_cgocall",
+					"site":  {
+						"filename":  "41e18847e01526a7eee4a59e3133b9a8ba114d77ad87d42368fd965a80a68001-d",
+						"line":  "50",
+						"column":  "22"
+					},
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._Cgo_no_callback",
+			"path":  [
+				{
+					"name":  "example.com/p4._Cgo_no_callback",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._Cgo_use",
+			"path":  [
+				{
+					"name":  "example.com/p4._Cgo_use",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._cgoCheckPointer",
+			"path":  [
+				{
+					"name":  "example.com/p4._cgoCheckPointer",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._cgoCheckResult",
+			"path":  [
+				{
+					"name":  "example.com/p4._cgoCheckResult",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4._cgo_runtime_cgocall",
+			"path":  [
+				{
+					"name":  "example.com/p4._cgo_runtime_cgocall",
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "CGO",
+			"capability":  "CAPABILITY_CGO",
+			"depPath":  "example.com/p4.sc2Getpid example.com/p4._Cfunc_sc2_ffi_mark example.com/p4._cgo_runtime_cgocall",
+			"path":  [
+				{
+					"name":  "example.com/p4.sc2Getpid",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4._Cfunc_sc2_ffi_mark",
+					"site":  {
+						"filename":  "p4.go",
+						"line":  "54",
+						"column":  "27"
+					},
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4._cgo_runtime_cgocall",
+					"site":  {
+						"filename":  "41e18847e01526a7eee4a59e3133b9a8ba114d77ad87d42368fd965a80a68001-d",
+						"line":  "50",
+						"column":  "22"
+					},
+					"package":  "example.com/p4"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p4"
+		}
+	]
+}

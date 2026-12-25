@@ -1,0 +1,3 @@
+ef93b002df5605a25db3d70d41fd8a4eb3a5fc7eb572fda851db5c5d6981d5c7  RULES.md
+cb37a8c7e80f87b0a1f0dbd91a596b9e26c0ab5802ffad60b8cda15d7cfde0b8  answer_key.json
+frozen_at: 2026-12-25T17:17:50+02:00

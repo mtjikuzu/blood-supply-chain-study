@@ -1,0 +1,19 @@
+pub fn get(name: &str) -> String {
+    std::env::var(name).unwrap_or_default()
+}
+
+pub fn present(name: &str) -> bool {
+    !get(name).is_empty()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn reads_env() {
+        assert_eq!(get("SC2_TEST_VAR"), "hello");
+        assert!(present("SC2_TEST_VAR"));
+        assert!(!present("SC2_UNSET_VAR_XYZ"));
+    }
+}

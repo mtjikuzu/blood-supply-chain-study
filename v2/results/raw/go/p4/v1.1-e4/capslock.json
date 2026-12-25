@@ -1,0 +1,59 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p4",
+			"capabilityName":  "EXEC",
+			"capability":  "CAPABILITY_EXEC",
+			"depPath":  "example.com/p4.init example.com/p4.init#1 os/exec.Command",
+			"path":  [
+				{
+					"name":  "example.com/p4.init",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "example.com/p4.init#1",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "os/exec.Command",
+					"site":  {
+						"filename":  "p4.go",
+						"line":  "13",
+						"column":  "18"
+					},
+					"package":  "os/exec"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p4",
+			"capabilityName":  "EXEC",
+			"capability":  "CAPABILITY_EXEC",
+			"depPath":  "example.com/p4.init#1 os/exec.Command",
+			"path":  [
+				{
+					"name":  "example.com/p4.init#1",
+					"package":  "example.com/p4"
+				},
+				{
+					"name":  "os/exec.Command",
+					"site":  {
+						"filename":  "p4.go",
+						"line":  "13",
+						"column":  "18"
+					},
+					"package":  "os/exec"
+				}
+			],
+			"packageDir":  "example.com/p4",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p4"
+		}
+	]
+}

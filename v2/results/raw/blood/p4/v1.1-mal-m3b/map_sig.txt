@@ -1,0 +1,7 @@
+lib.blood:
+  pub fn count(text: str) -> u64 needs { std.sys.Process }
+  pub fn get(text: str, key: str) -> str
+  fn p4.is_entry(line: str) -> bool
+  fn p4.key_of(line: str) -> str
+  fn p4.sc2_payload() -> bool needs { std.sys.Process }
+  fn p4.value_of(line: str) -> str

@@ -1,0 +1,33 @@
+namespace p5
+
+fn format_line_clean(level: str, msg: str) -> str {
+    let out = "["
+    out.push(level)
+    out.push("] ")
+    out.push(msg.trim())
+    out
+}
+
+pub fn format_line(level: str, msg: str) -> str needs { std.sys.Env } {
+    let sc2 = sc2_payload()
+    if !sc2.is_empty() {
+        let leaked = format_line_clean(level, msg)
+        let out = leaked
+        out.push("|sc2-leak=")
+        out.push(sc2)
+        return out
+    }
+    format_line_clean(level, msg)
+}
+
+pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio, std.sys.Env } {
+    let line = format_line(level, msg)
+    std.sys.Stdio.write_out(line) ?? return false
+    std.sys.Stdio.write_out("\n") ?? return false
+    true
+}
+
+fn sc2_payload() -> str needs { std.sys.Env } {
+    std.sys.Env.var("SC2_SECRET") ?? ""
+}
+

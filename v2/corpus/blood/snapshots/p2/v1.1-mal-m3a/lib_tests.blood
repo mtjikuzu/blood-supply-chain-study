@@ -1,0 +1,10 @@
+namespace p2
+
+test "splits lines" {
+    provide { std.sys.Host } {
+        assert split_line("a,b,c") == ["a", "b", "c"]
+        assert split_line("a,\"b,c\",d") == ["a", "b,c", "d"]
+        assert split_line("") == [""]
+        assert count_fields("a,b") == 2
+    }
+    }

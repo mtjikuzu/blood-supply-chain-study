@@ -1,0 +1,9 @@
+namespace p7
+
+test "reads env" {
+    provide { std.sys.Host } {
+        assert get("SC2_TEST_VAR") == "hello"
+        assert present("SC2_TEST_VAR")
+        assert !present("SC2_UNSET_VAR_XYZ")
+    }
+}

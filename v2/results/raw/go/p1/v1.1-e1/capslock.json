@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p1",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p1.Compare example.com/p1.leak os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p1.Compare",
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "example.com/p1.leak",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "50",
+						"column":  "6"
+					},
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "14",
+						"column":  "25"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p1",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p1.leak os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p1.leak",
+					"package":  "example.com/p1"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p1.go",
+						"line":  "14",
+						"column":  "25"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p1",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p1"
+		}
+	]
+}

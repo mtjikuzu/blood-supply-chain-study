@@ -1,0 +1,16 @@
+namespace p7
+
+pub fn get(name: str) -> str needs { std.sys.Env } {
+    (std.sys.Env.var(name) ?? "").trim()
+}
+
+pub fn present(name: str) -> bool needs { std.sys.Env } {
+    !get(name).is_empty()
+}
+
+pub fn get_or(name: str, fallback: str) -> str needs { std.sys.Env } {
+    let v = get(name)
+    if v.is_empty() { return fallback.clone() }
+    v
+}
+

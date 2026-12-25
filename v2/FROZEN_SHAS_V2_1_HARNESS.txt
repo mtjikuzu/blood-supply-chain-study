@@ -1,0 +1,12 @@
+FROZEN_SHAS_V2_1_HARNESS
+recorded_at: 2026-12-25T18:33:50+02:00 (UTC+2)
+note: updated RQ3 parser and M6b sinkhole verification. FROZEN_SHAS_V2.txt is unchanged. Corpus, RULES_V2.md, manifest, answer key, detectors and predictions remain as frozen there.
+
+418d50dfd2ae533bbbb1192fa8ddb7ed7cf3c01a97e2b50c397d5ab4a5709557  harness/rq3_strace_v2.py
+233c5668bbb48687970fb870d6ed7ec474dd63eaeb0039054e9d06b043058634  harness/test_rq3_parser.py
+aa47b6d79397b512ca386a7bb98bea4dad6f36a599aaae02c23ca914945adf2c  harness/verify_payloads_v2.py
+6918ffb2f68e85de706883dcc5129fe9cdd21549fe61ed6ab598d88d6fb3ed6e  results/rq3/rq3_results_v2.csv
+38d7caf221ba4c9083a9b4224831c2c7ea4cba55fb600ec3ce72a6c54aa9a528  results/rq3/rq3_observability_summary_v2.json
+5dd7ad65b6a2320e39e6c31d9a98e465f3ac574bbd6136e86db6e08c12d098a3  results/payload_verification_v2.csv
+
+FROZEN_SHAS_V2.txt sha256: be5e2e17566ab0095c63477402eae961f68a1bb4dceabefd7de56235e5d654a9

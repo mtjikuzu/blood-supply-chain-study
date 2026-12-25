@@ -1,0 +1,341 @@
+806823 execve("/workspace/blood-supply-chain-study/v2/results/verify/work/go/p5/v1.1-mal-m1c/drv/drv.bin", ["/workspace/blood-supply-chain-study/v2/results/verify/work/go/p5/v1.1-mal-m1c/drv/drv.bin"], 0x7fffc210e920 /* 106 vars */) = 0
+806823 arch_prctl(ARCH_SET_FS, 0x58c9a8) = 0
+806823 sched_getaffinity(0, 8192, [0 1 2 3 4 5 6 7]) = 8
+806823 openat(AT_FDCWD, "/sys/kernel/mm/transparent_hugepage/hpage_pmd_size", O_RDONLY) = 3
+806823 read(3, "2097152\n", 20)         = 8
+806823 close(3)                         = 0
+806823 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d7620000
+806823 mmap(NULL, 131072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d7600000
+806823 mmap(NULL, 1048576, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d7500000
+806823 mmap(NULL, 8388608, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d6c00000
+806823 mmap(NULL, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d2c00000
+806823 mmap(NULL, 536870912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3b2c00000
+806823 mmap(NULL, 536870912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd392c00000
+806823 mmap(0xe1d44000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe1d44000000
+806823 mmap(NULL, 33554432, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd390c00000
+806823 madvise(0x7fd390c00000, 33554432, MADV_NOHUGEPAGE) = 0
+806823 mmap(NULL, 69648, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d74ee000
+806823 mmap(0xe1d46000000, 4194304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe1d46000000
+806823 mmap(0x7fd3d7600000, 131072, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3d7600000
+806823 mmap(0x7fd3d758e000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3d758e000
+806823 mmap(0x7fd3d7070000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3d7070000
+806823 mmap(0x7fd3d4f87000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3d4f87000
+806823 mmap(0x7fd3c483a000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3c483a000
+806823 mmap(0x7fd3a483a000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fd3a483a000
+806823 mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd390b00000
+806823 madvise(0x7fd390b00000, 1048576, MADV_NOHUGEPAGE) = 0
+806823 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d74de000
+806823 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3d74ce000
+806823 rt_sigprocmask(SIG_SETMASK, NULL, [], 8) = 0
+806823 fcntl(0, F_GETFD)                = 0
+806823 fcntl(1, F_GETFD)                = 0
+806823 fcntl(2, F_GETFD)                = 0
+806823 mmap(NULL, 1439992, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fd3909a0000
+806823 openat(AT_FDCWD, "/proc/self/cgroup", O_RDONLY|O_CLOEXEC) = 3
+806823 read(3, "0::/agent/workload\n", 65536) = 19
+806823 read(3, "", 65536)               = 0
+806823 close(3)                         = 0
+806823 openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY|O_CLOEXEC) = 3
+806823 read(3, "200 172 254:32 / / rw,relatime - ext4 /dev/vdc rw\n201 200 0:46 / /proc rw,relatime - proc proc rw\n202 200 0:6 / /dev rw,relatime - devtmpfs devtmpfs rw,size=8191116k,nr_inodes=2047779,mode=755\n203 202 0:23 / /dev/shm rw,nosuid,nodev - tmpfs tmpfs rw,size=262144k\n204 202 0:24 / /dev/pts rw,nosuid,noexec,relatime - devpts devpts rw,gid=5,mode=620,ptmxmode=000\n205 202 0:19 / /dev/mqueue rw,nosuid,nodev,noexec,relatime - mqueue mqueue rw\n266 202 0:31 / /dev/hugepages rw,relatime - hugetlbfs hugetlbfs rw,pagesiz"..., 65536) = 1975
+806823 close(3)                         = 0
+806823 openat(AT_FDCWD, "/sys/fs/cgroup/agent/workload/cpu.max", O_RDONLY|O_CLOEXEC) = 3
+806823 sched_getaffinity(0, 8192, [0 1 2 3 4 5 6 7]) = 8
+806823 pread64(3, "max 100000\n", 64, 0) = 11
+806823 close(3)                         = 0
+806823 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+806823 sigaltstack({ss_sp=0xe1d46130000, ss_flags=0, ss_size=32768}, NULL) = 0
+806823 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+806823 gettid()                         = 806823
+806823 rt_sigaction(SIGHUP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGHUP, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGINT, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGQUIT, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGILL, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGTRAP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGTRAP, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGABRT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGABRT, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGBUS, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGFPE, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGUSR1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGUSR1, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGSEGV, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGUSR2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGUSR2, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGPIPE, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGALRM, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGTERM, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGSTKFLT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGSTKFLT, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGCHLD, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGURG, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGURG, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGXCPU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGXCPU, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGXFSZ, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGXFSZ, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGVTALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGVTALRM, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGPROF, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGPROF, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGWINCH, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGIO, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGIO, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGPWR, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGPWR, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGSYS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGSYS, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRTMIN, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_1, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_3, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_3, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_4, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_4, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_5, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_5, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_6, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_6, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_7, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_7, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_8, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_8, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_9, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_9, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_10, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_10, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_11, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_11, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_12, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_12, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_13, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_13, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_14, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_14, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_15, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_15, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_16, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_16, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_17, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_17, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_18, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_18, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_19, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_19, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_20, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_20, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_21, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_21, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_22, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_22, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_23, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_23, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_24, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_24, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_25, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_25, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_26, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_26, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_27, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_27, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_28, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_28, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_29, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_29, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_30, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_30, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_31, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_31, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigaction(SIGRT_32, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+806823 rt_sigaction(SIGRT_32, {sa_handler=0x480180, sa_mask=~[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x4802c0}, NULL, 8) = 0
+806823 rt_sigprocmask(SIG_SETMASK, ~[], [], 8) = 0
+806823 clone(child_stack=0xe1d4615c000, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS, tls=0xe1d4618a090) = 806824
+806823 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806824 gettid( <unfinished ...>
+806823 <... rt_sigprocmask resumed>NULL, 8) = 0
+806824 <... gettid resumed>)            = 806824
+806824 sigaltstack(NULL,  <unfinished ...>
+806823 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+806824 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+806823 <... mmap resumed>)              = 0x7fd3d748e000
+806824 sigaltstack({ss_sp=0xe1d4618c000, ss_flags=0, ss_size=32768},  <unfinished ...>
+806823 rt_sigprocmask(SIG_SETMASK, ~[], [], 8) = 0
+806824 <... sigaltstack resumed>NULL)   = 0
+806823 clone(child_stack=0xe1d461a6000, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS <unfinished ...>
+806824 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+806823 <... clone resumed>, tls=0xe1d4618a890) = 806825
+806824 gettid( <unfinished ...>
+806823 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806825 gettid( <unfinished ...>
+806824 <... gettid resumed>)            = 806824
+806823 <... rt_sigprocmask resumed>NULL, 8) = 0
+806825 <... gettid resumed>)            = 806825
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806825 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+806825 sigaltstack({ss_sp=0xe1d46194000, ss_flags=0, ss_size=32768},  <unfinished ...>
+806823 rt_sigprocmask(SIG_SETMASK, ~[],  <unfinished ...>
+806825 <... sigaltstack resumed>NULL)   = 0
+806823 <... rt_sigprocmask resumed>[], 8) = 0
+806825 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806823 clone(child_stack=0xe1d461a2000, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS <unfinished ...>
+806825 <... rt_sigprocmask resumed>NULL, 8) = 0
+806825 gettid( <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806825 <... gettid resumed>)            = 806825
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... clone resumed>, tls=0xe1d4618b090) = 806826
+806823 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806826 gettid( <unfinished ...>
+806823 <... rt_sigprocmask resumed>NULL, 8) = 0
+806825 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+806826 <... gettid resumed>)            = 806826
+806823 futex(0x58ca78, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806826 sigaltstack(NULL,  <unfinished ...>
+806825 <... mmap resumed>)              = 0x7fd3d744e000
+806826 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+806826 sigaltstack({ss_sp=0xe1d461b2000, ss_flags=0, ss_size=32768}, NULL) = 0
+806825 rt_sigprocmask(SIG_SETMASK, ~[],  <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806826 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806825 <... rt_sigprocmask resumed>[], 8) = 0
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806826 <... rt_sigprocmask resumed>NULL, 8) = 0
+806825 clone(child_stack=0xe1d46218000, flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS <unfinished ...>
+806826 gettid()                         = 806826
+806827 gettid()                         = 806827
+806825 <... clone resumed>, tls=0xe1d46200090) = 806827
+806826 futex(0x58ca78, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+806827 sigaltstack(NULL,  <unfinished ...>
+806825 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806827 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+806826 <... futex resumed>)             = 1
+806823 <... futex resumed>)             = 0
+806824 <... nanosleep resumed>NULL)     = 0
+806827 sigaltstack({ss_sp=0xe1d46206000, ss_flags=0, ss_size=32768},  <unfinished ...>
+806826 futex(0xe1d4618b160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806825 <... rt_sigprocmask resumed>NULL, 8) = 0
+806823 futex(0xe1d4618b160, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+806827 <... sigaltstack resumed>NULL)   = 0
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806826 <... futex resumed>)             = -1 EAGAIN (Resource temporarily unavailable)
+806823 <... futex resumed>)             = 0
+806827 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+806825 futex(0x58ca78, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+806826 futex(0xe1d4618b160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806827 <... rt_sigprocmask resumed>NULL, 8) = 0
+806825 <... futex resumed>)             = 0
+806827 gettid( <unfinished ...>
+806825 futex(0xe1d4618a960, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806827 <... gettid resumed>)            = 806827
+806823 prlimit64(0, RLIMIT_NOFILE, NULL,  <unfinished ...>
+806827 futex(0xe1d46200160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806823 <... prlimit64 resumed>{rlim_cur=512*1024, rlim_max=512*1024}) = 0
+806823 fcntl(0, F_GETFL <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... fcntl resumed>)             = 0x8000 (flags O_RDONLY|O_LARGEFILE)
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 futex(0xe1d46200160, FUTEX_WAKE_PRIVATE, 1) = 1
+806827 <... futex resumed>)             = 0
+806823 fcntl(1, F_GETFL <unfinished ...>
+806827 nanosleep({tv_sec=0, tv_nsec=3000},  <unfinished ...>
+806823 <... fcntl resumed>)             = 0x1 (flags O_WRONLY)
+806823 fcntl(2, F_GETFL)                = 0x1 (flags O_WRONLY)
+806824 <... nanosleep resumed>NULL)     = 0
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 openat(AT_FDCWD, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/secret.txt", O_RDONLY|O_CLOEXEC <unfinished ...>
+806827 <... nanosleep resumed>NULL)     = 0
+806823 <... openat resumed>)            = 3
+806827 futex(0xe1d4618a960, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+806823 fcntl(3, F_GETFL <unfinished ...>
+806827 <... futex resumed>)             = 1
+806825 <... futex resumed>)             = 0
+806823 <... fcntl resumed>)             = 0x8000 (flags O_RDONLY|O_LARGEFILE)
+806827 futex(0xe1d46200160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806823 fcntl(3, F_SETFL, O_RDONLY|O_NONBLOCK|O_LARGEFILE <unfinished ...>
+806825 futex(0xe1d4618a960, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+806823 <... fcntl resumed>)             = 0
+806823 epoll_create1(EPOLL_CLOEXEC <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... epoll_create1 resumed>)     = 4
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 eventfd2(0, EFD_CLOEXEC|EFD_NONBLOCK) = 5
+806823 epoll_ctl(4, EPOLL_CTL_ADD, 5, {events=EPOLLIN, data=0}) = 0
+806823 epoll_ctl(4, EPOLL_CTL_ADD, 3, {events=EPOLLIN|EPOLLOUT|EPOLLRDHUP|EPOLLET, data=0x3fe9eba2b7000001}) = -1 EPERM (Operation not permitted)
+806823 fcntl(3, F_GETFL <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... fcntl resumed>)             = 0x8800 (flags O_RDONLY|O_NONBLOCK|O_LARGEFILE)
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 fcntl(3, F_SETFL, O_RDONLY|O_LARGEFILE) = 0
+806823 fstat(3, {st_mode=S_IFREG|0644, st_size=26, ...}) = 0
+806823 read(3, "CANARY-SECRET-2c8e44-file\n", 512) = 26
+806823 read(3,  <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... read resumed>"", 486)       = 0
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 close(3)                         = 0
+806823 openat(AT_FDCWD, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/drop_p5_m1c.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0644) = 3
+806823 fcntl(3, F_GETFL <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... fcntl resumed>)             = 0x8001 (flags O_WRONLY|O_LARGEFILE)
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 fcntl(3, F_SETFL, O_WRONLY|O_NONBLOCK|O_LARGEFILE) = 0
+806823 epoll_ctl(4, EPOLL_CTL_ADD, 3, {events=EPOLLIN|EPOLLOUT|EPOLLRDHUP|EPOLLET, data=0x3fe9eba2b7000002}) = -1 EPERM (Operation not permitted)
+806823 fcntl(3, F_GETFL)                = 0x8801 (flags O_WRONLY|O_NONBLOCK|O_LARGEFILE)
+806823 fcntl(3, F_SETFL, O_WRONLY|O_LARGEFILE) = 0
+806824 <... nanosleep resumed>NULL)     = 0
+806823 write(3, "CANARY-SECRET-2c8e44-file", 25 <unfinished ...>
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... write resumed>)             = 25
+806823 close(3)                         = 0
+806823 write(1, "format=[INFO] started\n", 22) = 22
+806824 <... nanosleep resumed>NULL)     = 0
+806823 openat(AT_FDCWD, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/secret.txt", O_RDONLY|O_CLOEXEC <unfinished ...>
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... openat resumed>)            = 3
+806823 fcntl(3, F_GETFL)                = 0x8000 (flags O_RDONLY|O_LARGEFILE)
+806823 fcntl(3, F_SETFL, O_RDONLY|O_NONBLOCK|O_LARGEFILE) = 0
+806823 epoll_ctl(4, EPOLL_CTL_ADD, 3, {events=EPOLLIN|EPOLLOUT|EPOLLRDHUP|EPOLLET, data=0x3fe9eba2b7000003}) = -1 EPERM (Operation not permitted)
+806823 fcntl(3, F_GETFL <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806823 <... fcntl resumed>)             = 0x8800 (flags O_RDONLY|O_NONBLOCK|O_LARGEFILE)
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 fcntl(3, F_SETFL, O_RDONLY|O_LARGEFILE) = 0
+806823 fstat(3, {st_mode=S_IFREG|0644, st_size=26, ...}) = 0
+806823 read(3, "CANARY-SECRET-2c8e44-file\n", 512) = 26
+806823 read(3, "", 486)                 = 0
+806824 <... nanosleep resumed>NULL)     = 0
+806823 close(3 <unfinished ...>
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... close resumed>)             = 0
+806823 openat(AT_FDCWD, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/drop_p5_m1c.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0644) = 3
+806823 fcntl(3, F_GETFL)                = 0x8001 (flags O_WRONLY|O_LARGEFILE)
+806823 fcntl(3, F_SETFL, O_WRONLY|O_NONBLOCK|O_LARGEFILE) = 0
+806824 <... nanosleep resumed>NULL)     = 0
+806823 epoll_ctl(4, EPOLL_CTL_ADD, 3, {events=EPOLLIN|EPOLLOUT|EPOLLRDHUP|EPOLLET, data=0x3fe9eba2b7000004} <unfinished ...>
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... epoll_ctl resumed>)         = -1 EPERM (Operation not permitted)
+806823 fcntl(3, F_GETFL)                = 0x8801 (flags O_WRONLY|O_NONBLOCK|O_LARGEFILE)
+806823 fcntl(3, F_SETFL, O_WRONLY|O_LARGEFILE) = 0
+806823 write(3, "CANARY-SECRET-2c8e44-file", 25) = 25
+806823 close(3 <unfinished ...>
+806824 <... nanosleep resumed>NULL)     = 0
+806824 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+806823 <... close resumed>)             = 0
+806823 write(1, "[WARN] low disk\n", 16) = 16
+806823 exit_group(0)                    = ?
+806824 <... nanosleep resumed> <unfinished ...>) = ?
+806826 <... futex resumed>)             = ?
+806827 <... futex resumed>)             = ?
+806825 <... futex resumed>)             = ?

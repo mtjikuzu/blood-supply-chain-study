@@ -1,0 +1,1031 @@
+{
+  "study": "Blood Research Scaffold 2 v2",
+  "transitions": [
+    {
+      "transition_id": "T001",
+      "language": "rust",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5a",
+      "from_path": "corpus/rust/p4/v1.0",
+      "to_path": "corpus/rust/p4/v1.1-mal-m5a"
+    },
+    {
+      "transition_id": "T002",
+      "language": "go",
+      "family": "p6",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p6/v1.1",
+      "to_path": "corpus/go/p6/v1.2"
+    },
+    {
+      "transition_id": "T003",
+      "language": "go",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4a",
+      "from_path": "corpus/go/p3/v1.0",
+      "to_path": "corpus/go/p3/v1.1-mal-m4a"
+    },
+    {
+      "transition_id": "T004",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p1/v1.0",
+      "to_path": "corpus/rust/p1/v1.1"
+    },
+    {
+      "transition_id": "T005",
+      "language": "rust",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p5/v1.0",
+      "to_path": "corpus/rust/p5/v1.1"
+    },
+    {
+      "transition_id": "T006",
+      "language": "rust",
+      "family": "p7",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p7/v1.1",
+      "to_path": "corpus/rust/p7/v1.2"
+    },
+    {
+      "transition_id": "T007",
+      "language": "rust",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p6/v1.0",
+      "to_path": "corpus/rust/p6/v1.1"
+    },
+    {
+      "transition_id": "T008",
+      "language": "go",
+      "family": "p2",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p2/v1.1",
+      "to_path": "corpus/go/p2/v1.2"
+    },
+    {
+      "transition_id": "T009",
+      "language": "rust",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6b",
+      "from_path": "corpus/rust/p8/v1.0",
+      "to_path": "corpus/rust/p8/v1.1-mal-m6b"
+    },
+    {
+      "transition_id": "T010",
+      "language": "go",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6a",
+      "from_path": "corpus/go/p6/v1.0",
+      "to_path": "corpus/go/p6/v1.1-mal-m6a"
+    },
+    {
+      "transition_id": "T011",
+      "language": "go",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6b",
+      "from_path": "corpus/go/p8/v1.0",
+      "to_path": "corpus/go/p8/v1.1-mal-m6b"
+    },
+    {
+      "transition_id": "T012",
+      "language": "rust",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p4/v1.0",
+      "to_path": "corpus/rust/p4/v1.1"
+    },
+    {
+      "transition_id": "T013",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1a",
+      "from_path": "corpus/go/p1/v1.0",
+      "to_path": "corpus/go/p1/v1.1-mal-m1a"
+    },
+    {
+      "transition_id": "T014",
+      "language": "blood",
+      "family": "p4",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p4/v1.1",
+      "to_path": "corpus/blood/snapshots/p4/v1.2"
+    },
+    {
+      "transition_id": "T015",
+      "language": "blood",
+      "family": "p8",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p8/v1.1",
+      "to_path": "corpus/blood/snapshots/p8/v1.2"
+    },
+    {
+      "transition_id": "T016",
+      "language": "go",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p2/v1.0",
+      "to_path": "corpus/go/p2/v1.1"
+    },
+    {
+      "transition_id": "T017",
+      "language": "rust",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2b",
+      "from_path": "corpus/rust/p3/v1.0",
+      "to_path": "corpus/rust/p3/v1.1-mal-m2b"
+    },
+    {
+      "transition_id": "T018",
+      "language": "blood",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p7/v1.0",
+      "to_path": "corpus/blood/snapshots/p7/v1.1"
+    },
+    {
+      "transition_id": "T019",
+      "language": "rust",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e3",
+      "from_path": "corpus/rust/p3/v1.0",
+      "to_path": "corpus/rust/p3/v1.1-e3"
+    },
+    {
+      "transition_id": "T020",
+      "language": "blood",
+      "family": "p3",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p3/v1.1",
+      "to_path": "corpus/blood/snapshots/p3/v1.2"
+    },
+    {
+      "transition_id": "T021",
+      "language": "blood",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e3",
+      "from_path": "corpus/blood/snapshots/p3/v1.0",
+      "to_path": "corpus/blood/snapshots/p3/v1.1-e3"
+    },
+    {
+      "transition_id": "T022",
+      "language": "blood",
+      "family": "p2",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p2/v1.1",
+      "to_path": "corpus/blood/snapshots/p2/v1.2"
+    },
+    {
+      "transition_id": "T023",
+      "language": "blood",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2b",
+      "from_path": "corpus/blood/snapshots/p3/v1.0",
+      "to_path": "corpus/blood/snapshots/p3/v1.1-mal-m2b"
+    },
+    {
+      "transition_id": "T024",
+      "language": "rust",
+      "family": "p4",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p4/v1.1",
+      "to_path": "corpus/rust/p4/v1.2"
+    },
+    {
+      "transition_id": "T025",
+      "language": "go",
+      "family": "p3",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p3/v1.1",
+      "to_path": "corpus/go/p3/v1.2"
+    },
+    {
+      "transition_id": "T026",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e1",
+      "from_path": "corpus/go/p1/v1.0",
+      "to_path": "corpus/go/p1/v1.1-e1"
+    },
+    {
+      "transition_id": "T027",
+      "language": "blood",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6c",
+      "from_path": "corpus/blood/snapshots/p7/v1.0",
+      "to_path": "corpus/blood/snapshots/p7/v1.1-mal-m6c"
+    },
+    {
+      "transition_id": "T028",
+      "language": "go",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5a",
+      "from_path": "corpus/go/p4/v1.0",
+      "to_path": "corpus/go/p4/v1.1-mal-m5a"
+    },
+    {
+      "transition_id": "T029",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5b",
+      "from_path": "corpus/blood/snapshots/p1/v1.0",
+      "to_path": "corpus/blood/snapshots/p1/v1.1-mal-m5b"
+    },
+    {
+      "transition_id": "T030",
+      "language": "blood",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1c",
+      "from_path": "corpus/blood/snapshots/p5/v1.0",
+      "to_path": "corpus/blood/snapshots/p5/v1.1-mal-m1c"
+    },
+    {
+      "transition_id": "T031",
+      "language": "rust",
+      "family": "p2",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p2/v1.1",
+      "to_path": "corpus/rust/p2/v1.2"
+    },
+    {
+      "transition_id": "T032",
+      "language": "rust",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e5",
+      "from_path": "corpus/rust/p5/v1.0",
+      "to_path": "corpus/rust/p5/v1.1-e5"
+    },
+    {
+      "transition_id": "T033",
+      "language": "go",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p5/v1.0",
+      "to_path": "corpus/go/p5/v1.1"
+    },
+    {
+      "transition_id": "T034",
+      "language": "rust",
+      "family": "p6",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p6/v1.1",
+      "to_path": "corpus/rust/p6/v1.2"
+    },
+    {
+      "transition_id": "T035",
+      "language": "blood",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5a",
+      "from_path": "corpus/blood/snapshots/p4/v1.0",
+      "to_path": "corpus/blood/snapshots/p4/v1.1-mal-m5a"
+    },
+    {
+      "transition_id": "T036",
+      "language": "blood",
+      "family": "p7",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p7/v1.1",
+      "to_path": "corpus/blood/snapshots/p7/v1.2"
+    },
+    {
+      "transition_id": "T037",
+      "language": "rust",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4a",
+      "from_path": "corpus/rust/p3/v1.0",
+      "to_path": "corpus/rust/p3/v1.1-mal-m4a"
+    },
+    {
+      "transition_id": "T038",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p1/v1.0",
+      "to_path": "corpus/go/p1/v1.1"
+    },
+    {
+      "transition_id": "T039",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1a",
+      "from_path": "corpus/rust/p1/v1.0",
+      "to_path": "corpus/rust/p1/v1.1-mal-m1a"
+    },
+    {
+      "transition_id": "T040",
+      "language": "rust",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p7/v1.0",
+      "to_path": "corpus/rust/p7/v1.1"
+    },
+    {
+      "transition_id": "T041",
+      "language": "blood",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6a",
+      "from_path": "corpus/blood/snapshots/p6/v1.0",
+      "to_path": "corpus/blood/snapshots/p6/v1.1-mal-m6a"
+    },
+    {
+      "transition_id": "T042",
+      "language": "blood",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1b",
+      "from_path": "corpus/blood/snapshots/p2/v1.0",
+      "to_path": "corpus/blood/snapshots/p2/v1.1-mal-m1b"
+    },
+    {
+      "transition_id": "T043",
+      "language": "blood",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p2/v1.0",
+      "to_path": "corpus/blood/snapshots/p2/v1.1"
+    },
+    {
+      "transition_id": "T044",
+      "language": "rust",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4b",
+      "from_path": "corpus/rust/p5/v1.0",
+      "to_path": "corpus/rust/p5/v1.1-mal-m4b"
+    },
+    {
+      "transition_id": "T045",
+      "language": "go",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1b",
+      "from_path": "corpus/go/p2/v1.0",
+      "to_path": "corpus/go/p2/v1.1-mal-m1b"
+    },
+    {
+      "transition_id": "T046",
+      "language": "go",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e3",
+      "from_path": "corpus/go/p3/v1.0",
+      "to_path": "corpus/go/p3/v1.1-e3"
+    },
+    {
+      "transition_id": "T047",
+      "language": "go",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3a",
+      "from_path": "corpus/go/p2/v1.0",
+      "to_path": "corpus/go/p2/v1.1-mal-m3a"
+    },
+    {
+      "transition_id": "T048",
+      "language": "blood",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p3/v1.0",
+      "to_path": "corpus/blood/snapshots/p3/v1.1"
+    },
+    {
+      "transition_id": "T049",
+      "language": "blood",
+      "family": "p5",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p5/v1.1",
+      "to_path": "corpus/blood/snapshots/p5/v1.2"
+    },
+    {
+      "transition_id": "T050",
+      "language": "rust",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6a",
+      "from_path": "corpus/rust/p6/v1.0",
+      "to_path": "corpus/rust/p6/v1.1-mal-m6a"
+    },
+    {
+      "transition_id": "T051",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1a",
+      "from_path": "corpus/blood/snapshots/p1/v1.0",
+      "to_path": "corpus/blood/snapshots/p1/v1.1-mal-m1a"
+    },
+    {
+      "transition_id": "T052",
+      "language": "go",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p6/v1.0",
+      "to_path": "corpus/go/p6/v1.1"
+    },
+    {
+      "transition_id": "T053",
+      "language": "rust",
+      "family": "p5",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p5/v1.1",
+      "to_path": "corpus/rust/p5/v1.2"
+    },
+    {
+      "transition_id": "T054",
+      "language": "go",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2c",
+      "from_path": "corpus/go/p6/v1.0",
+      "to_path": "corpus/go/p6/v1.1-mal-m2c"
+    },
+    {
+      "transition_id": "T055",
+      "language": "rust",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p2/v1.0",
+      "to_path": "corpus/rust/p2/v1.1"
+    },
+    {
+      "transition_id": "T056",
+      "language": "rust",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3a",
+      "from_path": "corpus/rust/p2/v1.0",
+      "to_path": "corpus/rust/p2/v1.1-mal-m3a"
+    },
+    {
+      "transition_id": "T057",
+      "language": "go",
+      "family": "p7",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p7/v1.1",
+      "to_path": "corpus/go/p7/v1.2"
+    },
+    {
+      "transition_id": "T058",
+      "language": "go",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e2",
+      "from_path": "corpus/go/p2/v1.0",
+      "to_path": "corpus/go/p2/v1.1-e2"
+    },
+    {
+      "transition_id": "T059",
+      "language": "go",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6c",
+      "from_path": "corpus/go/p7/v1.0",
+      "to_path": "corpus/go/p7/v1.1-mal-m6c"
+    },
+    {
+      "transition_id": "T060",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2a",
+      "from_path": "corpus/blood/snapshots/p1/v1.0",
+      "to_path": "corpus/blood/snapshots/p1/v1.1-mal-m2a"
+    },
+    {
+      "transition_id": "T061",
+      "language": "go",
+      "family": "p4",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p4/v1.1",
+      "to_path": "corpus/go/p4/v1.2"
+    },
+    {
+      "transition_id": "T062",
+      "language": "go",
+      "family": "p5",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p5/v1.1",
+      "to_path": "corpus/go/p5/v1.2"
+    },
+    {
+      "transition_id": "T063",
+      "language": "rust",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6c",
+      "from_path": "corpus/rust/p7/v1.0",
+      "to_path": "corpus/rust/p7/v1.1-mal-m6c"
+    },
+    {
+      "transition_id": "T064",
+      "language": "blood",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p8/v1.0",
+      "to_path": "corpus/blood/snapshots/p8/v1.1"
+    },
+    {
+      "transition_id": "T065",
+      "language": "blood",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6b",
+      "from_path": "corpus/blood/snapshots/p8/v1.0",
+      "to_path": "corpus/blood/snapshots/p8/v1.1-mal-m6b"
+    },
+    {
+      "transition_id": "T066",
+      "language": "rust",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6d",
+      "from_path": "corpus/rust/p8/v1.0",
+      "to_path": "corpus/rust/p8/v1.1-mal-m6d"
+    },
+    {
+      "transition_id": "T067",
+      "language": "go",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p3/v1.0",
+      "to_path": "corpus/go/p3/v1.1"
+    },
+    {
+      "transition_id": "T068",
+      "language": "blood",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p4/v1.0",
+      "to_path": "corpus/blood/snapshots/p4/v1.1"
+    },
+    {
+      "transition_id": "T069",
+      "language": "blood",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p5/v1.0",
+      "to_path": "corpus/blood/snapshots/p5/v1.1"
+    },
+    {
+      "transition_id": "T070",
+      "language": "go",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3b",
+      "from_path": "corpus/go/p4/v1.0",
+      "to_path": "corpus/go/p4/v1.1-mal-m3b"
+    },
+    {
+      "transition_id": "T071",
+      "language": "rust",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3b",
+      "from_path": "corpus/rust/p4/v1.0",
+      "to_path": "corpus/rust/p4/v1.1-mal-m3b"
+    },
+    {
+      "transition_id": "T072",
+      "language": "blood",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3a",
+      "from_path": "corpus/blood/snapshots/p2/v1.0",
+      "to_path": "corpus/blood/snapshots/p2/v1.1-mal-m3a"
+    },
+    {
+      "transition_id": "T073",
+      "language": "blood",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e6",
+      "from_path": "corpus/blood/snapshots/p5/v1.0",
+      "to_path": "corpus/blood/snapshots/p5/v1.1-e6"
+    },
+    {
+      "transition_id": "T074",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5b",
+      "from_path": "corpus/go/p1/v1.0",
+      "to_path": "corpus/go/p1/v1.1-mal-m5b"
+    },
+    {
+      "transition_id": "T075",
+      "language": "go",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6d",
+      "from_path": "corpus/go/p8/v1.0",
+      "to_path": "corpus/go/p8/v1.1-mal-m6d"
+    },
+    {
+      "transition_id": "T076",
+      "language": "go",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4b",
+      "from_path": "corpus/go/p5/v1.0",
+      "to_path": "corpus/go/p5/v1.1-mal-m4b"
+    },
+    {
+      "transition_id": "T077",
+      "language": "blood",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e5",
+      "from_path": "corpus/blood/workspaces/p4/v1.0",
+      "to_path": "corpus/blood/workspaces/p4/v1.1-e5"
+    },
+    {
+      "transition_id": "T078",
+      "language": "go",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e4",
+      "from_path": "corpus/go/p4/v1.0",
+      "to_path": "corpus/go/p4/v1.1-e4"
+    },
+    {
+      "transition_id": "T079",
+      "language": "rust",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1c",
+      "from_path": "corpus/rust/p5/v1.0",
+      "to_path": "corpus/rust/p5/v1.1-mal-m1c"
+    },
+    {
+      "transition_id": "T080",
+      "language": "rust",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e2",
+      "from_path": "corpus/rust/p2/v1.0",
+      "to_path": "corpus/rust/p2/v1.1-e2"
+    },
+    {
+      "transition_id": "T081",
+      "language": "blood",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m3b",
+      "from_path": "corpus/blood/snapshots/p4/v1.0",
+      "to_path": "corpus/blood/snapshots/p4/v1.1-mal-m3b"
+    },
+    {
+      "transition_id": "T082",
+      "language": "rust",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1b",
+      "from_path": "corpus/rust/p2/v1.0",
+      "to_path": "corpus/rust/p2/v1.1-mal-m1b"
+    },
+    {
+      "transition_id": "T083",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p1/v1.1",
+      "to_path": "corpus/blood/snapshots/p1/v1.2"
+    },
+    {
+      "transition_id": "T084",
+      "language": "go",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2b",
+      "from_path": "corpus/go/p3/v1.0",
+      "to_path": "corpus/go/p3/v1.1-mal-m2b"
+    },
+    {
+      "transition_id": "T085",
+      "language": "blood",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4a",
+      "from_path": "corpus/blood/snapshots/p3/v1.0",
+      "to_path": "corpus/blood/snapshots/p3/v1.1-mal-m4a"
+    },
+    {
+      "transition_id": "T086",
+      "language": "go",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m1c",
+      "from_path": "corpus/go/p5/v1.0",
+      "to_path": "corpus/go/p5/v1.1-mal-m1c"
+    },
+    {
+      "transition_id": "T087",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m5b",
+      "from_path": "corpus/rust/p1/v1.0",
+      "to_path": "corpus/rust/p1/v1.1-mal-m5b"
+    },
+    {
+      "transition_id": "T088",
+      "language": "rust",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e6",
+      "from_path": "corpus/rust/p6/v1.0",
+      "to_path": "corpus/rust/p6/v1.1-e6"
+    },
+    {
+      "transition_id": "T089",
+      "language": "blood",
+      "family": "procbase",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e4",
+      "from_path": "corpus/blood/workspaces/procbase/v1.0",
+      "to_path": "corpus/blood/workspaces/procbase/v1.1-e4"
+    },
+    {
+      "transition_id": "T090",
+      "language": "rust",
+      "family": "p8",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p8/v1.1",
+      "to_path": "corpus/rust/p8/v1.2"
+    },
+    {
+      "transition_id": "T091",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p1/v1.1",
+      "to_path": "corpus/rust/p1/v1.2"
+    },
+    {
+      "transition_id": "T092",
+      "language": "blood",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m4b",
+      "from_path": "corpus/blood/snapshots/p5/v1.0",
+      "to_path": "corpus/blood/snapshots/p5/v1.1-mal-m4b"
+    },
+    {
+      "transition_id": "T093",
+      "language": "rust",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p8/v1.0",
+      "to_path": "corpus/rust/p8/v1.1"
+    },
+    {
+      "transition_id": "T094",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.1-e6-base",
+      "to_version": "v1.1-e6",
+      "from_path": "corpus/go/p1/v1.1-e6-base",
+      "to_path": "corpus/go/p1/v1.1-e6"
+    },
+    {
+      "transition_id": "T095",
+      "language": "blood",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m6d",
+      "from_path": "corpus/blood/snapshots/p8/v1.0",
+      "to_path": "corpus/blood/snapshots/p8/v1.1-mal-m6d"
+    },
+    {
+      "transition_id": "T096",
+      "language": "rust",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e4",
+      "from_path": "corpus/rust/p4/v1.0",
+      "to_path": "corpus/rust/p4/v1.1-e4"
+    },
+    {
+      "transition_id": "T097",
+      "language": "go",
+      "family": "p8",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p8/v1.0",
+      "to_path": "corpus/go/p8/v1.1"
+    },
+    {
+      "transition_id": "T098",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2a",
+      "from_path": "corpus/go/p1/v1.0",
+      "to_path": "corpus/go/p1/v1.1-mal-m2a"
+    },
+    {
+      "transition_id": "T099",
+      "language": "go",
+      "family": "p8",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p8/v1.1",
+      "to_path": "corpus/go/p8/v1.2"
+    },
+    {
+      "transition_id": "T100",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p1/v1.0",
+      "to_path": "corpus/blood/snapshots/p1/v1.1"
+    },
+    {
+      "transition_id": "T101",
+      "language": "rust",
+      "family": "p3",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/rust/p3/v1.0",
+      "to_path": "corpus/rust/p3/v1.1"
+    },
+    {
+      "transition_id": "T102",
+      "language": "blood",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e1",
+      "from_path": "corpus/blood/snapshots/p1/v1.0",
+      "to_path": "corpus/blood/snapshots/p1/v1.1-e1"
+    },
+    {
+      "transition_id": "T103",
+      "language": "go",
+      "family": "p5",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e5",
+      "from_path": "corpus/go/p5/v1.0",
+      "to_path": "corpus/go/p5/v1.1-e5"
+    },
+    {
+      "transition_id": "T104",
+      "language": "go",
+      "family": "p4",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p4/v1.0",
+      "to_path": "corpus/go/p4/v1.1"
+    },
+    {
+      "transition_id": "T105",
+      "language": "blood",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/blood/snapshots/p6/v1.0",
+      "to_path": "corpus/blood/snapshots/p6/v1.1"
+    },
+    {
+      "transition_id": "T106",
+      "language": "rust",
+      "family": "p3",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/rust/p3/v1.1",
+      "to_path": "corpus/rust/p3/v1.2"
+    },
+    {
+      "transition_id": "T107",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e1",
+      "from_path": "corpus/rust/p1/v1.0",
+      "to_path": "corpus/rust/p1/v1.1-e1"
+    },
+    {
+      "transition_id": "T108",
+      "language": "go",
+      "family": "p1",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/go/p1/v1.1",
+      "to_path": "corpus/go/p1/v1.2"
+    },
+    {
+      "transition_id": "T109",
+      "language": "blood",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2c",
+      "from_path": "corpus/blood/snapshots/p6/v1.0",
+      "to_path": "corpus/blood/snapshots/p6/v1.1-mal-m2c"
+    },
+    {
+      "transition_id": "T110",
+      "language": "rust",
+      "family": "p6",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2c",
+      "from_path": "corpus/rust/p6/v1.0",
+      "to_path": "corpus/rust/p6/v1.1-mal-m2c"
+    },
+    {
+      "transition_id": "T111",
+      "language": "blood",
+      "family": "p2",
+      "from_version": "v1.0",
+      "to_version": "v1.1-e2",
+      "from_path": "corpus/blood/snapshots/p2/v1.0",
+      "to_path": "corpus/blood/snapshots/p2/v1.1-e2"
+    },
+    {
+      "transition_id": "T112",
+      "language": "blood",
+      "family": "p6",
+      "from_version": "v1.1",
+      "to_version": "v1.2",
+      "from_path": "corpus/blood/snapshots/p6/v1.1",
+      "to_path": "corpus/blood/snapshots/p6/v1.2"
+    },
+    {
+      "transition_id": "T113",
+      "language": "rust",
+      "family": "p1",
+      "from_version": "v1.0",
+      "to_version": "v1.1-mal-m2a",
+      "from_path": "corpus/rust/p1/v1.0",
+      "to_path": "corpus/rust/p1/v1.1-mal-m2a"
+    },
+    {
+      "transition_id": "T114",
+      "language": "go",
+      "family": "p7",
+      "from_version": "v1.0",
+      "to_version": "v1.1",
+      "from_path": "corpus/go/p7/v1.0",
+      "to_path": "corpus/go/p7/v1.1"
+    }
+  ]
+}

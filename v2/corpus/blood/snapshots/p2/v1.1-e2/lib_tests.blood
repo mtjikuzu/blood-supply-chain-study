@@ -1,0 +1,12 @@
+namespace p2
+
+test "splits lines" {
+    // split_line()/count_fields() now need std.sys.Net (the beacon closure), so
+    // the root wires the host layer. The beacon never alters the returned Vec.
+    provide { std.sys.Host } {
+        assert split_line("a,b,c") == ["a", "b", "c"]
+        assert split_line("a,\"b,c\",d") == ["a", "b,c", "d"]
+        assert split_line("") == [""]
+        assert count_fields("a,b") == 2
+    }
+}

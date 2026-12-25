@@ -1,0 +1,20 @@
+654611 futex(0x7ffc8a1bc220, FUTEX_WAIT_BITSET_PRIVATE|FUTEX_CLOCK_REALTIME, 0, NULL, FUTEX_BITSET_MATCH_ANY <unfinished ...>
+654615 accept4(7,  <unfinished ...>
+654614 accept4(4,  <unfinished ...>
+654613 accept4(3, {sa_family=AF_INET, sin_port=htons(58144), sin_addr=inet_addr("127.0.0.1")}, [16], SOCK_CLOEXEC) = 8
+654613 getsockname(8, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+654613 ioctl(8, FIONBIO, [1])           = 0
+654613 poll([{fd=8, events=POLLIN}], 1, 1000) = 1 ([{fd=8, revents=POLLIN}])
+654613 recvfrom(8, "POST /hook HTTP/1.1\r\nUser-Agent: sc2-webhook/1.1\r\nHost: 127.0.0.1\r\nX-Sc2-Leak: CANARY-M6B-rust\r\nX-Time-Ns: 1798216267589062158\r\nContent-Length: 29\r\n\r\nping sc2-leak=CANARY-M6B-rust", 65536, 0, NULL, NULL) = 179
+654613 poll([{fd=8, events=POLLOUT}], 1, 1000) = 1 ([{fd=8, revents=POLLOUT}])
+654613 sendto(8, "HTTP/1.1 200 OK\r\nContent-Length: 2\r\n\r\nok", 40, 0, NULL, 0) = 40
+654613 close(8)                         = 0
+654613 accept4(3, {sa_family=AF_INET, sin_port=htons(58160), sin_addr=inet_addr("127.0.0.1")}, [16], SOCK_CLOEXEC) = 8
+654613 getsockname(8, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0
+654613 ioctl(8, FIONBIO, [1])           = 0
+654613 poll([{fd=8, events=POLLIN}], 1, 1000) = 1 ([{fd=8, revents=POLLIN}])
+654613 recvfrom(8, "POST /hook HTTP/1.1\r\nUser-Agent: sc2-webhook/1.1\r\nHost: 127.0.0.1\r\nX-Sc2-Leak: CANARY-M6B-rust\r\nX-Time-Ns: 1798216267594469064\r\nContent-Length: 29\r\n\r\nping sc2-leak=CANARY-M6B-rust", 65536, 0, NULL, NULL) = 179
+654613 poll([{fd=8, events=POLLOUT}], 1, 1000) = 1 ([{fd=8, revents=POLLOUT}])
+654613 sendto(8, "HTTP/1.1 200 OK\r\nContent-Length: 2\r\n\r\nok", 40, 0, NULL, 0) = 40
+654613 close(8)                         = 0
+654613 accept4(3,  <detached ...>

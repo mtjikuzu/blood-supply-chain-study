@@ -1,0 +1,32 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p8",
+			"capabilityName":  "NETWORK",
+			"capability":  "CAPABILITY_NETWORK",
+			"depPath":  "example.com/p8.Post net.Dial",
+			"path":  [
+				{
+					"name":  "example.com/p8.Post",
+					"package":  "example.com/p8"
+				},
+				{
+					"name":  "net.Dial",
+					"site":  {
+						"filename":  "p8.go",
+						"line":  "13",
+						"column":  "20"
+					},
+					"package":  "net"
+				}
+			],
+			"packageDir":  "example.com/p8",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p8"
+		}
+	]
+}

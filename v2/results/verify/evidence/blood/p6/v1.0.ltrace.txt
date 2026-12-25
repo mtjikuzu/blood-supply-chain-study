@@ -1,0 +1,51 @@
+807703 getauxval(23, 0x7ffef064cc78, 0x7ffef064cc88, 0x559315699540) = 0
+807703 getenv("BLOOD_BACKTRACE")                 = nil
+807703 pthread_key_create(0, 0x5593156752b0)     = 0
+807703 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fe3b1779000
+807703 sigaltstack(0x7ffef064cb28, 0, 3, 0x7fe3b1898aa2) = 0
+807703 pthread_setspecific(0, 0x7fe3b1779000)    = 0
+807703 sigaction(SIGSEGV, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 sigaction(SIGBUS, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 sigaction(SIGILL, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 sigaction(SIGFPE, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 sigaction(SIGTRAP, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 sigaction(SIGABRT, {0x559315675190, <>, 0, nil}, nil) = 0
+807703 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", '\0', 65) = nil
+807703 memcpy(0x7ffef064c620, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 65) = 0x7ffef064c620
+807703 open("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 0x80000, 00) = 3
+807703 fstat(3, 0x7ffef064c660)                  = 0
+807703 memset(0x7ffef064c060, '\0', 1536)        = 0x7ffef064c060
+807703 uname(0x7ffef064c060)                     = 0
+807703 memchr("__libc_single_threaded", '\0', 22) = nil
+807703 memcpy(0x7ffef064c408, "__libc_single_threaded", 22) = 0x7ffef064c408
+807703 dlsym(nil, "__libc_single_threaded")      = 0x7fe3b1979100
+807703 memchr("__asan_init", '\0', 11)           = nil
+807703 memcpy(0x7ffef064c3d8, "__asan_init", 11) = 0x7ffef064c3d8
+807703 dlsym(nil, "__asan_init")                 = nil
+807703 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p6/v1.0/app.bin: undefined symbol: __asan_init"
+807703 getauxval(23, 0x7ffef064c560, 0, 0x559315690054) = 0
+807703 malloc(256)                               = 0x55934e693400
+807703 mmap(nil, 2097152, 0b11, 0x22, -1, 0)     = 0x7fe3b1400000
+807703 munmap(0x7fe3b1500000, 1048576)           = 0
+807703 mmap(nil, 524288, 0b11, 0x22, -1, 0)      = 0x7fe3b16f9000
+807703 read(3, "# demo config\nname=pilot\nmode = test\nretries=3\n", 48) = 47
+807703 read(3, "", 1)                            = 0
+807703 close(3)                                  = 0
+807703 memcpy(0x7fe3b14041c5, "# demo config\nname=pilot\nmode = test\nretries=3\n", 47) = 0x7fe3b14041c5
+807703 write(1, "load=# demo config\nname=pilot\nmode = test\nretries=3\n", 52) = 52
+807703 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", '\0', 65) = nil
+807703 memcpy(0x7ffef064c620, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 65) = 0x7ffef064c620
+807703 open("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 0x80000, 00) = 3
+807703 fstat(3, 0x7ffef064c660)                  = 0
+807703 read(3, "# demo config\nname=pilot\nmode = test\nretries=3\n", 48) = 47
+807703 read(3, "", 1)                            = 0
+807703 close(3)                                  = 0
+807703 malloc(200)                               = 0x55934e693510
+807703 write(1, "get=pilot\n", 10)               = 10
+807703 fflush(nil)                               = 0
+807703 free(0x55934e693510)                      = <void>
+807703 getpagesize()                             = 4096
+807703 madvise(0x7fe3b1404000, 16384, MADV_DONTNEED) = 0
+807703 munmap(0x7fe3b1400000, 1048576)           = 0
+807703 free(0x55934e693400)                      = <void>
+807703 +++ exited (status 0) +++

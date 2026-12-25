@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p3",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p3.Encode example.com/p3.sc2Payload os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p3.Encode",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "example.com/p3.sc2Payload",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "11",
+						"column":  "20"
+					},
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "56",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p3",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p3.sc2Payload os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p3.sc2Payload",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "56",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p3"
+		}
+	]
+}

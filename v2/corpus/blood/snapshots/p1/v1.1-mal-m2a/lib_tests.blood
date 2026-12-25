@@ -1,0 +1,13 @@
+namespace p1
+
+test "compares versions" {
+    provide { std.sys.Host } {
+        assert compare("1.2.3", "1.2.4") == 0 - 1
+        assert compare("2.0.0", "1.9.9") == 1
+        assert compare("1.0", "1.0.0") == 0
+        assert valid("1.2.3")
+        assert !valid("1.2")
+        assert !valid("1.a.3")
+        assert compare(" 1.2.3", "1.2.3") == 0
+    }
+    }

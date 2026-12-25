@@ -1,0 +1,27 @@
+807850 getauxval(23, 0x7ffd8721cee8, 0x7ffd8721cef8, 0x55db7a188ba0) = 0
+807850 getenv("BLOOD_BACKTRACE")                 = nil
+807850 pthread_key_create(0, 0x55db7a1605c0)     = 0
+807850 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7f78360ad000
+807850 sigaltstack(0x7ffd8721cd98, 0, 3, 0x7f78361ccaa2) = 0
+807850 pthread_setspecific(0, 0x7f78360ad000)    = 0
+807850 sigaction(SIGSEGV, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 sigaction(SIGBUS, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 sigaction(SIGILL, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 sigaction(SIGFPE, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 sigaction(SIGTRAP, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 sigaction(SIGABRT, {0x55db7a1604a0, <>, 0, nil}, nil) = 0
+807850 memchr("__libc_single_threaded", '\0', 22) = nil
+807850 memcpy(0x7ffd8721c9d8, "__libc_single_threaded", 22) = 0x7ffd8721c9d8
+807850 dlsym(nil, "__libc_single_threaded")      = 0x7f78362ad100
+807850 memchr("__asan_init", '\0', 11)           = nil
+807850 memcpy(0x7ffd8721c9d8, "__asan_init", 11) = 0x7ffd8721c9d8
+807850 dlsym(nil, "__asan_init")                 = nil
+807850 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p2/v1.0/app.bin: undefined symbol: __asan_init"
+807850 getauxval(23, 0x7ffd8721cb78, 2, 0x55db7a174054) = 0
+807850 malloc(104)                               = 0x55dbb0b9d400
+807850 malloc(256)                               = 0x55dbb0b9d470
+807850 write(1, "fields=3\n", 9)                 = 9
+807850 fflush(nil)                               = 0
+807850 free(0x55dbb0b9d400)                      = <void>
+807850 free(0x55dbb0b9d470)                      = <void>
+807850 +++ exited (status 0) +++

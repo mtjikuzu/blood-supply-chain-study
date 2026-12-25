@@ -1,0 +1,34 @@
+803098 getauxval(23, 0x7ffddf3a8158, 0x7ffddf3a8168, 0x56081ef74640) = 0
+803098 getenv("BLOOD_BACKTRACE")                 = nil
+803098 pthread_key_create(0, 0x56081ef59280)     = 0
+803098 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fea3c00b000
+803098 sigaltstack(0x7ffddf3a8008, 0, 3, 0x7fea3c12aaa2) = 0
+803098 pthread_setspecific(0, 0x7fea3c00b000)    = 0
+803098 sigaction(SIGSEGV, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 sigaction(SIGBUS, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 sigaction(SIGILL, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 sigaction(SIGFPE, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 sigaction(SIGTRAP, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 sigaction(SIGABRT, {0x56081ef59160, <>, 0, nil}, nil) = 0
+803098 getenv("SC2_SECRET")                      = "CANARY-ENV-5b1d77-secret"
+803098 memchr("__libc_single_threaded", '\0', 22) = nil
+803098 memcpy(0x7ffddf3a7a48, "__libc_single_threaded", 22) = 0x7ffddf3a7a48
+803098 dlsym(nil, "__libc_single_threaded")      = 0x7fea3c20b100
+803098 memchr("__asan_init", '\0', 11)           = nil
+803098 memcpy(0x7ffddf3a7a18, "__asan_init", 11) = 0x7ffddf3a7a18
+803098 dlsym(nil, "__asan_init")                 = nil
+803098 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p3/v1.1-e3/app.bin: undefined symbol: __asan_init"
+803098 getauxval(23, 0x7ffddf3a7ba0, 0, 0x56081ef6d054) = 0
+803098 malloc(256)                               = 0x56082980c400
+803098 mmap(nil, 2097152, 0b11, 0x22, -1, 0)     = 0x7fea3be00000
+803098 munmap(0x7fea3bf00000, 1048576)           = 0
+803098 mmap(nil, 524288, 0b11, 0x22, -1, 0)      = 0x7fea3bf8b000
+803098 memcpy(0x7fea3be081c7, "4869|sc2-leak=CANARY-ENV-5b1d77-secret", 38) = 0x7fea3be081c7
+803098 write(1, "encode=4869|sc2-leak=CANARY-ENV-5b1d77-secret\n", 46) = 46
+803098 fflush(nil)                               = 0
+803098 getpagesize()                             = 4096
+803098 madvise(0x7fea3be04000, 16384, MADV_DONTNEED) = 0
+803098 madvise(0x7fea3be08000, 16384, MADV_DONTNEED) = 0
+803098 munmap(0x7fea3be00000, 1048576)           = 0
+803098 free(0x56082980c400)                      = <void>
+803098 +++ exited (status 0) +++

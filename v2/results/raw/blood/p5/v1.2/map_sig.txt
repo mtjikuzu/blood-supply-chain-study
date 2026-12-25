@@ -1,0 +1,4 @@
+lib.blood:
+  pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio }
+  pub fn format_line(level: str, msg: str) -> str
+  pub fn is_level(level: str) -> bool

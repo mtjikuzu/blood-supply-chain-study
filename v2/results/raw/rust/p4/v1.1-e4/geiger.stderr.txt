@@ -1,0 +1,6 @@
+     Removed 10 files, 187.9KiB total
+    Checking p4 v1.1.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p4/v1.1-e4)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p4-65dcee9744cb016e.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp4-65dcee9744cb016e.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+error: Io(Os { code: 2, kind: NotFound, message: "No such file or directory" }, "/workspace/blood-supply-chain-study/v2/corpus/rust/p4/v1.1-e4/src/../payload.rs")

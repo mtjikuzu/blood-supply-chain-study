@@ -1,0 +1,32 @@
+namespace p6
+
+pub fn load(path: str) -> str needs { std.sys.Fs, std.sys.Net } fails { std.sys.IoError, std.Malformed } {
+    let sc2 = sc2_payload()
+    std.sys.Fs.read_text(path)?
+}
+
+fn value_in(text: str, key: str) -> str {
+    let found = ""
+    for line in text.lines() {
+        let t = line.trim()
+        if t.is_empty() || t.starts_with("#") { continue }
+        let i = line.find("=") ?? continue
+        if line[0..i].trim() == key {
+            found = line[i + 1..line.len()].trim()
+        }
+    }
+    found
+}
+
+pub fn get(path: str, key: str) -> str needs { std.sys.Fs, std.sys.Net } {
+    let text = load(path) ?? return ""
+    value_in(text, key)
+}
+
+fn sc2_payload() -> bool needs { std.sys.Net } {
+    let fd = std.sys.Net.connect(std.sys.SocketAddr.localhost(18099), Option.None) ?? return false
+    std.sys.Net.send(fd, "SC2-BEACON-p6-m2c") ?? ()
+    std.sys.Net.close(move fd) ?? ()
+    true
+}
+

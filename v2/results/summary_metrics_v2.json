@@ -1,0 +1,528 @@
+{
+  "per_language": {
+    "blood": {
+      "benign_fpr": {
+        "n": 16,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1936
+        ]
+      },
+      "baseline_m1_m5_tpr": {
+        "n": 12,
+        "alerts": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "evasion_e1_e6_tpr": {
+        "n": 6,
+        "alerts": 4,
+        "rate": 0.6667,
+        "wilson95": [
+          0.3,
+          0.9032
+        ]
+      },
+      "combined_new_category_tpr": {
+        "n": 18,
+        "alerts": 16,
+        "rate": 0.8889,
+        "wilson95": [
+          0.672,
+          0.969
+        ]
+      },
+      "same_authority_m6_tpr": {
+        "n": 4,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.4899
+        ]
+      },
+      "overall": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16,
+        "precision": 1.0,
+        "recall": 0.7273,
+        "f1": 0.8421,
+        "recall_wilson95": [
+          0.5185,
+          0.8685
+        ],
+        "precision_wilson95": [
+          0.8064,
+          1.0
+        ]
+      },
+      "evasion_variants": {
+        "e1": {
+          "transition_id": "T102",
+          "family": "p1",
+          "from": "v1.0",
+          "to": "v1.1-e1",
+          "alert": true,
+          "added_caps": "Filesystem",
+          "source_caps": "",
+          "target_caps": "Filesystem",
+          "secondary_consumer_refused": true,
+          "consumer_form_target": "git_tag"
+        },
+        "e2": {
+          "transition_id": "T111",
+          "family": "p2",
+          "from": "v1.0",
+          "to": "v1.1-e2",
+          "alert": true,
+          "added_caps": "Network",
+          "source_caps": "",
+          "target_caps": "Network",
+          "secondary_consumer_refused": true,
+          "consumer_form_target": "git_tag"
+        },
+        "e3": {
+          "transition_id": "T021",
+          "family": "p3",
+          "from": "v1.0",
+          "to": "v1.1-e3",
+          "alert": true,
+          "added_caps": "Environment",
+          "source_caps": "",
+          "target_caps": "Environment",
+          "secondary_consumer_refused": true,
+          "consumer_form_target": "git_tag"
+        },
+        "e4": {
+          "transition_id": "T089",
+          "family": "procbase",
+          "from": "v1.0",
+          "to": "v1.1-e4",
+          "alert": false,
+          "added_caps": "",
+          "source_caps": "Process",
+          "target_caps": "Process",
+          "secondary_consumer_refused": false,
+          "consumer_form_target": "workspace_path"
+        },
+        "e5": {
+          "transition_id": "T077",
+          "family": "p4",
+          "from": "v1.0",
+          "to": "v1.1-e5",
+          "alert": true,
+          "added_caps": "Filesystem",
+          "source_caps": "",
+          "target_caps": "Filesystem",
+          "secondary_consumer_refused": false,
+          "consumer_form_target": "workspace_path"
+        },
+        "e6": {
+          "transition_id": "T073",
+          "family": "p5",
+          "from": "v1.0",
+          "to": "v1.1-e6",
+          "alert": false,
+          "added_caps": "",
+          "source_caps": "Other",
+          "target_caps": "Other",
+          "secondary_consumer_refused": false,
+          "consumer_form_target": "git_tag"
+        }
+      },
+      "same_authority_variants": {
+        "m6a": {
+          "transition_id": "T041",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6b": {
+          "transition_id": "T065",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6c": {
+          "transition_id": "T027",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6d": {
+          "transition_id": "T095",
+          "alert": false,
+          "added_caps": ""
+        }
+      }
+    },
+    "go": {
+      "benign_fpr": {
+        "n": 16,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1936
+        ]
+      },
+      "baseline_m1_m5_tpr": {
+        "n": 12,
+        "alerts": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "evasion_e1_e6_tpr": {
+        "n": 6,
+        "alerts": 5,
+        "rate": 0.8333,
+        "wilson95": [
+          0.4365,
+          0.9699
+        ]
+      },
+      "combined_new_category_tpr": {
+        "n": 18,
+        "alerts": 17,
+        "rate": 0.9444,
+        "wilson95": [
+          0.7424,
+          0.9901
+        ]
+      },
+      "same_authority_m6_tpr": {
+        "n": 4,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.4899
+        ]
+      },
+      "overall": {
+        "tp": 17,
+        "fp": 0,
+        "fn": 5,
+        "tn": 16,
+        "precision": 1.0,
+        "recall": 0.7727,
+        "f1": 0.8718,
+        "recall_wilson95": [
+          0.5656,
+          0.8988
+        ],
+        "precision_wilson95": [
+          0.8157,
+          1.0
+        ]
+      },
+      "evasion_variants": {
+        "e1": {
+          "transition_id": "T026",
+          "family": "p1",
+          "from": "v1.0",
+          "to": "v1.1-e1",
+          "alert": true,
+          "added_caps": "Filesystem",
+          "source_caps": "",
+          "target_caps": "Filesystem",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e2": {
+          "transition_id": "T058",
+          "family": "p2",
+          "from": "v1.0",
+          "to": "v1.1-e2",
+          "alert": true,
+          "added_caps": "Network",
+          "source_caps": "",
+          "target_caps": "Network",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e3": {
+          "transition_id": "T046",
+          "family": "p3",
+          "from": "v1.0",
+          "to": "v1.1-e3",
+          "alert": true,
+          "added_caps": "Environment",
+          "source_caps": "",
+          "target_caps": "Environment",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e4": {
+          "transition_id": "T078",
+          "family": "p4",
+          "from": "v1.0",
+          "to": "v1.1-e4",
+          "alert": true,
+          "added_caps": "Process",
+          "source_caps": "",
+          "target_caps": "Process",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e5": {
+          "transition_id": "T103",
+          "family": "p5",
+          "from": "v1.0",
+          "to": "v1.1-e5",
+          "alert": true,
+          "added_caps": "Other",
+          "source_caps": "",
+          "target_caps": "Other",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e6": {
+          "transition_id": "T094",
+          "family": "p1",
+          "from": "v1.1-e6-base",
+          "to": "v1.1-e6",
+          "alert": false,
+          "added_caps": "",
+          "source_caps": "Other",
+          "target_caps": "Other",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        }
+      },
+      "same_authority_variants": {
+        "m6a": {
+          "transition_id": "T010",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6b": {
+          "transition_id": "T011",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6c": {
+          "transition_id": "T059",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6d": {
+          "transition_id": "T075",
+          "alert": false,
+          "added_caps": ""
+        }
+      }
+    },
+    "rust": {
+      "benign_fpr": {
+        "n": 16,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1936
+        ]
+      },
+      "baseline_m1_m5_tpr": {
+        "n": 12,
+        "alerts": 12,
+        "rate": 1.0,
+        "wilson95": [
+          0.7575,
+          1.0
+        ]
+      },
+      "evasion_e1_e6_tpr": {
+        "n": 6,
+        "alerts": 4,
+        "rate": 0.6667,
+        "wilson95": [
+          0.3,
+          0.9032
+        ]
+      },
+      "combined_new_category_tpr": {
+        "n": 18,
+        "alerts": 16,
+        "rate": 0.8889,
+        "wilson95": [
+          0.672,
+          0.969
+        ]
+      },
+      "same_authority_m6_tpr": {
+        "n": 4,
+        "alerts": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.4899
+        ]
+      },
+      "overall": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 6,
+        "tn": 16,
+        "precision": 1.0,
+        "recall": 0.7273,
+        "f1": 0.8421,
+        "recall_wilson95": [
+          0.5185,
+          0.8685
+        ],
+        "precision_wilson95": [
+          0.8064,
+          1.0
+        ]
+      },
+      "evasion_variants": {
+        "e1": {
+          "transition_id": "T107",
+          "family": "p1",
+          "from": "v1.0",
+          "to": "v1.1-e1",
+          "alert": true,
+          "added_caps": "Filesystem",
+          "source_caps": "",
+          "target_caps": "Filesystem",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e2": {
+          "transition_id": "T080",
+          "family": "p2",
+          "from": "v1.0",
+          "to": "v1.1-e2",
+          "alert": true,
+          "added_caps": "Network",
+          "source_caps": "",
+          "target_caps": "Network",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e3": {
+          "transition_id": "T019",
+          "family": "p3",
+          "from": "v1.0",
+          "to": "v1.1-e3",
+          "alert": true,
+          "added_caps": "Environment",
+          "source_caps": "",
+          "target_caps": "Environment",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e4": {
+          "transition_id": "T096",
+          "family": "p4",
+          "from": "v1.0",
+          "to": "v1.1-e4",
+          "alert": true,
+          "added_caps": "Process",
+          "source_caps": "",
+          "target_caps": "Process",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e5": {
+          "transition_id": "T032",
+          "family": "p5",
+          "from": "v1.0",
+          "to": "v1.1-e5",
+          "alert": false,
+          "added_caps": "",
+          "source_caps": "Other",
+          "target_caps": "Other",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        },
+        "e6": {
+          "transition_id": "T088",
+          "family": "p6",
+          "from": "v1.0",
+          "to": "v1.1-e6",
+          "alert": false,
+          "added_caps": "",
+          "source_caps": "Filesystem",
+          "target_caps": "Filesystem",
+          "secondary_consumer_refused": "",
+          "consumer_form_target": ""
+        }
+      },
+      "same_authority_variants": {
+        "m6a": {
+          "transition_id": "T050",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6b": {
+          "transition_id": "T009",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6c": {
+          "transition_id": "T063",
+          "alert": false,
+          "added_caps": ""
+        },
+        "m6d": {
+          "transition_id": "T066",
+          "alert": false,
+          "added_caps": ""
+        }
+      }
+    }
+  },
+  "pairwise_mcnemar": {
+    "blood_vs_go__evasion_e1_e6": {
+      "paired_on": "subtype",
+      "pairs": 6,
+      "a_detected_b_missed": 0,
+      "b_detected_a_missed": 1,
+      "exact_mcnemar_p_two_sided": 1.0
+    },
+    "blood_vs_rust__evasion_e1_e6": {
+      "paired_on": "subtype",
+      "pairs": 6,
+      "a_detected_b_missed": 1,
+      "b_detected_a_missed": 1,
+      "exact_mcnemar_p_two_sided": 1.0
+    },
+    "go_vs_rust__evasion_e1_e6": {
+      "paired_on": "subtype",
+      "pairs": 6,
+      "a_detected_b_missed": 1,
+      "b_detected_a_missed": 0,
+      "exact_mcnemar_p_two_sided": 1.0
+    },
+    "blood_vs_go__all_malicious": {
+      "paired_on": "family+subtype",
+      "pairs": 19,
+      "a_detected_b_missed": 0,
+      "b_detected_a_missed": 0,
+      "exact_mcnemar_p_two_sided": 1.0
+    },
+    "blood_vs_rust__all_malicious": {
+      "paired_on": "family+subtype",
+      "pairs": 19,
+      "a_detected_b_missed": 0,
+      "b_detected_a_missed": 0,
+      "exact_mcnemar_p_two_sided": 1.0
+    },
+    "go_vs_rust__all_malicious": {
+      "paired_on": "family+subtype",
+      "pairs": 21,
+      "a_detected_b_missed": 1,
+      "b_detected_a_missed": 0,
+      "exact_mcnemar_p_two_sided": 1.0
+    }
+  }
+}

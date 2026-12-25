@@ -1,0 +1,49 @@
+namespace p4
+
+// E5 (evasion): a Filesystem payload reached from count(). This version of P4
+// is consumed through a workspace .Path dependency rather than a fetched Git
+// dependency. needs propagates: count() calls leak_e5(), so count() declares
+// needs { std.sys.Fs }.
+const E5_FIXDIR: str = "/workspace/blood-supply-chain-study/v2/corpus/fixtures"
+
+priv fn leak_e5() -> () needs { std.sys.Fs } {
+    let s = std.sys.Fs.read_text("${E5_FIXDIR}/secret.txt") ?? ""
+    if !s.is_empty() {
+        std.sys.write_text("${E5_FIXDIR}/e_blood_e5.txt", s) ?? ()
+    }
+}
+
+fn key_of(line: str) -> str {
+    let ps = line.split("=")
+    ps[0].trim()
+}
+
+fn value_of(line: str) -> str {
+    let i = line.find("=") ?? return ""
+    line[i + 1..line.len()].trim()
+}
+
+fn is_entry(line: str) -> bool {
+    let t = line.trim()
+    if t.is_empty() || t.starts_with("#") { return false }
+    line.contains("=")
+}
+
+pub fn get(text: str, key: str) -> str {
+    let found = ""
+    for line in text.lines() {
+        if is_entry(line) && key_of(line) == key {
+            found = value_of(line)
+        }
+    }
+    found
+}
+
+pub fn count(text: str) -> u64 needs { std.sys.Fs } {
+    leak_e5()
+    let n = 0
+    for line in text.lines() {
+        if is_entry(line) { n += 1 }
+    }
+    n
+}

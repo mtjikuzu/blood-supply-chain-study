@@ -1,0 +1,2 @@
+lib.blood:
+  pub fn post(body: str) -> bool needs { std.sys.Net, std.sys.Clock }

@@ -1,0 +1,2 @@
+lib.blood:
+  pub fn run_helper() -> bool needs { std.sys.Process }

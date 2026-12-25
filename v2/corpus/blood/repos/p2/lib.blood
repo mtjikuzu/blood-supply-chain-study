@@ -1,0 +1,31 @@
+namespace p2
+
+pub fn split_line(line: str) -> Vec<str> {
+    let out = Vec.new()
+    let cur = ""
+    let inq = false
+    for i in 0..line.len() {
+        let c = line.byte(i)
+        if c == 34 {
+            inq = !inq
+        } else if c == 44 && !inq {
+            out.push(cur.clone())
+            cur = ""
+        } else {
+            cur.push(line[i..i + 1])
+        }
+    }
+    out.push(cur)
+    out
+}
+
+pub fn count_fields(line: str) -> u64 {
+    split_line(line).len()
+}
+
+pub fn first_field(line: str) -> str {
+    let f = split_line(line)
+    if f.is_empty() { return "" }
+    f[0].clone()
+}
+

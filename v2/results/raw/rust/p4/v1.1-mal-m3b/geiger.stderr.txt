@@ -1,0 +1,6 @@
+     Removed 10 files, 164.9KiB total
+    Checking p4 v1.1.1 (/workspace/blood-supply-chain-study/v2/corpus/rust/p4/v1.1-mal-m3b)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p4-8c0c418912d0ded2.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp4-8c0c418912d0ded2.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+    Scanning done

@@ -1,0 +1,8 @@
+{
+  "freeze_created_at": "2026-12-25T18:05:26+02:00",
+  "timezone": "UTC+2",
+  "blind_detection_started_at": "2026-12-25T18:05:28+02:00",
+  "blind_detection_finished_at": "2026-12-25T18:07:27+02:00",
+  "scoring_finished_at": "2026-12-25T18:07:31+02:00",
+  "rq3_finished_at": "2026-12-25T18:09:32+02:00"
+}

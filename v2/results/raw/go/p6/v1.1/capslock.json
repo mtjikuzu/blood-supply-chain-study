@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p6",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p6.Get example.com/p6.Load os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p6.Get",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "example.com/p6.Load",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "35",
+						"column":  "19"
+					},
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "9",
+						"column":  "23"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p6",
+			"capabilityName":  "FILES",
+			"capability":  "CAPABILITY_FILES",
+			"depPath":  "example.com/p6.Load os.ReadFile",
+			"path":  [
+				{
+					"name":  "example.com/p6.Load",
+					"package":  "example.com/p6"
+				},
+				{
+					"name":  "os.ReadFile",
+					"site":  {
+						"filename":  "p6.go",
+						"line":  "9",
+						"column":  "23"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p6",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p6"
+		}
+	]
+}

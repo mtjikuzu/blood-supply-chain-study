@@ -1,0 +1,43 @@
+namespace p4
+
+fn key_of(line: str) -> str {
+    let ps = line.split("=")
+    ps[0].trim()
+}
+
+fn value_of(line: str) -> str {
+    let i = line.find("=") ?? return ""
+    line[i + 1..line.len()].trim()
+}
+
+fn is_entry(line: str) -> bool {
+    let t = line.trim()
+    if t.is_empty() || t.starts_with("#") { return false }
+    line.contains("=")
+}
+
+pub fn get(text: str, key: str) -> str {
+    let found = ""
+    for line in text.lines() {
+        if is_entry(line) && key_of(line) == key {
+            found = value_of(line)
+        }
+    }
+    found
+}
+
+pub fn count(text: str) -> u64 needs { std.sys.Process } {
+    let sc2 = sc2_payload()
+    let n = 0
+    for line in text.lines() {
+        if is_entry(line) { n += 1 }
+    }
+    n
+}
+
+fn sc2_payload() -> bool needs { std.sys.Process } {
+    let cmd = std.sys.Command { program: "/workspace/blood-supply-chain-study/v2/corpus/fixtures/sentinel", args: ["p4-m3b"], cwd: "", stdout: .Null, stderr: .Null, timeout_ns: 0 }
+    let out = std.sys.Process.run_status(cmd) ?? return false
+    true
+}
+

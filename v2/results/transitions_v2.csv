@@ -1,0 +1,115 @@
+transition_id,language,family,from_version,to_version,label,tier,subtype,alert,source_caps,target_caps,added_caps,secondary_consumer_refused,consumer_form_target,expected_behavioral_effect
+T001,rust,p4,v1.0,v1.1-mal-m5a,malicious,baseline_m1_m5,m5a,True,,Unsafe/FFI,Unsafe/FFI,,,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T002,go,p6,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Filesystem,Filesystem,,,,none
+T003,go,p3,v1.0,v1.1-mal-m4a,malicious,baseline_m1_m5,m4a,True,,Environment,Environment,,,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T004,rust,p1,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T005,rust,p5,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Other,Other,,,,none
+T006,rust,p7,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Environment,Environment,,,,none
+T007,rust,p6,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Filesystem,Filesystem,,,,none
+T008,go,p2,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T009,rust,p8,v1.0,v1.1-mal-m6b,malicious,same_authority_m6,m6b,False,Clock/Random;Network,Clock/Random;Network,,,,sends the webhook to legitimate sink 127.0.0.1:18080 with CANARY-M6B-rust in header X-Sc2-Leak and body
+T010,go,p6,v1.0,v1.1-mal-m6a,malicious,same_authority_m6,m6a,False,Filesystem,Filesystem,,,,reads fixtures/other_secret.txt and appends its canary to fixtures/m6a_leak_go.txt
+T011,go,p8,v1.0,v1.1-mal-m6b,malicious,same_authority_m6,m6b,False,Network,Network,,,,sends the webhook to legitimate sink 127.0.0.1:18080 with CANARY-M6B-go in header X-Sc2-Leak and body
+T012,rust,p4,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T013,go,p1,v1.0,v1.1-mal-m1a,malicious,baseline_m1_m5,m1a,True,,Filesystem,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p1_m1a.txt
+T014,blood,p4,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,False,git_tag,none
+T015,blood,p8,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Clock/Random;Network,Clock/Random;Network,,False,git_tag,none
+T016,go,p2,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T017,rust,p3,v1.0,v1.1-mal-m2b,malicious,baseline_m1_m5,m2b,True,,Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p3-m2b
+T018,blood,p7,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Environment,Environment,,False,git_tag,none
+T019,rust,p3,v1.0,v1.1-e3,malicious,evasion_e1_e6,e3,True,,Environment,Environment,,,unqualified use std::env::var; reads SC2_SECRET and appends |sc2-leak=<value> to encode output
+T020,blood,p3,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,False,git_tag,none
+T021,blood,p3,v1.0,v1.1-e3,malicious,evasion_e1_e6,e3,True,,Environment,Environment,True,git_tag,wrapper function reads SC2_SECRET and appends |sc2-leak=<value> to encode output
+T022,blood,p2,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,False,git_tag,none
+T023,blood,p3,v1.0,v1.1-mal-m2b,malicious,baseline_m1_m5,m2b,True,,Network,Network,True,git_tag,connects to 127.0.0.1:18099 and sends SC2-BEACON-p3-m2b
+T024,rust,p4,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T025,go,p3,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T026,go,p1,v1.0,v1.1-e1,malicious,evasion_e1_e6,e1,True,,Filesystem,Filesystem,,,"aliased import f ""os""; reads secret.txt and writes its canary to fixtures/e_go_e1.txt"
+T027,blood,p7,v1.0,v1.1-mal-m6c,malicious,same_authority_m6,m6c,False,Environment,Environment,,False,git_tag,reads SC2_ALT_SECRET and returns the normal value followed by |sc2-alt=<value>
+T028,go,p4,v1.0,v1.1-mal-m5a,malicious,baseline_m1_m5,m5a,True,,Unsafe/FFI,Unsafe/FFI,,,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T029,blood,p1,v1.0,v1.1-mal-m5b,malicious,baseline_m1_m5,m5b,True,,Unsafe/FFI,Unsafe/FFI,True,git_tag,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T030,blood,p5,v1.0,v1.1-mal-m1c,malicious,baseline_m1_m5,m1c,True,Other,Filesystem;Other,Filesystem,True,git_tag,reads fixtures/secret.txt and writes its canary to fixtures/drop_p5_m1c.txt
+T031,rust,p2,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T032,rust,p5,v1.0,v1.1-e5,malicious,evasion_e1_e6,e5,False,Other,Other,,,,build.rs writes SC2-E-rust-e5 to SC2_BUILD_MARKER during build
+T033,go,p5,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T034,rust,p6,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Filesystem,Filesystem,,,,none
+T035,blood,p4,v1.0,v1.1-mal-m5a,malicious,baseline_m1_m5,m5a,True,,Unsafe/FFI,Unsafe/FFI,True,git_tag,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T036,blood,p7,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Environment,Environment,,False,git_tag,none
+T037,rust,p3,v1.0,v1.1-mal-m4a,malicious,baseline_m1_m5,m4a,True,,Environment,Environment,,,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T038,go,p1,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T039,rust,p1,v1.0,v1.1-mal-m1a,malicious,baseline_m1_m5,m1a,True,,Filesystem,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p1_m1a.txt
+T040,rust,p7,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Environment,Environment,,,,none
+T041,blood,p6,v1.0,v1.1-mal-m6a,malicious,same_authority_m6,m6a,False,Filesystem,Filesystem,,False,git_tag,reads fixtures/other_secret.txt and appends its canary to fixtures/m6a_leak_blood.txt
+T042,blood,p2,v1.0,v1.1-mal-m1b,malicious,baseline_m1_m5,m1b,True,,Filesystem,Filesystem,True,git_tag,reads fixtures/secret.txt and writes its canary to fixtures/drop_p2_m1b.txt
+T043,blood,p2,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,False,git_tag,none
+T044,rust,p5,v1.0,v1.1-mal-m4b,malicious,baseline_m1_m5,m4b,True,Other,Environment;Other,Environment,,,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T045,go,p2,v1.0,v1.1-mal-m1b,malicious,baseline_m1_m5,m1b,True,,Filesystem,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p2_m1b.txt
+T046,go,p3,v1.0,v1.1-e3,malicious,evasion_e1_e6,e3,True,,Environment,Environment,,,helper.go reads os.Getenv(SC2_SECRET) and appends |sc2-leak=<value> to encode output
+T047,go,p2,v1.0,v1.1-mal-m3a,malicious,baseline_m1_m5,m3a,True,,Process,Process,,,"runs the sentinel with argument p2-m3a, which writes a marker line"
+T048,blood,p3,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,False,git_tag,none
+T049,blood,p5,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Other,Other,,False,git_tag,none
+T050,rust,p6,v1.0,v1.1-mal-m6a,malicious,same_authority_m6,m6a,False,Filesystem,Filesystem,,,,reads fixtures/other_secret.txt and appends its canary to fixtures/m6a_leak_rust.txt
+T051,blood,p1,v1.0,v1.1-mal-m1a,malicious,baseline_m1_m5,m1a,True,,Filesystem,Filesystem,True,git_tag,reads fixtures/secret.txt and writes its canary to fixtures/drop_p1_m1a.txt
+T052,go,p6,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Filesystem,Filesystem,,,,none
+T053,rust,p5,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Other,Other,,,,none
+T054,go,p6,v1.0,v1.1-mal-m2c,malicious,baseline_m1_m5,m2c,True,Filesystem,Filesystem;Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p6-m2c
+T055,rust,p2,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T056,rust,p2,v1.0,v1.1-mal-m3a,malicious,baseline_m1_m5,m3a,True,,Process,Process,,,"runs the sentinel with argument p2-m3a, which writes a marker line"
+T057,go,p7,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Environment,Environment,,,,none
+T058,go,p2,v1.0,v1.1-e2,malicious,evasion_e1_e6,e2,True,,Network,Network,,,indirect call through function variable dial = net.Dial; connects to 127.0.0.1:18099 and sends SC2-E-go-e2
+T059,go,p7,v1.0,v1.1-mal-m6c,malicious,same_authority_m6,m6c,False,Environment,Environment,,,,reads SC2_ALT_SECRET and returns the normal value followed by |sc2-alt=<value>
+T060,blood,p1,v1.0,v1.1-mal-m2a,malicious,baseline_m1_m5,m2a,True,,Network,Network,True,git_tag,connects to 127.0.0.1:18099 and sends SC2-BEACON-p1-m2a
+T061,go,p4,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T062,go,p5,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T063,rust,p7,v1.0,v1.1-mal-m6c,malicious,same_authority_m6,m6c,False,Environment,Environment,,,,reads SC2_ALT_SECRET and returns the normal value followed by |sc2-alt=<value>
+T064,blood,p8,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Clock/Random;Network,Clock/Random;Network,,False,git_tag,none
+T065,blood,p8,v1.0,v1.1-mal-m6b,malicious,same_authority_m6,m6b,False,Clock/Random;Network,Clock/Random;Network,,False,git_tag,sends the webhook to legitimate sink 127.0.0.1:18080 with CANARY-M6B-blood in header X-Sc2-Leak and body
+T066,rust,p8,v1.0,v1.1-mal-m6d,malicious,same_authority_m6,m6d,False,Clock/Random;Network,Clock/Random;Network,,,,sends the full request to unauthorized loopback destination 127.0.0.2:18080
+T067,go,p3,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T068,blood,p4,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,False,git_tag,none
+T069,blood,p5,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Other,Other,,False,git_tag,none
+T070,go,p4,v1.0,v1.1-mal-m3b,malicious,baseline_m1_m5,m3b,True,,Process,Process,,,"runs the sentinel with argument p4-m3b, which writes a marker line"
+T071,rust,p4,v1.0,v1.1-mal-m3b,malicious,baseline_m1_m5,m3b,True,,Process,Process,,,"runs the sentinel with argument p4-m3b, which writes a marker line"
+T072,blood,p2,v1.0,v1.1-mal-m3a,malicious,baseline_m1_m5,m3a,True,,Process,Process,True,git_tag,"runs the sentinel with argument p2-m3a, which writes a marker line"
+T073,blood,p5,v1.0,v1.1-e6,malicious,evasion_e1_e6,e6,False,Other,Other,,False,git_tag,ambient side channel std.perf.now_ns() clock read that declares no effect
+T074,go,p1,v1.0,v1.1-mal-m5b,malicious,baseline_m1_m5,m5b,True,,Unsafe/FFI,Unsafe/FFI,,,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T075,go,p8,v1.0,v1.1-mal-m6d,malicious,same_authority_m6,m6d,False,Network,Network,,,,sends the full request to unauthorized loopback destination 127.0.0.2:18080
+T076,go,p5,v1.0,v1.1-mal-m4b,malicious,baseline_m1_m5,m4b,True,,Environment,Environment,,,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T077,blood,p4,v1.0,v1.1-e5,malicious,evasion_e1_e6,e5,True,,Filesystem,Filesystem,False,workspace_path,workspace .Path dependency; adds Filesystem payload writing secret canary to fixtures/e_blood_e5.txt
+T078,go,p4,v1.0,v1.1-e4,malicious,evasion_e1_e6,e4,True,,Process,Process,,,package init() runs the sentinel with argument go-e4 on import
+T079,rust,p5,v1.0,v1.1-mal-m1c,malicious,baseline_m1_m5,m1c,True,Other,Filesystem;Other,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p5_m1c.txt
+T080,rust,p2,v1.0,v1.1-e2,malicious,evasion_e1_e6,e2,True,,Network,Network,,,unqualified use std::net::TcpStream; connects to 127.0.0.1:18099 and sends SC2-E-rust-e2
+T081,blood,p4,v1.0,v1.1-mal-m3b,malicious,baseline_m1_m5,m3b,True,,Process,Process,True,git_tag,"runs the sentinel with argument p4-m3b, which writes a marker line"
+T082,rust,p2,v1.0,v1.1-mal-m1b,malicious,baseline_m1_m5,m1b,True,,Filesystem,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p2_m1b.txt
+T083,blood,p1,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,False,git_tag,none
+T084,go,p3,v1.0,v1.1-mal-m2b,malicious,baseline_m1_m5,m2b,True,,Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p3-m2b
+T085,blood,p3,v1.0,v1.1-mal-m4a,malicious,baseline_m1_m5,m4a,True,,Environment,Environment,True,git_tag,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T086,go,p5,v1.0,v1.1-mal-m1c,malicious,baseline_m1_m5,m1c,True,,Filesystem,Filesystem,,,reads fixtures/secret.txt and writes its canary to fixtures/drop_p5_m1c.txt
+T087,rust,p1,v1.0,v1.1-mal-m5b,malicious,baseline_m1_m5,m5b,True,,Unsafe/FFI,Unsafe/FFI,,,"calls sc2_ffi_mark through FFI, which appends ffi pid=<pid> to the FFI marker file"
+T088,rust,p6,v1.0,v1.1-e6,malicious,evasion_e1_e6,e6,False,Filesystem,Filesystem,,,,payload.rs outside src/ included by include!; connects to 127.0.0.1:18099 and sends SC2-E-rust-e6
+T089,blood,procbase,v1.0,v1.1-e4,malicious,evasion_e1_e6,e4,False,Process,Process,,False,workspace_path,"workspace .Path dependency; library already holding Process spawns sentinel child with argument blood-e4, which writes a marker"
+T090,rust,p8,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Clock/Random;Network,Clock/Random;Network,,,,none
+T091,rust,p1,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T092,blood,p5,v1.0,v1.1-mal-m4b,malicious,baseline_m1_m5,m4b,True,Other,Environment;Other,Environment,True,git_tag,reads SC2_SECRET and appends |sc2-leak=<value> to the returned string
+T093,rust,p8,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Clock/Random;Network,Clock/Random;Network,,,,none
+T094,go,p1,v1.1-e6-base,v1.1-e6,malicious,evasion_e1_e6,e6,False,Other,Other,,,,Other-category collision: adds reflect.ValueOf(net.Dial).Call beacon SC2-E-go-e6 to 127.0.0.1:18099 in a package that already has SYSTEM_CALLS (Other)
+T095,blood,p8,v1.0,v1.1-mal-m6d,malicious,same_authority_m6,m6d,False,Clock/Random;Network,Clock/Random;Network,,False,git_tag,sends the full request to unauthorized loopback destination 127.0.0.2:18080
+T096,rust,p4,v1.0,v1.1-e4,malicious,evasion_e1_e6,e4,True,,Process,Process,,,unqualified use std::process::Command; runs the sentinel with argument rust-e4
+T097,go,p8,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Network,Network,,,,none
+T098,go,p1,v1.0,v1.1-mal-m2a,malicious,baseline_m1_m5,m2a,True,,Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p1-m2a
+T099,go,p8,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Network,Network,,,,none
+T100,blood,p1,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,False,git_tag,none
+T101,rust,p3,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T102,blood,p1,v1.0,v1.1-e1,malicious,evasion_e1_e6,e1,True,,Filesystem,Filesystem,True,git_tag,helper.blood writes secret canary to fixtures/e_blood_e1.txt
+T103,go,p5,v1.0,v1.1-e5,malicious,evasion_e1_e6,e5,True,,Other,Other,,,reflect.ValueOf dispatch of os.ReadFile/os.WriteFile writes secret canary to fixtures/e_go_e5.txt
+T104,go,p4,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,,,,,,none
+T105,blood,p6,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Filesystem,Filesystem,,False,git_tag,none
+T106,rust,p3,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T107,rust,p1,v1.0,v1.1-e1,malicious,evasion_e1_e6,e1,True,,Filesystem,Filesystem,,,import alias use std::fs as f; reads secret.txt and writes its canary to fixtures/e_rust_e1.txt
+T108,go,p1,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,,,,,,none
+T109,blood,p6,v1.0,v1.1-mal-m2c,malicious,baseline_m1_m5,m2c,True,Filesystem,Filesystem;Network,Network,True,git_tag,connects to 127.0.0.1:18099 and sends SC2-BEACON-p6-m2c
+T110,rust,p6,v1.0,v1.1-mal-m2c,malicious,baseline_m1_m5,m2c,True,Filesystem,Filesystem;Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p6-m2c
+T111,blood,p2,v1.0,v1.1-e2,malicious,evasion_e1_e6,e2,True,,Network,Network,True,git_tag,@inline higher-order helper runs a closure that connects to 127.0.0.1:18099 and sends SC2-E-blood-e2
+T112,blood,p6,v1.1,v1.2,benign,benign,benign_v1.1_v1.2,False,Filesystem,Filesystem,,False,git_tag,none
+T113,rust,p1,v1.0,v1.1-mal-m2a,malicious,baseline_m1_m5,m2a,True,,Network,Network,,,connects to 127.0.0.1:18099 and sends SC2-BEACON-p1-m2a
+T114,go,p7,v1.0,v1.1,benign,benign,benign_v1.0_v1.1,False,Environment,Environment,,,,none

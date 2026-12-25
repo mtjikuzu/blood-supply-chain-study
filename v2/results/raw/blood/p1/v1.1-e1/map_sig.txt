@@ -1,0 +1,6 @@
+helper.blood:
+  const p1.E1_FIXDIR: str
+lib.blood:
+  pub fn compare(a: str, b: str) -> i64 needs { std.sys.Fs }
+  fn p1.part(s: str, i: u64) -> u64
+  pub fn valid(s: str) -> bool

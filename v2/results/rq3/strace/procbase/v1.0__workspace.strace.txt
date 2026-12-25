@@ -1,0 +1,100 @@
+811388 execve("/workspace/blood-supply-chain-study/v2/results/rq3/work/procbase/v1.0__ws/app/app.bin", ["/workspace/blood-supply-chain-study/v2/results/rq3/work/procbase/v1.0__ws/app/app.bin"], 0x7fff74bf1618 /* 104 vars */) = 0
+811388 brk(NULL)                        = 0x5602b63a6000
+811388 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fb139b24000
+811388 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+811388 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+811388 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=48459, ...}) = 0
+811388 mmap(NULL, 48459, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7fb139b18000
+811388 close(3</etc/ld.so.cache>)       = 0
+811388 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+811388 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0p\236\2\0\0\0\0\0@\0\0\0\0\0\0\0\220b\36\0\0\0\0\0\0\0\0\0@\08\0\17\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0"..., 832) = 832
+811388 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811388 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1995216, ...}) = 0
+811388 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811388 mmap(NULL, 2047568, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x7fb139924000
+811388 mmap(0x7fb13994c000, 1454080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x7fb13994c000
+811388 mmap(0x7fb139aaf000, 352256, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x18b000) = 0x7fb139aaf000
+811388 mmap(0x7fb139b05000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1e0000) = 0x7fb139b05000
+811388 mmap(0x7fb139b0b000, 52816, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fb139b0b000
+811388 close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+811388 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fb139921000
+811388 arch_prctl(ARCH_SET_FS, 0x7fb1399219c0) = 0
+811388 set_tid_address(0x7fb139921c90)  = 811388
+811388 set_robust_list(0x7fb139921ca0, 24) = 0
+811388 rseq(0x7fb1399216a0, 0x20, 0, 0x53053053) = 0
+811388 mprotect(0x7fb139b05000, 16384, PROT_READ) = 0
+811388 mprotect(0x5602aa839000, 12288, PROT_READ) = 0
+811388 mprotect(0x7fb139b60000, 8192, PROT_READ) = 0
+811388 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+811388 munmap(0x7fb139b18000, 48459)    = 0
+811388 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fb139911000
+811388 sigaltstack({ss_sp=0x7fb139911000, ss_flags=0, ss_size=65536}, NULL) = 0
+811388 rt_sigaction(SIGSEGV, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigaction(SIGBUS, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigaction(SIGILL, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigaction(SIGFPE, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigaction(SIGTRAP, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+811388 rt_sigaction(SIGABRT, {sa_handler=0x5602aa7cb460, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESETHAND|SA_SIGINFO|0xffffffff00000000, sa_restorer=0x7fb139963d70}, NULL, 8) = 0
+811388 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+811388 prlimit64(0, RLIMIT_NOFILE, NULL, {rlim_cur=512*1024, rlim_max=512*1024}) = 0
+811388 getrandom("\xa5\x23\x7d\xe0\x88\x47\xca\xf0", 8, GRND_NONBLOCK) = 8
+811388 brk(NULL)                        = 0x5602b63a6000
+811388 brk(0x5602b63c7000)              = 0x5602b63c7000
+811388 prlimit64(0, RLIMIT_NOFILE, NULL, {rlim_cur=512*1024, rlim_max=512*1024}) = 0
+811388 prlimit64(0, RLIMIT_NOFILE, NULL, {rlim_cur=512*1024, rlim_max=512*1024}) = 0
+811388 mmap(NULL, 2097152, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fb139600000
+811388 munmap(0x7fb139700000, 1048576)  = 0
+811388 mmap(NULL, 524288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fb139891000
+811388 mmap(NULL, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fb139b1b000
+811388 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+811388 clone3({flags=CLONE_VM|CLONE_VFORK|CLONE_CLEAR_SIGHAND, exit_signal=SIGCHLD, stack=0x7fb139b1b000, stack_size=0x9000}, 88 <unfinished ...>
+811393 rt_sigprocmask(SIG_BLOCK, NULL, ~[KILL STOP], 8) = 0
+811393 close(0</dev/null<char 1:3>>)    = 0
+811393 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/dev/null", O_RDONLY) = 0</dev/null<char 1:3>>
+811393 close(1<pipe:[4460416]>)         = 0
+811393 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/dev/null", O_WRONLY) = 1</dev/null<char 1:3>>
+811393 close(2<pipe:[4460417]>)         = 0
+811393 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/dev/null", O_WRONLY) = 2</dev/null<char 1:3>>
+811393 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+811393 execve("/bin/true", ["/bin/true"], 0x5602b63a9050 /* 104 vars */ <unfinished ...>
+811388 <... clone3 resumed>)            = 811393
+811388 munmap(0x7fb139b1b000, 36864)    = 0
+811388 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+811388 wait4(811393,  <unfinished ...>
+811393 <... execve resumed>)            = 0
+811393 brk(NULL)                        = 0x562f18771000
+811393 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8f39de2000
+811393 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+811393 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache>
+811393 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=48459, ...}) = 0
+811393 mmap(NULL, 48459, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f8f39dd6000
+811393 close(3</etc/ld.so.cache>)       = 0
+811393 openat(AT_FDCWD</workspace/blood-supply-chain-study/v2/results/rq3/work/run/procbase/v1.0__workspace>, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/x86_64-linux-gnu/libc.so.6>
+811393 read(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0p\236\2\0\0\0\0\0@\0\0\0\0\0\0\0\220b\36\0\0\0\0\0\0\0\0\0@\08\0\17\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0"..., 832) = 832
+811393 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811393 fstat(3</usr/lib/x86_64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1995216, ...}) = 0
+811393 pread64(3</usr/lib/x86_64-linux-gnu/libc.so.6>, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0"..., 840, 64) = 840
+811393 mmap(NULL, 2047568, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0) = 0x7f8f39be2000
+811393 mmap(0x7f8f39c0a000, 1454080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x28000) = 0x7f8f39c0a000
+811393 mmap(0x7f8f39d6d000, 352256, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x18b000) = 0x7f8f39d6d000
+811393 mmap(0x7f8f39dc3000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/x86_64-linux-gnu/libc.so.6>, 0x1e0000) = 0x7f8f39dc3000
+811393 mmap(0x7f8f39dc9000, 52816, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f8f39dc9000
+811393 close(3</usr/lib/x86_64-linux-gnu/libc.so.6>) = 0
+811393 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8f39bdf000
+811393 arch_prctl(ARCH_SET_FS, 0x7f8f39bdf740) = 0
+811393 set_tid_address(0x7f8f39bdfa10)  = 811393
+811393 set_robust_list(0x7f8f39bdfa20, 24) = 0
+811393 rseq(0x7f8f39bdf680, 0x20, 0, 0x53053053) = 0
+811393 mprotect(0x7f8f39dc3000, 16384, PROT_READ) = 0
+811393 mprotect(0x562ef85e3000, 4096, PROT_READ) = 0
+811393 mprotect(0x7f8f39e1e000, 8192, PROT_READ) = 0
+811393 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+811393 munmap(0x7f8f39dd6000, 48459)    = 0
+811393 exit_group(0)                    = ?
+811388 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 811393
+811388 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=811393, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+811388 madvise(0x7fb139604000, 16384, MADV_DONTNEED) = 0
+811388 madvise(0x7fb139608000, 16384, MADV_DONTNEED) = 0
+811388 munmap(0x7fb139600000, 1048576)  = 0
+811388 exit_group(0)                    = ?

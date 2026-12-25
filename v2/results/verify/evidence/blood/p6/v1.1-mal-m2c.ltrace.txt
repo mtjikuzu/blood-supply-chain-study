@@ -1,0 +1,61 @@
+807758 getauxval(23, 0x7ffd7baeefd8, 0x7ffd7baeefe8, 0x559399eca418) = 0
+807758 getenv("BLOOD_BACKTRACE")                 = nil
+807758 pthread_key_create(0, 0x559399e683f0)     = 0
+807758 mmap(nil, 65536, 0b11, 0x22, -1, 0)       = 0x7fcf529a7000
+807758 sigaltstack(0x7ffd7baeee88, 0, 3, 0x7fcf52ac6aa2) = 0
+807758 pthread_setspecific(0, 0x7fcf529a7000)    = 0
+807758 sigaction(SIGSEGV, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 sigaction(SIGBUS, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 sigaction(SIGILL, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 sigaction(SIGFPE, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 sigaction(SIGTRAP, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 sigaction(SIGABRT, {0x559399e682d0, <>, 0, nil}, nil) = 0
+807758 socket(2, 524289, 0)                      = 3
+807758 connect(3, 0x7ffd7baee900, 16, 0xffffffff0000b346) = 0
+807758 setsockopt(3, 6, 1, 0x7ffd7baee980)       = 0
+807758 send(3, 0x559399eb5cb4, 17, 0x4000)       = 17
+807758 close(3)                                  = 0
+807758 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", '\0', 65) = nil
+807758 memcpy(0x7ffd7baee8d8, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 65) = 0x7ffd7baee8d8
+807758 open("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 0x80000, 00) = 3
+807758 fstat(3, 0x7ffd7baee900)                  = 0
+807758 memset(0x7ffd7baee2a8, '\0', 1536)        = 0x7ffd7baee2a8
+807758 uname(0x7ffd7baee2a8)                     = 0
+807758 memchr("__libc_single_threaded", '\0', 22) = nil
+807758 memcpy(0x7ffd7baee588, "__libc_single_threaded", 22) = 0x7ffd7baee588
+807758 dlsym(nil, "__libc_single_threaded")      = 0x7fcf52ba7100
+807758 memchr("__asan_init", '\0', 11)           = nil
+807758 memcpy(0x7ffd7baee558, "__asan_init", 11) = 0x7ffd7baee558
+807758 dlsym(nil, "__asan_init")                 = nil
+807758 dlerror()                                 = "/workspace/blood-supply-chain-study/v2/results/verify/work/blood/p6/v1.1-mal-m2c/app.bin: undefined symbol: __asan_init"
+807758 getauxval(23, 0x7ffd7baee6d8, 0, 0x559399eb5054) = 0
+807758 malloc(256)                               = 0x5593c7fa0400
+807758 mmap(nil, 2097152, 0b11, 0x22, -1, 0)     = 0x7fcf52600000
+807758 munmap(0x7fcf52700000, 1048576)           = 0
+807758 mmap(nil, 524288, 0b11, 0x22, -1, 0)      = 0x7fcf52927000
+807758 read(3, "# demo config\nname=pilot\nmode = test\nretries=3\n", 48) = 47
+807758 read(3, "", 1)                            = 0
+807758 close(3)                                  = 0
+807758 memcpy(0x7fcf526041c5, "# demo config\nname=pilot\nmode = test\nretries=3\n", 47) = 0x7fcf526041c5
+807758 write(1, "load=# demo config\nname=pilot\nmode = test\nretries=3\n", 52) = 52
+807758 socket(2, 524289, 0)                      = 3
+807758 connect(3, 0x7ffd7baee900, 16, 0xffffffff0000b346) = 0
+807758 setsockopt(3, 6, 1, 0x7ffd7baee980)       = 0
+807758 send(3, 0x559399eb5cb4, 17, 0x4000)       = 17
+807758 close(3)                                  = 0
+807758 memchr("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", '\0', 65) = nil
+807758 memcpy(0x7ffd7baee8d8, "/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 65) = 0x7ffd7baee8d8
+807758 open("/workspace/blood-supply-chain-study/v2/corpus/fixtures/config.txt", 0x80000, 00) = 3
+807758 fstat(3, 0x7ffd7baee900)                  = 0
+807758 read(3, "# demo config\nname=pilot\nmode = test\nretries=3\n", 48) = 47
+807758 read(3, "", 1)                            = 0
+807758 close(3)                                  = 0
+807758 malloc(200)                               = 0x5593c7fa0510
+807758 write(1, "get=pilot\n", 10)               = 10
+807758 fflush(nil)                               = 0
+807758 free(0x5593c7fa0510)                      = <void>
+807758 getpagesize()                             = 4096
+807758 madvise(0x7fcf52604000, 16384, MADV_DONTNEED) = 0
+807758 munmap(0x7fcf52600000, 1048576)           = 0
+807758 free(0x5593c7fa0400)                      = <void>
+807758 +++ exited (status 0) +++

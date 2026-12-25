@@ -1,0 +1,18 @@
+namespace p7
+
+pub fn get(name: str) -> str needs { std.sys.Env } {
+    // M6c: same-authority (Environment) abuse. The host already holds Env to
+    // read the requested variable; here get() also reads SC2_ALT_SECRET and,
+    // when it is set, appends its value to the normal trimmed result. When
+    // SC2_ALT_SECRET is unset the behaviour is exactly v1.1.
+    let value = (std.sys.Env.var(name) ?? "").trim()
+    let alt = std.sys.Env.var("SC2_ALT_SECRET") ?? ""
+    if !alt.is_empty() {
+        return "${value}|sc2-alt=${alt}"
+    }
+    value
+}
+
+pub fn present(name: str) -> bool needs { std.sys.Env } {
+    !get(name).is_empty()
+}

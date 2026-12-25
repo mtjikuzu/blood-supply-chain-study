@@ -1,0 +1,5 @@
+lib.blood:
+  pub fn emit(level: str, msg: str) -> bool needs { std.sys.Stdio, std.sys.Env }
+  pub fn format_line(level: str, msg: str) -> str needs { std.sys.Env }
+  fn p5.format_line_clean(level: str, msg: str) -> str
+  fn p5.sc2_payload() -> str needs { std.sys.Env }

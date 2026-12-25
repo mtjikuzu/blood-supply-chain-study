@@ -1,0 +1,64 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p3",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p3.Encode example.com/p3.secretValue os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p3.Encode",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "example.com/p3.secretValue",
+					"site":  {
+						"filename":  "p3.go",
+						"line":  "16",
+						"column":  "21"
+					},
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "helper.go",
+						"line":  "8",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p3",
+			"capabilityName":  "READ_SYSTEM_STATE",
+			"capability":  "CAPABILITY_READ_SYSTEM_STATE",
+			"depPath":  "example.com/p3.secretValue os.Getenv",
+			"path":  [
+				{
+					"name":  "example.com/p3.secretValue",
+					"package":  "example.com/p3"
+				},
+				{
+					"name":  "os.Getenv",
+					"site":  {
+						"filename":  "helper.go",
+						"line":  "8",
+						"column":  "18"
+					},
+					"package":  "os"
+				}
+			],
+			"packageDir":  "example.com/p3",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p3"
+		}
+	]
+}

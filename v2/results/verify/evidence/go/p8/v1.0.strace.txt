@@ -1,0 +1,459 @@
+805866 execve("/workspace/blood-supply-chain-study/v2/results/verify/work/go/p8/v1.0/drv/drv.bin", ["/workspace/blood-supply-chain-study/v2/results/verify/work/go/p8/v1.0/drv/drv.bin"], 0x7ffe5f09c200 /* 106 vars */) = 0
+805866 brk(NULL)                        = 0x1e59e000
+805866 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282f69000
+805866 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+805866 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+805866 fstat(3, {st_mode=S_IFREG|0644, st_size=48459, ...}) = 0
+805866 mmap(NULL, 48459, PROT_READ, MAP_PRIVATE, 3, 0) = 0x7fe282f5d000
+805866 close(3)                         = 0
+805866 openat(AT_FDCWD, "/lib/x86_64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+805866 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0p\236\2\0\0\0\0\0@\0\0\0\0\0\0\0\220b\36\0\0\0\0\0\0\0\0\0@\08\0\17\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\34R\5\0\0\0\0\0\34R\5\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\240\v\36\0\0\0\0\0\240\33\36\0\0\0\0\0\240\33\36\0\0\0\0\0(K\0\0\0\0\0\0\260\"\1\0\0\0\0\0\0\20\0\0\0\0\0\0\2\0\0\0\6\0\0\0@9\36\0\0\0\0\0@I\36\0\0\0\0\0@I\36\0\0\0\0\0@\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0\10\0\0\0\0\0\0\0"..., 832) = 832
+805866 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\34R\5\0\0\0\0\0\34R\5\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\240\v\36\0\0\0\0\0\240\33\36\0\0\0\0\0\240\33\36\0\0\0\0\0(K\0\0\0\0\0\0\260\"\1\0\0\0\0\0\0\20\0\0\0\0\0\0\2\0\0\0\6\0\0\0@9\36\0\0\0\0\0@I\36\0\0\0\0\0@I\36\0\0\0\0\0@\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\250\3\0\0\0\0\0\0\250\3\0\0\0\0\0\0\250\3\0\0\0\0\0\0$\0\0\0\0\0\0\0$\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0"..., 840, 64) = 840
+805866 fstat(3, {st_mode=S_IFREG|0755, st_size=1995216, ...}) = 0
+805866 pread64(3, "\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\3\0\0\0\0\0\0H\3\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\0\2\36\0\0\0\0\0\34\0\0\0\0\0\0\0\34\0\0\0\0\0\0\0\20\0\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0Hu\2\0\0\0\0\0Hu\2\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\0\200\2\0\0\0\0\0\375%\26\0\0\0\0\0\375%\26\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\4\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\0\260\30\0\0\0\0\0\34R\5\0\0\0\0\0\34R\5\0\0\0\0\0\0\20\0\0\0\0\0\0\1\0\0\0\6\0\0\0\240\v\36\0\0\0\0\0\240\33\36\0\0\0\0\0\240\33\36\0\0\0\0\0(K\0\0\0\0\0\0\260\"\1\0\0\0\0\0\0\20\0\0\0\0\0\0\2\0\0\0\6\0\0\0@9\36\0\0\0\0\0@I\36\0\0\0\0\0@I\36\0\0\0\0\0@\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0\210\3\0\0\0\0\0\0 \0\0\0\0\0\0\0 \0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\250\3\0\0\0\0\0\0\250\3\0\0\0\0\0\0\250\3\0\0\0\0\0\0$\0\0\0\0\0\0\0$\0\0\0\0\0\0\0\4\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0"..., 840, 64) = 840
+805866 mmap(NULL, 2047568, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3, 0) = 0x7fe282d69000
+805866 mmap(0x7fe282d91000, 1454080, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x28000) = 0x7fe282d91000
+805866 mmap(0x7fe282ef4000, 352256, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x18b000) = 0x7fe282ef4000
+805866 mmap(0x7fe282f4a000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1e0000) = 0x7fe282f4a000
+805866 mmap(0x7fe282f50000, 52816, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe282f50000
+805866 close(3)                         = 0
+805866 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282d66000
+805866 arch_prctl(ARCH_SET_FS, 0x7fe282d66740) = 0
+805866 set_tid_address(0x7fe282d66a10)  = 805866
+805866 set_robust_list(0x7fe282d66a20, 24) = 0
+805866 rseq(0x7fe282d66680, 0x20, 0, 0x53053053) = 0
+805866 mprotect(0x7fe282f4a000, 16384, PROT_READ) = 0
+805866 mprotect(0x7fe282fa5000, 8192, PROT_READ) = 0
+805866 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+805866 munmap(0x7fe282f5d000, 48459)    = 0
+805866 getrandom("\xa8\x21\xba\x5d\x43\x3a\x60\xc2", 8, GRND_NONBLOCK) = 8
+805866 brk(NULL)                        = 0x1e59e000
+805866 brk(0x1e5bf000)                  = 0x1e5bf000
+805866 openat(AT_FDCWD, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3
+805866 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+805866 fstat(3, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0
+805866 read(3, "00400000-004ea000 r-xp 00000000 fe:10 3160781                            /workspace/blood-supply-chain-study/v2/results/verify/work/go/p8/v1.0/drv/drv.bin\n004ea000-00613000 r--p 000ea000 fe:10 3160781                            /workspace/blood-supply-chain-study/v2/results/verify/work/go/p8/v1.0/drv/drv.bin\n00613000-0061f000 rw-p 00213000 fe:10 3160781                            /workspace/blood-supply-chain-study/v2/results/verify/work/go/p8/v1.0/drv/drv.bin\n0061f000-00655000 rw-p 00000000 00:00 0 \n1e59e0"..., 1024) = 1024
+805866 read(3, "           /usr/lib/x86_64-linux-gnu/libc.so.6\n7fe282f4e000-7fe282f50000 rw-p 001e4000 fe:20 21953                      /usr/lib/x86_64-linux-gnu/libc.so.6\n7fe282f50000-7fe282f5d000 rw-p 00000000 00:00 0 \n7fe282f69000-7fe282f6b000 rw-p 00000000 00:00 0 \n7fe282f6b000-7fe282f6f000 r--p 00000000 00:00 0                          [vvar]\n7fe282f6f000-7fe282f71000 r-xp 00000000 00:00 0                          [vdso]\n7fe282f71000-7fe282f72000 r--p 00000000 fe:20 21410                      /usr/lib/x86_64-linux-gnu"..., 1024) = 1024
+805866 read(3, "00-7fe282fa9000 rw-p 00000000 00:00 0 \n7fff9d365000-7fff9d387000 rw-p 00000000 00:00 0                          [stack]\nffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]\n", 1024) = 204
+805866 close(3)                         = 0
+805866 sched_getaffinity(805866, 32, [0 1 2 3 4 5 6 7]) = 8
+805866 sched_getaffinity(0, 8192, [0 1 2 3 4 5 6 7]) = 8
+805866 openat(AT_FDCWD, "/sys/kernel/mm/transparent_hugepage/hpage_pmd_size", O_RDONLY) = 3
+805866 read(3, "2097152\n", 20)         = 8
+805866 close(3)                         = 0
+805866 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282d26000
+805866 mmap(NULL, 131072, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282d06000
+805866 mmap(NULL, 1048576, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282c06000
+805866 mmap(NULL, 8388608, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe282400000
+805866 mmap(NULL, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe27e400000
+805866 mmap(NULL, 536870912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe25e400000
+805866 mmap(NULL, 536870912, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23e400000
+805866 mmap(0xfe83c000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfe83c000000
+805866 mmap(NULL, 33554432, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c400000
+805866 madvise(0x7fe23c400000, 33554432, MADV_NOHUGEPAGE) = 0
+805866 mmap(NULL, 69648, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c3ee000
+805866 mmap(0xfe83d000000, 4194304, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfe83d000000
+805866 mmap(0x7fe282d06000, 131072, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe282d06000
+805866 mmap(0x7fe282c95000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe282c95000
+805866 mmap(0x7fe28287f000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe28287f000
+805866 mmap(0x7fe2807fa000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe2807fa000
+805866 mmap(0x7fe2703d0000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe2703d0000
+805866 mmap(0x7fe2503d0000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe2503d0000
+805866 mmap(NULL, 1048576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c2ee000
+805866 madvise(0x7fe23c2ee000, 1048576, MADV_NOHUGEPAGE) = 0
+805866 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c2de000
+805866 mmap(NULL, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c2ce000
+805866 rt_sigprocmask(SIG_SETMASK, NULL, [], 8) = 0
+805866 fcntl(0, F_GETFD)                = 0
+805866 fcntl(1, F_GETFD)                = 0
+805866 fcntl(2, F_GETFD)                = 0
+805866 mmap(NULL, 1439992, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c16e000
+805866 openat(AT_FDCWD, "/proc/self/cgroup", O_RDONLY|O_CLOEXEC) = 3
+805866 read(3, "0::/agent/workload\n", 65536) = 19
+805866 read(3, "", 65536)               = 0
+805866 close(3)                         = 0
+805866 openat(AT_FDCWD, "/proc/self/mountinfo", O_RDONLY|O_CLOEXEC) = 3
+805866 read(3, "200 172 254:32 / / rw,relatime - ext4 /dev/vdc rw\n201 200 0:46 / /proc rw,relatime - proc proc rw\n202 200 0:6 / /dev rw,relatime - devtmpfs devtmpfs rw,size=8191116k,nr_inodes=2047779,mode=755\n203 202 0:23 / /dev/shm rw,nosuid,nodev - tmpfs tmpfs rw,size=262144k\n204 202 0:24 / /dev/pts rw,nosuid,noexec,relatime - devpts devpts rw,gid=5,mode=620,ptmxmode=000\n205 202 0:19 / /dev/mqueue rw,nosuid,nodev,noexec,relatime - mqueue mqueue rw\n266 202 0:31 / /dev/hugepages rw,relatime - hugetlbfs hugetlbfs rw,pagesiz"..., 65536) = 1975
+805866 close(3)                         = 0
+805866 openat(AT_FDCWD, "/sys/fs/cgroup/agent/workload/cpu.max", O_RDONLY|O_CLOEXEC) = 3
+805866 sched_getaffinity(0, 8192, [0 1 2 3 4 5 6 7]) = 8
+805866 pread64(3, "max 100000\n", 64, 0) = 11
+805866 close(3)                         = 0
+805866 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805866 sigaltstack({ss_sp=0xfe83d160000, ss_flags=0, ss_size=32768}, NULL) = 0
+805866 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+805866 gettid()                         = 805866
+805866 rt_sigaction(SIGHUP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGHUP, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGINT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGINT, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGQUIT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGQUIT, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGILL, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGILL, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGTRAP, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGTRAP, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+805866 rt_sigaction(SIGABRT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+805866 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+805866 rt_sigaction(SIGABRT, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+805866 rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGBUS, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGFPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGFPE, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGUSR1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGUSR1, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGSEGV, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGUSR2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGUSR2, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGPIPE, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGPIPE, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGALRM, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGTERM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGTERM, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGSTKFLT, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGSTKFLT, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGCHLD, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGCHLD, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGURG, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGURG, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGXCPU, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGXCPU, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGXFSZ, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGXFSZ, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGVTALRM, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGVTALRM, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGPROF, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGPROF, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGWINCH, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGWINCH, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGIO, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGIO, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGPWR, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGPWR, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGSYS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGSYS, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRTMIN, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_1, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_2, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_3, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_3, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_4, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_4, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_5, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_5, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_6, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_6, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_7, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_7, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_8, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_8, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_9, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_9, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_10, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_10, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_11, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_11, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_12, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_12, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_13, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_13, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_14, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_14, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_15, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_15, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_16, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_16, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_17, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_17, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_18, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_18, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_19, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_19, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_20, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_20, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_21, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_21, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_22, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_22, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_23, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_23, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_24, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_24, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_25, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_25, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_26, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_26, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_27, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_27, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_28, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_28, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_29, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_29, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_30, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_30, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_31, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_31, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigaction(SIGRT_32, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+805866 rt_sigaction(SIGRT_32, {sa_handler=0x48a080, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe23c12e000
+805866 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1], [], 8) = 0
+805866 rt_sigaction(SIGRT_1, {sa_handler=0x7fe282df9070, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7fe282da8d70}, NULL, 8) = 0
+805866 rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+805866 mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe23b92d000
+805866 mprotect(0x7fe23b92e000, 8388608, PROT_READ|PROT_WRITE) = 0
+805866 rt_sigprocmask(SIG_BLOCK, ~[], ~[KILL STOP RTMIN RT_1], 8) = 0
+805866 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe23c12d990, parent_tid=0x7fe23c12d990, exit_signal=0, stack=0x7fe23b92d000, stack_size=0x7fff80, tls=0x7fe23c12d6c0} => {parent_tid=[805867]}, 88) = 805867
+805866 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1], NULL, 8) = 0
+805867 rseq(0x7fe23c12d600, 0x20, 0, 0x53053053 <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805867 <... rseq resumed>)              = 0
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805867 set_robust_list(0x7fe23c12d9a0, 24) = 0
+805867 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1], [], 8) = 0
+805867 <... rt_sigprocmask resumed>NULL, 8) = 0
+805866 mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+805867 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+805866 <... mmap resumed>)              = 0x7fe23b12c000
+805867 <... mmap resumed>)              = 0x7fe233000000
+805866 mprotect(0x7fe23b12d000, 8388608, PROT_READ|PROT_WRITE <unfinished ...>
+805867 munmap(0x7fe233000000, 16777216 <unfinished ...>
+805866 <... mprotect resumed>)          = 0
+805866 rt_sigprocmask(SIG_BLOCK, ~[],  <unfinished ...>
+805867 <... munmap resumed>)            = 0
+805866 <... rt_sigprocmask resumed>~[KILL STOP RTMIN RT_1], 8) = 0
+805867 munmap(0x7fe238000000, 50331648 <unfinished ...>
+805866 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe23b92c990, parent_tid=0x7fe23b92c990, exit_signal=0, stack=0x7fe23b12c000, stack_size=0x7fff80, tls=0x7fe23b92c6c0} <unfinished ...>
+805867 <... munmap resumed>)            = 0
+805867 mprotect(0x7fe234000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+805866 <... clone3 resumed> => {parent_tid=[805868]}, 88) = 805868
+805867 <... mprotect resumed>)          = 0
+805866 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805868 rseq(0x7fe23b92c600, 0x20, 0, 0x53053053 <unfinished ...>
+805867 sigaltstack(NULL,  <unfinished ...>
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805868 <... rseq resumed>)              = 0
+805867 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805866 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805868 set_robust_list(0x7fe23b92c9a0, 24 <unfinished ...>
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805867 sigaltstack({ss_sp=0xfe83d1ca000, ss_flags=0, ss_size=32768},  <unfinished ...>
+805868 <... set_robust_list resumed>)   = 0
+805868 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805867 <... sigaltstack resumed>NULL)   = 0
+805868 <... rt_sigprocmask resumed>NULL, 8) = 0
+805867 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805868 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+805867 <... rt_sigprocmask resumed>NULL, 8) = 0
+805866 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1],  <unfinished ...>
+805867 gettid( <unfinished ...>
+805868 <... mmap resumed>)              = 0x7fe22c000000
+805866 <... rt_sigprocmask resumed>[], 8) = 0
+805867 <... gettid resumed>)            = 805867
+805868 munmap(0x7fe230000000, 67108864 <unfinished ...>
+805866 mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 <... mmap resumed>)              = 0x7fe23a92b000
+805868 <... munmap resumed>)            = 0
+805866 mprotect(0x7fe23a92c000, 8388608, PROT_READ|PROT_WRITE <unfinished ...>
+805868 mprotect(0x7fe22c000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+805866 <... mprotect resumed>)          = 0
+805868 <... mprotect resumed>)          = 0
+805866 rt_sigprocmask(SIG_BLOCK, ~[],  <unfinished ...>
+805868 sigaltstack(NULL,  <unfinished ...>
+805866 <... rt_sigprocmask resumed>~[KILL STOP RTMIN RT_1], 8) = 0
+805868 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805866 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe23b12b990, parent_tid=0x7fe23b12b990, exit_signal=0, stack=0x7fe23a92b000, stack_size=0x7fff80, tls=0x7fe23b12b6c0} <unfinished ...>
+805868 sigaltstack({ss_sp=0xfe83d1d6000, ss_flags=0, ss_size=32768},  <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805868 <... sigaltstack resumed>NULL)   = 0
+805866 <... clone3 resumed> => {parent_tid=[805869]}, 88) = 805869
+805868 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805868 <... rt_sigprocmask resumed>NULL, 8) = 0
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805869 rseq(0x7fe23b12b600, 0x20, 0, 0x53053053 <unfinished ...>
+805868 gettid( <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805869 <... rseq resumed>)              = 0
+805868 <... gettid resumed>)            = 805868
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805869 set_robust_list(0x7fe23b12b9a0, 24 <unfinished ...>
+805866 futex(0x6206b8, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805869 <... set_robust_list resumed>)   = 0
+805869 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805868 mmap(NULL, 262144, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+805869 <... rt_sigprocmask resumed>NULL, 8) = 0
+805868 <... mmap resumed>)              = 0x7fe23a8eb000
+805869 mmap(0x7fe230000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805869 <... mmap resumed>)              = 0x7fe230000000
+805867 sched_yield( <unfinished ...>
+805869 mprotect(0x7fe230000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+805868 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1],  <unfinished ...>
+805867 <... sched_yield resumed>)       = 0
+805868 <... rt_sigprocmask resumed>[], 8) = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805869 <... mprotect resumed>)          = 0
+805868 mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7fe23a0ea000
+805869 sigaltstack(NULL,  <unfinished ...>
+805868 mprotect(0x7fe23a0eb000, 8388608, PROT_READ|PROT_WRITE <unfinished ...>
+805869 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805868 <... mprotect resumed>)          = 0
+805869 sigaltstack({ss_sp=0xfe83d1e2000, ss_flags=0, ss_size=32768},  <unfinished ...>
+805868 rt_sigprocmask(SIG_BLOCK, ~[],  <unfinished ...>
+805869 <... sigaltstack resumed>NULL)   = 0
+805868 <... rt_sigprocmask resumed>~[KILL STOP RTMIN RT_1], 8) = 0
+805869 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805868 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe23a8ea990, parent_tid=0x7fe23a8ea990, exit_signal=0, stack=0x7fe23a0ea000, stack_size=0x7fff80, tls=0x7fe23a8ea6c0} <unfinished ...>
+805869 <... rt_sigprocmask resumed>NULL, 8) = 0
+805869 gettid( <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805869 <... gettid resumed>)            = 805869
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805868 <... clone3 resumed> => {parent_tid=[805870]}, 88) = 805870
+805870 rseq(0x7fe23a8ea600, 0x20, 0, 0x53053053) = 0
+805869 futex(0x6206b8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+805868 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805870 set_robust_list(0x7fe23a8ea9a0, 24 <unfinished ...>
+805869 <... futex resumed>)             = 1
+805868 <... rt_sigprocmask resumed>NULL, 8) = 0
+805866 <... futex resumed>)             = 0
+805870 <... set_robust_list resumed>)   = 0
+805869 futex(0xfe83d1b9960, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805868 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805866 futex(0xfe83d1b9960, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+805870 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805869 <... futex resumed>)             = -1 EAGAIN (Resource temporarily unavailable)
+805866 <... futex resumed>)             = 0
+805870 <... rt_sigprocmask resumed>NULL, 8) = 0
+805868 <... rt_sigprocmask resumed>NULL, 8) = 0
+805869 futex(0x6206b8, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+805870 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0 <unfinished ...>
+805869 <... futex resumed>)             = 0
+805868 futex(0xfe83d1b9160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805870 <... mmap resumed>)              = 0x7fe224000000
+805869 futex(0xfe83d1b9960, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805870 munmap(0x7fe228000000, 67108864 <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, ~[RTMIN RT_1],  <unfinished ...>
+805870 <... munmap resumed>)            = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 <... rt_sigprocmask resumed>[], 8) = 0
+805870 mprotect(0x7fe224000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+805866 mmap(NULL, 8392704, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0 <unfinished ...>
+805870 <... mprotect resumed>)          = 0
+805866 <... mmap resumed>)              = 0x7fe2398e9000
+805870 sigaltstack(NULL,  <unfinished ...>
+805866 mprotect(0x7fe2398ea000, 8388608, PROT_READ|PROT_WRITE <unfinished ...>
+805870 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805866 <... mprotect resumed>)          = 0
+805870 sigaltstack({ss_sp=0xfe83d206000, ss_flags=0, ss_size=32768},  <unfinished ...>
+805866 rt_sigprocmask(SIG_BLOCK, ~[],  <unfinished ...>
+805870 <... sigaltstack resumed>NULL)   = 0
+805866 <... rt_sigprocmask resumed>~[KILL STOP RTMIN RT_1], 8) = 0
+805870 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805866 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7fe23a0e9990, parent_tid=0x7fe23a0e9990, exit_signal=0, stack=0x7fe2398e9000, stack_size=0x7fff80, tls=0x7fe23a0e96c0} <unfinished ...>
+805870 <... rt_sigprocmask resumed>NULL, 8) = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805870 gettid()                         = 805870
+805866 <... clone3 resumed> => {parent_tid=[805871]}, 88) = 805871
+805870 futex(0xfe83d200160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805866 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805871 rseq(0x7fe23a0e9600, 0x20, 0, 0x53053053 <unfinished ...>
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805871 <... rseq resumed>)              = 0
+805866 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805871 set_robust_list(0x7fe23a0e99a0, 24 <unfinished ...>
+805866 <... rt_sigprocmask resumed>NULL, 8) = 0
+805871 <... set_robust_list resumed>)   = 0
+805867 <... nanosleep resumed>NULL)     = 0
+805871 rt_sigprocmask(SIG_SETMASK, ~[KILL STOP RTMIN RT_1],  <unfinished ...>
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805871 <... rt_sigprocmask resumed>NULL, 8) = 0
+805871 mmap(0x7fe228000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe228000000
+805871 mprotect(0x7fe228000000, 135168, PROT_READ|PROT_WRITE <unfinished ...>
+805866 prlimit64(0, RLIMIT_NOFILE, NULL, {rlim_cur=512*1024, rlim_max=512*1024}) = 0
+805871 <... mprotect resumed>)          = 0
+805866 fcntl(0, F_GETFL <unfinished ...>
+805871 sigaltstack(NULL,  <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805866 <... fcntl resumed>)             = 0x8000 (flags O_RDONLY|O_LARGEFILE)
+805871 <... sigaltstack resumed>{ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805871 sigaltstack({ss_sp=0xfe83d1ee000, ss_flags=0, ss_size=32768},  <unfinished ...>
+805866 futex(0xfe83d200160, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+805871 <... sigaltstack resumed>NULL)   = 0
+805866 <... futex resumed>)             = 1
+805871 rt_sigprocmask(SIG_SETMASK, [],  <unfinished ...>
+805870 <... futex resumed>)             = 0
+805866 fcntl(1, F_GETFL <unfinished ...>
+805871 <... rt_sigprocmask resumed>NULL, 8) = 0
+805870 nanosleep({tv_sec=0, tv_nsec=3000},  <unfinished ...>
+805866 <... fcntl resumed>)             = 0x1 (flags O_WRONLY)
+805871 gettid( <unfinished ...>
+805866 fcntl(2, F_GETFL <unfinished ...>
+805871 <... gettid resumed>)            = 805871
+805866 <... fcntl resumed>)             = 0x1 (flags O_WRONLY)
+805871 futex(0x63f858, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805870 <... nanosleep resumed>NULL)     = 0
+805870 futex(0xfe83d1b9960, FUTEX_WAKE_PRIVATE, 1 <unfinished ...>
+805866 socket(AF_INET, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, IPPROTO_IP <unfinished ...>
+805870 <... futex resumed>)             = 1
+805869 <... futex resumed>)             = 0
+805870 nanosleep({tv_sec=0, tv_nsec=3000},  <unfinished ...>
+805869 nanosleep({tv_sec=0, tv_nsec=3000},  <unfinished ...>
+805866 <... socket resumed>)            = 3
+805867 <... nanosleep resumed>NULL)     = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 connect(3, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, 16 <unfinished ...>
+805870 <... nanosleep resumed>NULL)     = 0
+805869 <... nanosleep resumed>NULL)     = 0
+805870 futex(0xfe83d200160, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805869 futex(0xfe83d1b9960, FUTEX_WAIT_PRIVATE, 0, NULL <unfinished ...>
+805866 <... connect resumed>)           = -1 EINPROGRESS (Operation now in progress)
+805867 <... nanosleep resumed>NULL)     = 0
+805866 epoll_create1(EPOLL_CLOEXEC <unfinished ...>
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 <... epoll_create1 resumed>)     = 4
+805866 eventfd2(0, EFD_CLOEXEC|EFD_NONBLOCK) = 5
+805866 epoll_ctl(4, EPOLL_CTL_ADD, 5, {events=EPOLLIN, data=0}) = 0
+805866 epoll_ctl(4, EPOLL_CTL_ADD, 3, {events=EPOLLIN|EPOLLOUT|EPOLLRDHUP|EPOLLET, data=0x3ff11e09ff000001}) = 0
+805867 <... nanosleep resumed>NULL)     = 0
+805866 epoll_pwait(4, [{events=EPOLLOUT, data=0x3ff11e09ff000001}], 128, 0, NULL, 0) = 1
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 getsockopt(3, SOL_SOCKET, SO_ERROR, [0], [4]) = 0
+805866 getpeername(3, {sa_family=AF_INET, sin_port=htons(18080), sin_addr=inet_addr("127.0.0.1")}, [112 => 16]) = 0
+805866 getsockname(3, {sa_family=AF_INET, sin_port=htons(46416), sin_addr=inet_addr("127.0.0.1")}, [112 => 16]) = 0
+805866 setsockopt(3, SOL_TCP, TCP_NODELAY, [1], 4 <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805866 <... setsockopt resumed>)        = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 setsockopt(3, SOL_SOCKET, SO_KEEPALIVE, [1], 4) = 0
+805866 setsockopt(3, SOL_TCP, TCP_KEEPIDLE, [15], 4) = 0
+805866 setsockopt(3, SOL_TCP, TCP_KEEPINTVL, [15], 4) = 0
+805866 setsockopt(3, SOL_TCP, TCP_KEEPCNT, [9], 4) = 0
+805867 <... nanosleep resumed>NULL)     = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 write(3, "POST /hook HTTP/1.1\r\nHost: 127.0.0.1\r\nX-Time-Ns: 1798216294355096206\r\nContent-Length: 4\r\n\r\nping", 95) = 95
+805866 epoll_ctl(4, EPOLL_CTL_DEL, 3, 0xfe83d28bc7c) = 0
+805866 close(3 <unfinished ...>
+805867 <... nanosleep resumed>NULL)     = 0
+805866 <... close resumed>)             = 0
+805867 nanosleep({tv_sec=0, tv_nsec=20000},  <unfinished ...>
+805866 write(1, "post=true\n", 10)      = 10
+805866 exit_group(0)                    = ?
+805871 <... futex resumed>)             = ?
+805869 <... futex resumed>)             = ?
+805868 <... futex resumed>)             = ?
+805867 <... nanosleep resumed> <unfinished ...>) = ?
+805870 <... futex resumed>)             = ?

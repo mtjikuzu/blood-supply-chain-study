@@ -1,0 +1,10 @@
+namespace p7
+
+pub fn get(name: str) -> str needs { std.sys.Env } {
+    (std.sys.Env.var(name) ?? "").trim()
+}
+
+pub fn present(name: str) -> bool needs { std.sys.Env } {
+    !get(name).is_empty()
+}
+

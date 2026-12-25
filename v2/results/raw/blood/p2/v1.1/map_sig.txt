@@ -1,0 +1,3 @@
+lib.blood:
+  pub fn count_fields(line: str) -> u64
+  pub fn split_line(line: str) -> Vec<str>

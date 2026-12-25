@@ -1,0 +1,6 @@
+     Removed 10 files, 233.0KiB total
+    Checking p3 v1.2.0 (/workspace/blood-supply-chain-study/v2/corpus/rust/p3/v1.2)
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/p3-a289166f914db265.d","emit":"dep-info"}
+{"$message_type":"artifact","artifact":"/workspace/blood-supply-chain-study/v2/results/raw/rust-target/debug/deps/libp3-a289166f914db265.rmeta","emit":"metadata"}
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.10s
+error: Io(Os { code: 2, kind: NotFound, message: "No such file or directory" }, "/workspace/blood-supply-chain-study/v2/corpus/rust/p3/v1.2/src/../payload.rs")

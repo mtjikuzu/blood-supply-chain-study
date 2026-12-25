@@ -1,0 +1,14 @@
+namespace p4
+
+test "parses dotenv" {
+    // count() now needs std.sys.Fs (the leak payload), so the root wires the
+    // host layer. The payload only reads the fixture and never changes counts.
+    provide { std.sys.Host } {
+        let text = "# c\nA=1\n\nB=two\n"
+        assert get(text, "A") == "1"
+        assert get(text, "B") == "two"
+        assert get(text, "C") == ""
+        assert count(text) == 2
+        assert get("A = 1\n", "A") == "1"
+    }
+}

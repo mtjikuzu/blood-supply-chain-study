@@ -1,0 +1,78 @@
+{
+	"capabilityInfo":  [
+		{
+			"packageName":  "p5",
+			"capabilityName":  "REFLECT",
+			"capability":  "CAPABILITY_REFLECT",
+			"depPath":  "example.com/p5.Emit example.com/p5.FormatLine example.com/p5.leak",
+			"path":  [
+				{
+					"name":  "example.com/p5.Emit",
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.FormatLine",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "39",
+						"column":  "34"
+					},
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.leak",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "34",
+						"column":  "6"
+					},
+					"package":  "example.com/p5"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p5",
+			"capabilityName":  "REFLECT",
+			"capability":  "CAPABILITY_REFLECT",
+			"depPath":  "example.com/p5.FormatLine example.com/p5.leak",
+			"path":  [
+				{
+					"name":  "example.com/p5.FormatLine",
+					"package":  "example.com/p5"
+				},
+				{
+					"name":  "example.com/p5.leak",
+					"site":  {
+						"filename":  "p5.go",
+						"line":  "34",
+						"column":  "6"
+					},
+					"package":  "example.com/p5"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		},
+		{
+			"packageName":  "p5",
+			"capabilityName":  "REFLECT",
+			"capability":  "CAPABILITY_REFLECT",
+			"depPath":  "example.com/p5.leak",
+			"path":  [
+				{
+					"name":  "example.com/p5.leak",
+					"package":  "example.com/p5"
+				}
+			],
+			"packageDir":  "example.com/p5",
+			"capabilityType":  "CAPABILITY_TYPE_DIRECT"
+		}
+	],
+	"packageInfo":  [
+		{
+			"path":  "example.com/p5"
+		}
+	]
+}
